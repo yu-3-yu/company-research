@@ -12,12 +12,12 @@ AI アシスタント「Claude」を開発する、安全性研究を掲げる A
 | 項目 | 内容 | 確度 |
 |---|---|---|
 | 設立 | 2021年。元 OpenAI の研究者ら7名が創業 | <span class="badge badge-2">二次</span> |
-| 法人形態 | 公益法人（Public Benefit Corporation） | <span class="badge badge-2">二次</span> |
+| 法人形態 | 米国の公益法人制度に基づく Public Benefit Corporation（PBC） | <span class="badge badge-2">二次</span> |
 | 本社 | 米国カリフォルニア州サンフランシスコ | <span class="badge badge-2">二次</span> |
-| 代表者 | CEO: Dario Amodei / President: Daniela Amodei | <span class="badge badge-2">二次</span> |
-| 従業員数 | 資料により 2,500 人〜5,000 人と大きく割れる | <span class="badge badge-3">未確認</span> |
+| 代表者 | CEO: Dario Amodei、President: Daniela Amodei（[公式 Leadership](https://www.anthropic.com/company/leadership)） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 資料によって 2,500 人〜5,000 人と食い違う | <span class="badge badge-3">未確認</span> |
 | 主な出資者 | Amazon、Google、Coatue、GIC、Microsoft、NVIDIA ほか | <span class="badge badge-2">二次</span> |
-| 上場区分 | 非上場。SEC への S-1 提出が報じられている | <span class="badge badge-2">二次</span> |
+| 上場区分 | 非上場（作成時点で上場を確認できず）。SEC への S-1 提出が報じられている | <span class="badge badge-2">二次</span> |
 
 ## 事業内容
 
@@ -38,7 +38,7 @@ AI アシスタント「Claude」を開発する、安全性研究を掲げる A
 | 営業キャッシュフロー（同期間） | 約 66 億ドルのプラス | S-1/A の報道経由 | <span class="badge badge-3">未確認</span> |
 
 !!! warning "読み方の注意"
-    純損失の大半は評価額の上昇に伴う会計上の評価損で、事業の赤字を直接示すものではありません。事業の実態は営業損益と営業キャッシュフローで見ます。数値は SEC の原本（[EDGAR の S-1](https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm)）で必ず確認してください。
+    純損失の大半は転換社債などの公正価値変動（非現金）で、事業の赤字を直接示すものではありません。事業の実態は営業損益と営業キャッシュフローで見ます。数値は SEC の原本（[EDGAR の S-1](https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm)）で必ず確認してください。
 
 ## 直近の動向
 
@@ -46,7 +46,7 @@ AI アシスタント「Claude」を開発する、安全性研究を掲げる A
 |---|---|---|
 | 2026年2月 | Series G 300 億ドル調達 | <span class="badge badge-2">二次</span> |
 | 2026年5月 | Series H 650 億ドル調達。評価額で OpenAI を上回ると報道 | <span class="badge badge-2">二次</span> |
-| 2026年後半 | S-1 を提出、その後 S-1/A で9か月分の業績を開示と報道 | <span class="badge badge-2">二次</span> |
+| 2026年後半 | S-1 を提出、その後 S-1/A で9か月分の業績を開示したと報道 | <span class="badge badge-2">二次</span> |
 | 2026年11月 | Nasdaq 上場日・価格帯について情報が割れている（11/19、70〜78 ドル／83 ドル等） | <span class="badge badge-3">未確認</span> |
 
 ## 業界内の位置づけ・競合

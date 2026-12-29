@@ -1,7 +1,7 @@
 # 新しい企業を追加する
 
 1. `templates/company-template.md` を `docs/companies/<企業名>.md` に複製します。
-2. 各見出しを埋めます。数値には必ず出典と確度バッジ（`badge-1` / `badge-2` / `badge-3`）を付けます。
+2. 各見出しを埋めます。数値には必ず出典と確度バッジ（一次 = `badge-1`、二次 = `badge-2`、未確認 = `badge-3`。例: `<span class="badge badge-2">二次</span>`）を付けます。
 3. `mkdocs.yml` の `nav` と、[企業一覧](companies/index.md)・[比較表](industry/comparison.md)・[業界マップ](industry/map.md) に1行ずつ追記します。
 4. ローカル確認: `pip install -r requirements.txt` → `mkdocs serve`
 5. `main` に push すると GitHub Actions が GitHub Pages に公開します（Settings → Pages → Source を **GitHub Actions** にしてください）。
