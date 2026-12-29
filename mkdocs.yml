@@ -1,6 +1,5 @@
 site_name: 企業動向調査レポート
 site_description: 公開情報（IR・プレスリリース・有価証券報告書）を基にした、1社1ページの企業動向調査
-language: ja
 docs_dir: docs
 
 theme:
