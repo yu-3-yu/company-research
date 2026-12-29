@@ -1,0 +1,22 @@
+# 新しい企業を追加する
+
+1. `templates/company-template.md` を `docs/companies/<企業名>.md` に複製します。
+2. 各見出しを埋めます。数値には必ず出典と確度バッジ（`badge-1` / `badge-2` / `badge-3`）を付けます。
+3. `mkdocs.yml` の `nav` と、[企業一覧](companies/index.md)・[比較表](industry/comparison.md)・[業界マップ](industry/map.md) に1行ずつ追記します。
+4. ローカル確認: `pip install -r requirements.txt` → `mkdocs serve`
+5. `main` に push すると GitHub Actions が GitHub Pages に公開します（Settings → Pages → Source を **GitHub Actions** にしてください）。
+
+## 調査の優先順位
+
+| 順 | 情報源 | 例 |
+|---|---|---|
+| 1 | 提出書類 | 有価証券報告書、SEC の 10-K / S-1 |
+| 2 | IR 資料 | 決算短信、決算説明資料 |
+| 3 | プレスリリース | 公式ブログ、ニュースルーム |
+| 4 | 報道 | 通信社・主要紙（二次扱い） |
+
+## 書き方の約束
+
+- 事実と推測を分け、推測は「見立て」と明記する。
+- 通貨・期間（例: 2026年1〜9月）を必ず併記する。
+- 「年換算売上（run-rate）」は会計上の売上高ではないので区別する。

@@ -1,0 +1,61 @@
+/* 企業動向調査レポート: 見た目の調整（レイアウト構成のみ流用） */
+:root {
+  --cc-accent: #3f6fd1;
+  --cc-accent-soft: #e8eefb;
+}
+[data-md-color-scheme="slate"] { --cc-accent-soft: #1f2a44; }
+[data-md-color-scheme="default"], [data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #2f55a4;
+  --md-primary-fg-color--light: #3f6fd1;
+  --md-primary-fg-color--dark: #223f7d;
+  --md-accent-fg-color: #2f55a4;
+}
+.md-typeset {
+  font-size: 0.78rem;
+  line-height: 1.85;
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", "Noto Sans JP", sans-serif;
+}
+.md-typeset code, .md-typeset pre { line-height: 1.6; }
+.md-typeset h1, .md-typeset h3 { font-weight: 700; }
+.md-typeset h2 {
+  font-weight: 700;
+  margin-top: 2.2em;
+  border-left: 4px solid var(--cc-accent);
+  padding-left: 0.6em;
+}
+.md-typeset table:not([class]) {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 6px;
+  font-size: 0.72rem;
+}
+.md-typeset table:not([class]) th {
+  background: var(--cc-accent-soft);
+  border-bottom: 2px solid var(--cc-accent);
+}
+.md-typeset table:not([class]) tbody tr:nth-child(even) {
+  background: color-mix(in srgb, var(--cc-accent-soft) 35%, transparent);
+}
+.md-typeset table:not([class]) tbody tr:hover { background: var(--cc-accent-soft); }
+
+/* 確度バッジ: 一次=公式資料, 二次=報道・解説, 未確認 */
+.badge { display: inline-block; padding: 0 .5em; border-radius: 4px; font-size: .68rem; font-weight: 700; }
+.badge-1 { background: #e3f4e6; color: #1f6b2e; }
+.badge-2 { background: #fff4d6; color: #7a5a00; }
+.badge-3 { background: #fde4e4; color: #9b2c2c; }
+[data-md-color-scheme="slate"] .badge-1 { background: #1f3a25; color: #8fd19e; }
+[data-md-color-scheme="slate"] .badge-2 { background: #3d3418; color: #e8c964; }
+[data-md-color-scheme="slate"] .badge-3 { background: #3f1f1f; color: #f0a0a0; }
+
+.md-typeset .grid.cards > ul > li, .md-typeset .grid > .card {
+  border-radius: 10px;
+  transition: transform .15s, box-shadow .15s, border-color .15s;
+}
+.md-typeset .grid.cards > ul > li:hover {
+  border-color: var(--cc-accent);
+  box-shadow: 0 4px 14px rgba(63, 111, 209, 0.18);
+  transform: translateY(-2px);
+}
+.md-typeset .admonition, .md-typeset details { border-radius: 6px; }
+@media screen and (max-width: 44.9375em) {
+  .md-typeset__table { display: block; }
+}
