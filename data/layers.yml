@@ -4,8 +4,14 @@
   name: アプリ・サービス
   group: AI・プラットフォーム
   analyst:
-  - {source: Gartner, market: Enterprise AI Coding Agents（Magic Quadrant）, note: コーディング支援に限る, conf: 3}
-  - {source: Gartner, market: Conversational AI Platforms（Magic Quadrant）, note: 対話型の顧客向けサービスに限る, conf: 3}
+  - source: Gartner
+    market: Enterprise AI Coding Agents（Magic Quadrant）
+    note: コーディング支援に限る
+    conf: 3
+  - source: Gartner
+    market: Conversational AI Platforms（Magic Quadrant）
+    note: 対話型の顧客向けサービスに限る
+    conf: 3
 - id: model
   name: 基盤モデル
   group: AI・プラットフォーム
@@ -14,19 +20,28 @@
   name: プラットフォーム
   group: AI・プラットフォーム
   analyst:
-  - {source: Gartner, market: AI Agent Management Platforms（Magic Quadrant）, note: 初版（2026年）, conf: 3}
-  - {source: Gartner, market: AI Governance Platforms（Magic Quadrant）, note: 2026年6月, conf: 3}
+  - source: Gartner
+    market: AI Agent Management Platforms（Magic Quadrant）
+    note: 初版（2026年）
+    conf: 3
+  - source: Gartner
+    market: AI Governance Platforms（Magic Quadrant）
+    note: 2026年6月
+    conf: 3
 - id: cloud
   name: クラウド・データセンター
   group: インフラ
   analyst:
-  - {source: Gartner, market: Strategic Cloud Platform Services（Magic Quadrant）, note: 2026年版を確認, conf: 2}
+  - source: Gartner
+    market: Strategic Cloud Platform Services（Magic Quadrant）
+    note: 2026年版を確認
+    conf: 2
 - id: server
   name: データセンター機器
   group: インフラ
   analyst: []
 - id: component
-  name: 部材（光ファイバーなど）
+  name: 部材（光ファイバー・電子部品など）
   group: インフラ
   analyst: []
 - id: chip
@@ -34,7 +49,7 @@
   group: インフラ
   analyst: []
 - id: equipment
-  name: 半導体製造・検査装置
+  name: 半導体の製造装置・材料・設計ツール
   group: インフラ
   analyst: []
 - id: si

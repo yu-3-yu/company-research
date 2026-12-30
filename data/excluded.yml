@@ -1,0 +1,15 @@
+# 選定から外した候補と理由（透明性のため残す）。
+- {"name": "Midjourney", "country": "米国", "reason": "生成画像サービス（アプリ層）。P のみ該当で、同層の Adobe を優先"}
+- {"name": "Cognition", "country": "米国", "reason": "AIコーディング（アプリ層）。P のみ該当で、同分野の Anysphere・GitHub を優先"}
+- {"name": "Lambda", "country": "米国", "reason": "GPUクラウド。P/L とも該当が弱く、CoreWeave を優先"}
+- {"name": "Pure Storage", "country": "米国", "reason": "ストレージ。L 該当だが同層の NetApp・Seagate・Western Digital を優先"}
+- {"name": "Marvell", "country": "米国", "reason": "カスタム半導体。同層の Broadcom・Qualcomm を優先"}
+- {"name": "Cerebras", "country": "米国", "reason": "AI専用チップ。L 非該当（シェア小）、未上場のため基準を満たさず"}
+- {"name": "Zoom", "country": "米国", "reason": "会議サービスのAI機能のみ。基準の優先度が低い"}
+- {"name": "Workday", "country": "米国", "reason": "業務SaaS。Salesforce・ServiceNow を優先"}
+- {"name": "Intuit", "country": "米国", "reason": "会計SaaS。Salesforce・ServiceNow を優先"}
+- {"name": "DXC Technology", "country": "米国", "reason": "SI。同層の Cognizant・Kyndryl・IBM を優先"}
+- {"name": "Digital Realty", "country": "米国", "reason": "データセンター。同層の Equinix を優先"}
+- {"name": "Preferred Elements（PFN 系）", "country": "日本", "reason": "PFN（登録済み）と同一グループで、独立した層のリーダーとは言えない"}
+- {"name": "丸紅", "country": "日本", "reason": "生成AI・半導体の層で、登録できる関係・サービスを確認できず基準に該当しない"}
+- {"name": "三菱商事", "country": "日本", "reason": "同上。デンソー（JASM への出資）を親会社・投資家の枠で採用"}

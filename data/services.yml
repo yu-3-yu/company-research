@@ -13,13 +13,13 @@
 - {"id": "trainium", "company": "amazon", "name": "Trainium", "layers": ["chip"], "conf": 2}
 - {"id": "azure", "company": "microsoft", "name": "Azure", "layers": ["cloud"], "conf": 2}
 - {"id": "copilot", "company": "microsoft", "name": "Copilot", "layers": ["app"], "conf": 2}
-- {"id": "ghcopilot", "company": "microsoft", "name": "GitHub Copilot", "layers": ["app"], "conf": 2}
+- {"id": "ghcopilot", "company": "github", "name": "GitHub Copilot", "layers": ["app"], "conf": 2}
 - {"id": "nvidia_gpu", "company": "nvidia", "name": "GPU", "layers": ["chip"], "conf": 2}
 - {"id": "oci", "company": "oracle", "name": "Oracle Cloud Infrastructure（OCI）", "layers": ["cloud"], "conf": 2}
 - {"id": "hpe_infra", "company": "hpe", "name": "サーバー・ストレージ・ネットワーク（AI システム含む）", "layers": ["server"], "conf": 2}
 - {"id": "greenlake", "company": "hpe", "name": "HPE GreenLake", "layers": ["cloud"], "conf": 3}
 - {"id": "lumada", "company": "hitachi", "name": "Lumada（顧客協創・IT サービス）", "layers": ["si"], "conf": 2}
-- {"id": "vantara", "company": "hitachi", "name": "Hitachi Vantara（ストレージ等）", "layers": ["server"], "conf": 3}
+- {"id": "vantara", "company": "hitachivantara", "name": "Hitachi Vantara（ストレージ等）", "layers": ["server"], "conf": 3}
 - {"id": "openshift", "company": "redhat", "name": "OpenShift / OpenShift AI", "layers": ["platform"], "conf": 1}
 - {"id": "rhel", "company": "redhat", "name": "Red Hat Enterprise Linux（RHEL）", "layers": ["platform"], "conf": 1}
 - {"id": "scsk_si", "company": "scsk", "name": "IT サービス（システム開発・運用）", "layers": ["si"], "conf": 3}
@@ -34,7 +34,6 @@
 - {"id": "metaai", "company": "meta", "name": "Meta AI", "layers": ["app"], "conf": 3}
 - {"id": "grok", "company": "xai", "name": "Grok", "layers": ["model", "app"], "conf": 3}
 - {"id": "perplexity_s", "company": "perplexity", "name": "Perplexity（AI 検索）", "layers": ["app"], "conf": 3}
-- {"id": "midjourney_s", "company": "midjourney", "name": "Midjourney（画像生成）", "layers": ["app"], "conf": 3}
 - {"id": "firefly", "company": "adobe", "name": "Firefly（生成 AI）", "layers": ["app"], "conf": 3}
 - {"id": "agentforce", "company": "salesforce", "name": "Agentforce", "layers": ["app"], "conf": 3}
 - {"id": "nowassist", "company": "servicenow", "name": "Now Assist", "layers": ["app"], "conf": 3}
@@ -44,33 +43,23 @@
 - {"id": "scale_s", "company": "scaleai", "name": "Scale AI（学習データ・評価）", "layers": ["platform"], "conf": 3}
 - {"id": "hfhub", "company": "huggingface", "name": "Hugging Face Hub", "layers": ["platform"], "conf": 3}
 - {"id": "cursor", "company": "anysphere", "name": "Cursor", "layers": ["app"], "conf": 3}
-- {"id": "devin", "company": "cognition", "name": "Devin", "layers": ["app"], "conf": 3}
 - {"id": "appleintel", "company": "apple", "name": "Apple Intelligence", "layers": ["app"], "conf": 3}
 - {"id": "instinct", "company": "amd", "name": "Instinct（AI 向け GPU）", "layers": ["chip"], "conf": 3}
 - {"id": "gaudi", "company": "intel", "name": "Gaudi・Xeon", "layers": ["chip"], "conf": 3}
 - {"id": "bcm_asic", "company": "broadcom", "name": "カスタム AI アクセラレータ・ネットワーク半導体", "layers": ["chip"], "conf": 3}
 - {"id": "snapdragon", "company": "qualcomm", "name": "Snapdragon・AI 推論向け半導体", "layers": ["chip"], "conf": 3}
 - {"id": "hbm", "company": "micron", "name": "HBM（広帯域メモリ）", "layers": ["chip"], "conf": 3}
-- {"id": "marvell_s", "company": "marvell", "name": "カスタムシリコン・データセンター向け半導体", "layers": ["chip"], "conf": 3}
-- {"id": "wse", "company": "cerebras", "name": "Wafer-Scale Engine", "layers": ["chip"], "conf": 3}
 - {"id": "arista_s", "company": "arista", "name": "データセンター向けネットワーク機器", "layers": ["server"], "conf": 3}
 - {"id": "cisco_s", "company": "cisco", "name": "ネットワーク機器・AI インフラ", "layers": ["server"], "conf": 3}
 - {"id": "poweredge", "company": "dell", "name": "PowerEdge（AI サーバー）", "layers": ["server"], "conf": 3}
 - {"id": "smc", "company": "supermicro", "name": "AI サーバー", "layers": ["server"], "conf": 3}
-- {"id": "pure_s", "company": "purestorage", "name": "ストレージ", "layers": ["server"], "conf": 3}
 - {"id": "netapp_s", "company": "netapp", "name": "ストレージ", "layers": ["server"], "conf": 3}
 - {"id": "vertiv_s", "company": "vertiv", "name": "データセンター向け電源・冷却", "layers": ["server"], "conf": 3}
 - {"id": "seagate_s", "company": "seagate", "name": "HDD・ストレージ", "layers": ["server"], "conf": 3}
 - {"id": "cw", "company": "coreweave", "name": "CoreWeave（GPU クラウド）", "layers": ["cloud"], "conf": 3}
 - {"id": "equinix_s", "company": "equinix", "name": "データセンター", "layers": ["cloud"], "conf": 3}
-- {"id": "dlr", "company": "digitalrealty", "name": "データセンター", "layers": ["cloud"], "conf": 3}
-- {"id": "lambda_s", "company": "lambda", "name": "Lambda（GPU クラウド）", "layers": ["cloud"], "conf": 3}
 - {"id": "cognizant_s", "company": "cognizant", "name": "IT サービス", "layers": ["si"], "conf": 3}
-- {"id": "dxc_s", "company": "dxc", "name": "IT サービス", "layers": ["si"], "conf": 3}
 - {"id": "kyndryl_s", "company": "kyndryl", "name": "IT インフラサービス", "layers": ["si"], "conf": 3}
-- {"id": "workday_s", "company": "workday", "name": "Workday（AI エージェント）", "layers": ["app"], "conf": 3}
-- {"id": "intuit_s", "company": "intuit", "name": "Intuit Assist", "layers": ["app"], "conf": 3}
-- {"id": "zoomai", "company": "zoom", "name": "Zoom AI Companion", "layers": ["app"], "conf": 3}
 - {"id": "sakana_s", "company": "sakana", "name": "Sakana AI（研究・基盤モデル。The AI Scientist など）", "layers": ["model"], "conf": 2}
 - {"id": "elyza_s", "company": "elyza", "name": "ELYZA（日本語 LLM）", "layers": ["model"], "conf": 2}
 - {"id": "stockmark_s", "company": "stockmark", "name": "Stockmark（Anews・Astrategy・Aconnect など。ビジネス特化 LLM）", "layers": ["app", "model"], "conf": 3}
@@ -81,7 +70,7 @@
 - {"id": "calm", "company": "cyberagent", "name": "CyberAgentLM（最新は CyberAgentLM3。2026年の後継は未確認）", "layers": ["model"], "conf": 2}
 - {"id": "kddi_s", "company": "kddi", "name": "大阪堺データセンター（AI データセンター）・WAKONX", "layers": ["cloud", "platform"], "conf": 2}
 - {"id": "iown", "company": "ntt", "name": "IOWN・AIOWN（NTT のデータセンター・AI ネイティブインフラ）", "layers": ["cloud"], "conf": 2}
-- {"id": "aitrios", "company": "sony", "name": "AITRIOS（ソニーセミコンダクタソリューションズのエッジ AI 基盤）", "layers": ["platform"], "conf": 2}
+- {"id": "aitrios", "company": "sss", "name": "AITRIOS（ソニーセミコンダクタソリューションズのエッジ AI 基盤）", "layers": ["platform"], "conf": 2}
 - {"id": "panasonic_s", "company": "panasonic", "name": "社内向け AI 活用（PX-GPT・パナソニック コネクトの ConnectAI）", "layers": ["app"], "conf": 3}
 - {"id": "sakura_s", "company": "sakura", "name": "さくらのクラウド・高火力（GPU クラウド）", "layers": ["cloud"], "conf": 2}
 - {"id": "gmo_s", "company": "gmo", "name": "GMO GPU クラウド（運営: GMOインターネット株式会社）", "layers": ["cloud"], "conf": 2}
@@ -120,3 +109,58 @@
 - {"id": "elyza_works", "company": "elyza", "name": "ELYZA Works（業務 AI アプリの作成）", "layers": ["app"], "conf": 2}
 - {"id": "pksha_saas", "company": "pksha", "name": "PKSHA AI SaaS（事業区分）", "layers": ["app"], "conf": 2}
 - {"id": "softbank_ai", "company": "softbank", "name": "法人向け AI・クラウド（Sarashina の提供、Oracle Alloy 基盤など）", "layers": ["cloud"], "conf": 2}
+- {"id": "vcf", "company": "vmware", "name": "VMware Cloud Foundation", "layers": ["platform"], "conf": 3}
+- {"id": "cf", "company": "cloudflare", "name": "Cloudflare（Workers AI など）", "layers": ["cloud"], "conf": 3}
+- {"id": "wdc_s", "company": "westerndigital", "name": "HDD・フラッシュストレージ", "layers": ["server"], "conf": 3}
+- {"id": "corning_s", "company": "corning", "name": "光ファイバー・ケーブル", "layers": ["component"], "conf": 3}
+- {"id": "amat_s", "company": "appliedmaterials", "name": "成膜・エッチング等の製造装置", "layers": ["equipment"], "conf": 3}
+- {"id": "lam_s", "company": "lam", "name": "エッチング・成膜装置", "layers": ["equipment"], "conf": 3}
+- {"id": "kla_s", "company": "kla", "name": "検査・計測装置", "layers": ["equipment"], "conf": 3}
+- {"id": "syn_s", "company": "synopsys", "name": "EDA（設計自動化ツール）", "layers": ["equipment"], "conf": 3}
+- {"id": "cdns_s", "company": "cadence", "name": "EDA（設計自動化ツール）", "layers": ["equipment"], "conf": 3}
+- {"id": "nvjp_s", "company": "nvidiajp", "name": "NVIDIA GPU・AI基盤の日本展開", "layers": ["chip"], "conf": 3}
+- {"id": "jasm_s", "company": "jasm", "name": "半導体受託製造（熊本）", "layers": ["chip"], "conf": 3}
+- {"id": "hht_s", "company": "hitachihightech", "name": "半導体製造・検査装置", "layers": ["equipment"], "conf": 3}
+- {"id": "hsol_s", "company": "hitachisol", "name": "SI・クラウド導入", "layers": ["si"], "conf": 3}
+- {"id": "necsi_s", "company": "necsi", "name": "SI・クラウド導入", "layers": ["si"], "conf": 3}
+- {"id": "nibm_s", "company": "nihonibm", "name": "コンサル・SI・watsonx導入", "layers": ["si"], "conf": 3}
+- {"id": "docomobiz_s", "company": "docomobiz", "name": "法人向けネットワーク・クラウド", "layers": ["cloud"], "conf": 3}
+- {"id": "docomo_s", "company": "docomo", "name": "モバイル通信・AIサービス", "layers": ["app"], "conf": 3}
+- {"id": "dentsu_s", "company": "dentsu", "name": "SI・コンサル", "layers": ["si"], "conf": 3}
+- {"id": "fsoft_s", "company": "fsoft", "name": "SI・組込みソフト", "layers": ["si"], "conf": 3}
+- {"id": "otsuka_s", "company": "otsuka", "name": "IT機器販売・導入支援", "layers": ["si"], "conf": 3}
+- {"id": "screen_s", "company": "screen", "name": "洗浄・成膜等の製造装置", "layers": ["equipment"], "conf": 3}
+- {"id": "ebara_s", "company": "ebara", "name": "CMP装置・真空ポンプ", "layers": ["equipment"], "conf": 3}
+- {"id": "canon_s", "company": "canon", "name": "露光装置・ナノインプリント", "layers": ["equipment"], "conf": 3}
+- {"id": "nikon_s", "company": "nikon", "name": "露光装置", "layers": ["equipment"], "conf": 3}
+- {"id": "kokusai_s", "company": "kokusai", "name": "成膜装置", "layers": ["equipment"], "conf": 3}
+- {"id": "tsm_s", "company": "tseimitsu", "name": "検査・ダイシング装置", "layers": ["equipment"], "conf": 3}
+- {"id": "shinetsu_s", "company": "shinetsu", "name": "シリコンウェーハ・フォトレジスト", "layers": ["equipment"], "conf": 3}
+- {"id": "sumco_s", "company": "sumco", "name": "シリコンウェーハ", "layers": ["equipment"], "conf": 3}
+- {"id": "jsr_s", "company": "jsr", "name": "フォトレジスト材料", "layers": ["equipment"], "conf": 3}
+- {"id": "tok_s", "company": "tok", "name": "フォトレジスト材料", "layers": ["equipment"], "conf": 3}
+- {"id": "resonac_s", "company": "resonac", "name": "半導体後工程材料", "layers": ["equipment"], "conf": 3}
+- {"id": "ajinomoto_s", "company": "ajinomoto", "name": "ABF（層間絶縁フィルム）", "layers": ["equipment"], "conf": 3}
+- {"id": "ibiden_s", "company": "ibiden", "name": "ICパッケージ基板", "layers": ["equipment"], "conf": 3}
+- {"id": "murata_s", "company": "murata", "name": "電子部品（MLCC など）", "layers": ["component"], "conf": 3}
+- {"id": "tdk_s", "company": "tdk", "name": "電子部品", "layers": ["component"], "conf": 3}
+- {"id": "kyocera_s", "company": "kyocera", "name": "電子部品・セラミック部材", "layers": ["component"], "conf": 3}
+- {"id": "rohm_s", "company": "rohm", "name": "パワー半導体・IC", "layers": ["chip"], "conf": 3}
+- {"id": "bbt_s", "company": "bbtower", "name": "データセンター・クラウド", "layers": ["cloud"], "conf": 3}
+- {"id": "highreso_s", "company": "highreso", "name": "GPUクラウド", "layers": ["cloud"], "conf": 3}
+- {"id": "freee_s", "company": "freee", "name": "freee 会計（AI機能）", "layers": ["app"], "conf": 3}
+- {"id": "mf_s", "company": "moneyforward", "name": "マネーフォワード クラウド（AI機能）", "layers": ["app"], "conf": 3}
+- {"id": "mercari_s", "company": "mercari", "name": "メルカリ（AI機能）", "layers": ["app"], "conf": 3}
+- {"id": "recruit_s", "company": "recruit", "name": "Indeed・リクルート各サービス（AI機能）", "layers": ["app"], "conf": 3}
+- {"id": "brainpad_s", "company": "brainpad", "name": "データ活用・AI導入支援", "layers": ["si"], "conf": 3}
+- {"id": "hw_s", "company": "headwaters", "name": "生成AI導入・開発支援", "layers": ["si"], "conf": 3}
+- {"id": "fronteo_s", "company": "fronteo", "name": "KIBIT・Concept Encoder 等", "layers": ["app"], "conf": 3}
+- {"id": "cinnamon_s", "company": "cinnamon", "name": "Flax Scanner 等", "layers": ["app"], "conf": 3}
+- {"id": "cybozu_s", "company": "cybozu", "name": "kintone（AI機能）", "layers": ["app"], "conf": 3}
+- {"id": "nms_s", "company": "nms", "name": "Azure・Copilot（日本法人）", "layers": ["cloud"], "conf": 3}
+- {"id": "nora_s", "company": "nora", "name": "OCI（日本法人）", "layers": ["cloud"], "conf": 3}
+- {"id": "awsj_s", "company": "awsj", "name": "AWS（日本法人）", "layers": ["cloud"], "conf": 3}
+- {"id": "gcj_s", "company": "gcj", "name": "Google Cloud（日本法人）", "layers": ["cloud"], "conf": 3}
+- {"id": "pcon_s", "company": "pconnect", "name": "現場ソリューション・SI", "layers": ["si"], "conf": 3}
+- {"id": "fixstars_s", "company": "fixstars", "name": "GPU高速化・AI基盤ソフト", "layers": ["platform"], "conf": 3}
+- {"id": "github_s", "company": "github", "name": "GitHub", "layers": ["platform"], "conf": 3}

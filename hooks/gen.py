@@ -13,6 +13,9 @@ Markdown 内のトークンをビルド時に置換する:
   %%EVALS%%          第三者評価の一覧（レポートごと）
   %%EVAL_MATRIX%%    企業 × レポートの位置づけ
   %%LAYER_MAP%%      本サイトの層と第三者の市場区分の対応
+  %%SELECTION_SUMMARY%%  選定基準ごとの社数（国別）
+  %%SELECTION_LIST%%     選定企業と根拠（国別）
+  %%EXCLUDED%%           選定から外した候補と理由
   %%LOCALMAP:<id>%%  その企業の周辺関係図と関係表
   %%EVALS:<id>%%     その企業の第三者評価
 """
@@ -47,16 +50,17 @@ def _check_keys(rows, required, optional, fname, label):
 
 def _load(config):
     base = os.path.dirname(config["config_file_path"])
-    d = {k: _read(base, k) for k in ("companies", "services", "layers", "relations", "evaluations")}
+    d = {k: _read(base, k) for k in ("companies", "services", "layers", "relations", "evaluations", "excluded")}
 
     _check_keys(d["layers"], {"id", "name", "group"}, {"analyst"}, "layers.yml", lambda r: r.get("id"))
-    _check_keys(d["companies"], {"id", "name", "country", "conf"}, {"page", "listing", "checked", "note"}, "companies.yml", lambda r: r.get("id"))
+    _check_keys(d["companies"], {"id", "name", "country", "conf", "tier", "basis"}, {"page", "listing", "checked", "note"}, "companies.yml", lambda r: r.get("id"))
     _check_keys(d["services"], {"id", "company", "name", "layers", "conf"}, set(), "services.yml", lambda r: r.get("id"))
     _check_keys(d["relations"], {"from", "to", "type", "note", "when", "conf"}, {"amount"}, "relations.yml",
                 lambda r: f"{r.get('from')}→{r.get('to')}")
     _check_keys(d["evaluations"], {"source", "report", "year", "target", "position", "url", "conf"}, {"note"},
                 "evaluations.yml", lambda r: f"{r.get('report')}/{r.get('target')}")
 
+    _check_keys(d["excluded"], {"name", "country", "reason"}, set(), "excluded.yml", lambda r: r.get("name"))
     d["layer_by_id"] = {l["id"]: l for l in d["layers"]}
     d["layer_order"] = [l["id"] for l in d["layers"]]
     d["by_id"] = {c["id"]: c for c in d["companies"]}
@@ -86,6 +90,31 @@ def _load(config):
         # 主な層: services.yml で最初に書いたサービスの先頭の層（図での配置に使う）
         c["primary"] = c["svcs"][0]["layers"][0] if c["svcs"] else "holding"
         c["services"] = "、".join(s["name"] for s in c["svcs"]) or "（資本関係のみ）"
+    # 選定基準（L/P/H/R）を導出。tier 1・2 = L。いずれにも該当しない企業はビルドを止める
+    ev_targets = set()
+    for e in d["evaluations"]:
+        if "Leader" in e["position"]:
+            t = e["target"]
+            ev_targets.add(d["svc_by_id"][t]["company"] if t in d["svc_by_id"] else t)
+    rel_cnt = {}
+    for r in d["relations"]:
+        for k in ("from", "to"):
+            rel_cnt[r[k]] = rel_cnt.get(r[k], 0) + 1
+    for c in d["companies"]:
+        if c["tier"] not in (1, 2, 3):
+            raise ValueError(f"companies.yml: tier は 1〜3 です ({c['id']})")
+        crit = []
+        if c["tier"] in (1, 2):
+            crit.append("L")
+        if any(l in ("app", "model", "platform") for s in c["svcs"] for l in s["layers"]):
+            crit.append("P")
+        if rel_cnt.get(c["id"], 0) >= 1:
+            crit.append("H")
+        if c["id"] in ev_targets:
+            crit.append("R")
+        if not crit:
+            raise ValueError(f"選定基準（L/P/H/R）のいずれにも該当しません: {c['id']}")
+        c["crit"] = crit
     return d
 
 
@@ -280,13 +309,49 @@ def _network(d, page):
             '<noscript>JavaScript が無効のため図を表示できません。下の表をご覧ください。</noscript></div>')
 
 
+def _selection_summary(d, page):
+    countries = _countries(d)
+    rows = ["| 区分 | " + " | ".join(countries) + " |", "|---|" + "---|" * len(countries)]
+    def cnt(f):
+        return " | ".join(str(sum(1 for c in d["companies"] if c["country"] == k and f(c))) for k in countries)
+    rows.append("| **合計** | " + " | ".join(f"**{n}**" for n in cnt(lambda c: True).split(" | ")) + " |")
+    for t, label in ((1, "tier 1: 層のリーダー"), (2, "tier 2: 層の上位の主要プレーヤー"), (3, "tier 3: 関係の中核（親会社・投資家）")):
+        rows.append(f"| {label} | {cnt(lambda c, t=t: c['tier'] == t)} |")
+    for k, label in (("L", "L 該当"), ("P", "P 該当（生成AIの製品・サービスを自社提供）"), ("H", "H 該当（関係が登録されている）"), ("R", "R 該当（第三者評価でLeader）")):
+        rows.append(f"| {label} | {cnt(lambda c, k=k: k in c['crit'])} |")
+    rows.append("| 子会社・日本法人など（親会社を別に登録） | " + cnt(lambda c: any(r["type"] == "子会社" and r["to"] == c["id"] for r in d["relations"])) + " |")
+    return "\n".join(rows)
+
+
+def _selection_list(d, page):
+    out = []
+    for country in _countries(d):
+        cs = sorted([c for c in d["companies"] if c["country"] == country], key=lambda c: (c["tier"], d["layer_order"].index(c["primary"])))
+        out.append(f"### {country}（{len(cs)}社）\n")
+        out.append("| 企業 | 主な層 | tier | 該当基準 | 選定の根拠 | 確認状況 |")
+        out.append("|---|---|---|---|---|---|")
+        for c in cs:
+            chk = f"{_badge(c['conf'])} {c['checked']}" if c.get("checked") else f"{_badge(c['conf'])} 未検証"
+            out.append(f"| {_link(c, page)} | {_lname(d, c['primary'])} | {c['tier']} | {'・'.join(c['crit'])} | {c['basis']} | {chk} |")
+        out.append("")
+    return "\n".join(out)
+
+
+def _excluded(d, page):
+    rows = ["| 候補 | 国 | 外した理由 |", "|---|---|---|"]
+    for e in d["excluded"]:
+        rows.append(f"| {e['name']} | {e['country']} | {e['reason']} |")
+    return "\n".join(rows)
+
+
 def on_page_markdown(markdown, page, config, files):
     if "%%" not in markdown:
         return markdown
     d = _cache["data"]
     for token, fn in (("%%NETWORK%%", _network), ("%%MATRIX%%", _matrix), ("%%COMPANY_TABLE%%", _company_table),
                       ("%%COMPANY_INDEX%%", _company_index), ("%%SERVICES%%", _services),
-                      ("%%EVAL_MATRIX%%", _eval_matrix), ("%%EVALS%%", _evals), ("%%LAYER_MAP%%", _layer_map)):
+                      ("%%EVAL_MATRIX%%", _eval_matrix), ("%%EVALS%%", _evals), ("%%LAYER_MAP%%", _layer_map),
+                      ("%%SELECTION_SUMMARY%%", _selection_summary), ("%%SELECTION_LIST%%", _selection_list), ("%%EXCLUDED%%", _excluded)):
         if token in markdown:
             markdown = markdown.replace(token, fn(d, page))
     if "%%RELATIONS%%" in markdown:

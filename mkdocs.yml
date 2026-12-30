@@ -71,6 +71,7 @@ nav:
   - ホーム: index.md
   - 業界: 
     - 業界マップ: industry/map.md
+    - 選定基準: industry/selection.md
     - 比較表: industry/comparison.md
     - 第三者評価との比較: industry/analyst.md
   - 企業:

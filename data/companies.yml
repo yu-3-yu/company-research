@@ -1,525 +1,1073 @@
 # 企業マスタ。ここに1件足すと、業界マップ・企業一覧・関係図に自動で反映されます。
 # listing: 上場区分 / checked: 検証した年月 / note: 補足（任意）。conf は検証結果に応じて 1〜3（未検証は 3）。
 # 役割（層）とサービス名は services.yml から導出される。サービスが無い企業は「親会社・投資家」に入る。
+# tier: 1=層のリーダー（基準L） 2=主要プレーヤー 3=関係の中核（親会社・投資家）/ basis: 選定理由（短い定性的な説明。順位は未検証）。
+# 選定基準は docs/industry/selection.md を参照。
 - id: anthropic
   name: Anthropic
   country: 米国
   page: anthropic.md
+  tier: 1
+  basis: フロンティア基盤モデルの開発元
   conf: 2
 - id: openai
   name: OpenAI
   country: 米国
   page: openai.md
+  tier: 1
+  basis: フロンティア基盤モデルの開発元
   conf: 2
 - id: google
   name: Google DeepMind（Alphabet）
   country: 米国
   page: google-deepmind.md
+  tier: 1
+  basis: 基盤モデル・クラウド・TPU を持つ
   conf: 2
 - id: amazon
   name: Amazon
   country: 米国
+  tier: 1
+  basis: 世界最大級のクラウド（AWS）
   conf: 2
 - id: microsoft
   name: Microsoft
   country: 米国
   page: microsoft.md
+  tier: 1
+  basis: クラウド（Azure）・OS・生産性アプリの大手
   conf: 2
 - id: nvidia
   name: NVIDIA
   country: 米国
+  tier: 1
+  basis: AI向けGPUの最大手
   conf: 2
 - id: softbank
   name: ソフトバンク（ソフトバンク株式会社）
   country: 日本
   listing: 東証プライム 9434（要確認。親会社のソフトバンクグループとは別法人）
   checked: 2026-12
+  tier: 1
+  basis: 国内通信大手でAI基盤に投資
   conf: 2
 - id: nec
   name: NEC
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 1
+  basis: 国内ITベンダー大手・独自LLM
   conf: 2
 - id: nttdata
   name: NTTデータ（NTTデータグループ）
   country: 日本
   listing: 非上場（NTT の完全子会社。2025年9月に上場廃止）
   checked: 2026-12
+  tier: 1
+  basis: 国内SI最大手
   conf: 2
 - id: fujitsu
   name: 富士通
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 1
+  basis: 国内ITベンダー大手・独自LLM
   conf: 2
 - id: pfn
   name: Preferred Networks
   country: 日本
   listing: 非上場
   checked: 2026-12
+  tier: 1
+  basis: 国産基盤モデル・AIチップ
   conf: 2
 - id: jv_jp_model
   name: 'Noetra（仮称: 日本AI基盤モデル開発）'
   country: 日本
   listing: 非上場（新会社）
   checked: 2026-12
+  tier: 2
+  basis: 国産基盤モデルの共同開発（Noetra）
   conf: 2
 - id: sboai
   name: SB OAI Japan（ソフトバンクと OpenAI の合弁）
   country: 日本
   listing: 非上場（合弁）
   checked: 2026-12
+  tier: 2
+  basis: OpenAI と日本向けAI提供
   conf: 2
 - id: oracle
   name: Oracle
   country: 米国
   page: oracle.md
+  tier: 1
+  basis: データベース・OCI の大手
   conf: 2
 - id: hpe
   name: HPE（Hewlett Packard Enterprise）
   country: 米国
   page: hpe.md
+  tier: 1
+  basis: サーバー・ハイブリッドクラウドの大手
   conf: 2
 - id: redhat
   name: Red Hat
   country: 米国
   page: redhat.md
+  tier: 1
+  basis: 企業向けLinux・OpenShift の代表
   conf: 2
 - id: ibm
   name: IBM（Red Hat の親会社）
   country: 米国
+  tier: 1
+  basis: 企業向けAI・SI・ハイブリッドクラウドの大手
   conf: 2
 - id: hitachi
   name: 日立製作所
   country: 日本
   page: hitachi.md
   checked: 2026-12
+  tier: 1
+  basis: 国内総合電機・ITの大手
   conf: 2
 - id: scsk
   name: SCSK
   country: 日本
   page: scsk.md
+  tier: 2
+  basis: 国内SI大手
   conf: 2
 - id: sumitomo
   name: 住友商事（SCSK の親会社）
   country: 日本
+  tier: 3
+  basis: SCSK の親会社
   conf: 2
 - id: meta
   name: Meta
   country: 米国
+  tier: 1
+  basis: オープンウェイトモデルの代表（Llama）
   conf: 3
 - id: xai
   name: xAI
   country: 米国
+  tier: 2
+  basis: フロンティア級モデルを自社提供
   conf: 3
 - id: perplexity
   name: Perplexity
   country: 米国
-  conf: 3
-- id: midjourney
-  name: Midjourney
-  country: 米国
+  tier: 2
+  basis: AI検索サービス
   conf: 3
 - id: adobe
   name: Adobe
   country: 米国
+  tier: 1
+  basis: クリエイティブ分野の代表（Firefly）
   conf: 3
 - id: salesforce
   name: Salesforce
   country: 米国
+  tier: 1
+  basis: CRM・エージェント製品の代表
   conf: 3
 - id: servicenow
   name: ServiceNow
   country: 米国
+  tier: 2
+  basis: 業務ワークフローのAI製品
   conf: 3
 - id: snowflake
   name: Snowflake
   country: 米国
+  tier: 1
+  basis: データ基盤の代表
   conf: 3
 - id: databricks
   name: Databricks
   country: 米国
+  tier: 1
+  basis: データ基盤の代表
   conf: 3
 - id: palantir
   name: Palantir
   country: 米国
+  tier: 2
+  basis: AIプラットフォーム（AIP）を提供
   conf: 3
 - id: scaleai
   name: Scale AI
   country: 米国
+  tier: 2
+  basis: 学習データ・評価サービス
   conf: 3
 - id: huggingface
   name: Hugging Face
   country: 米国
+  tier: 1
+  basis: モデル共有基盤の代表
   conf: 3
 - id: anysphere
   name: Anysphere
   country: 米国
-  conf: 3
-- id: cognition
-  name: Cognition
-  country: 米国
+  tier: 2
+  basis: AIコーディング（Cursor）
   conf: 3
 - id: apple
   name: Apple
   country: 米国
+  tier: 2
+  basis: 端末向けAIを自社提供
   conf: 3
 - id: amd
   name: AMD
   country: 米国
+  tier: 1
+  basis: GPU・CPUの大手
   conf: 3
 - id: intel
   name: Intel
   country: 米国
+  tier: 1
+  basis: CPU・ファウンドリの大手
   conf: 3
 - id: broadcom
   name: Broadcom
   country: 米国
+  tier: 1
+  basis: カスタムAIチップ・ネットワーク半導体の大手
   conf: 3
 - id: qualcomm
   name: Qualcomm
   country: 米国
+  tier: 1
+  basis: モバイル向け半導体の最大手
   conf: 3
 - id: micron
   name: Micron
   country: 米国
-  conf: 3
-- id: marvell
-  name: Marvell
-  country: 米国
-  conf: 3
-- id: cerebras
-  name: Cerebras
-  country: 米国
+  tier: 1
+  basis: DRAM・HBM の大手
   conf: 3
 - id: arista
   name: Arista Networks
   country: 米国
+  tier: 2
+  basis: データセンター向けネットワーク
   conf: 3
 - id: cisco
   name: Cisco
   country: 米国
+  tier: 1
+  basis: ネットワーク機器の最大手
   conf: 3
 - id: dell
   name: Dell Technologies
   country: 米国
+  tier: 1
+  basis: サーバー・ストレージの最大手級
   conf: 3
 - id: supermicro
   name: Super Micro Computer
   country: 米国
-  conf: 3
-- id: purestorage
-  name: Pure Storage
-  country: 米国
+  tier: 2
+  basis: AIサーバーの主要事業者
   conf: 3
 - id: netapp
   name: NetApp
   country: 米国
+  tier: 2
+  basis: ストレージの主要事業者
   conf: 3
 - id: vertiv
   name: Vertiv
   country: 米国
+  tier: 1
+  basis: データセンターの電源・冷却の大手
   conf: 3
 - id: seagate
   name: Seagate
   country: 米国
+  tier: 1
+  basis: HDDの最大手級
   conf: 3
 - id: coreweave
   name: CoreWeave
   country: 米国
+  tier: 2
+  basis: AI専用GPUクラウド
   conf: 3
 - id: equinix
   name: Equinix
   country: 米国
-  conf: 3
-- id: digitalrealty
-  name: Digital Realty
-  country: 米国
-  conf: 3
-- id: lambda
-  name: Lambda
-  country: 米国
+  tier: 1
+  basis: データセンター（コロケーション）の最大手級
   conf: 3
 - id: cognizant
   name: Cognizant
   country: 米国
-  conf: 3
-- id: dxc
-  name: DXC Technology
-  country: 米国
+  tier: 2
+  basis: 大手SI
   conf: 3
 - id: kyndryl
   name: Kyndryl
   country: 米国
-  conf: 3
-- id: workday
-  name: Workday
-  country: 米国
-  conf: 3
-- id: intuit
-  name: Intuit
-  country: 米国
-  conf: 3
-- id: zoom
-  name: Zoom
-  country: 米国
+  tier: 1
+  basis: 基盤運用サービスの最大手級
   conf: 3
 - id: sakana
   name: Sakana AI
   country: 日本
   listing: 非上場
   checked: 2026-12
+  tier: 1
+  basis: 国産AIスタートアップの代表
   conf: 2
 - id: elyza
   name: ELYZA
   country: 日本
   listing: 非上場（KDDI の連結子会社）
   checked: 2026-12
+  tier: 2
+  basis: 日本語LLMの開発
   conf: 2
 - id: stockmark
   name: Stockmark
   country: 日本
   listing: 上場は確認できず（要確認）
   checked: 2026-12
+  tier: 2
+  basis: 日本語LLM・業務AI
   conf: 3
 - id: rinna
   name: rinna
   country: 日本
   listing: 非上場とみられる（要確認）
   checked: 2026-12
+  tier: 2
+  basis: 日本語LLM
   conf: 3
 - id: karakuri
   name: カラクリ
   country: 日本
   listing: 非上場とみられる（要確認）
   checked: 2026-12
+  tier: 2
+  basis: カスタマーサポートAI
   conf: 3
 - id: lycorp
   name: LINEヤフー（LY Corporation グループ）
   country: 日本
   listing: 親会社 LY Corporation が東証プライム（要確認）
   checked: 2026-12
+  tier: 1
+  basis: 国内最大級のネットサービス
   conf: 2
 - id: rakuten
   name: 楽天グループ
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 1
+  basis: 国内大手ネットサービス・独自LLM
   conf: 2
 - id: cyberagent
   name: サイバーエージェント
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 2
+  basis: 日本語LLMを公開
   conf: 2
 - id: kddi
   name: KDDI
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 1
+  basis: 国内通信大手
   conf: 2
 - id: ntt
   name: NTT（日本電信電話）
   country: 日本
   listing: 東証プライム 9432
   checked: 2026-12
+  tier: 1
+  basis: 国内通信最大手・tsuzumi
   conf: 2
 - id: sony
   name: ソニーグループ
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 3
+  basis: 半導体子会社（SSS）の親会社
   conf: 2
 - id: panasonic
   name: パナソニック ホールディングス
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 3
+  basis: パナソニック コネクトの親会社
   conf: 2
 - id: sakura
   name: さくらインターネット
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 1
+  basis: 国産クラウド・GPU基盤の代表
   conf: 2
 - id: gmo
   name: GMOインターネットグループ
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 2
+  basis: 国内ネット基盤・GPUクラウド
   conf: 2
 - id: iij
   name: インターネットイニシアティブ（IIJ）
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 2
+  basis: 国内ネットワーク・クラウド
   conf: 2
 - id: tel
   name: 東京エレクトロン
   country: 日本
   listing: 東証プライム 8035
   checked: 2026-12
+  tier: 1
+  basis: 半導体製造装置の世界的大手
   conf: 2
 - id: advantest
   name: アドバンテスト
   country: 日本
   listing: 東証プライム 6857
   checked: 2026-12
+  tier: 1
+  basis: 半導体テスターの最大手級
   conf: 2
 - id: renesas
   name: ルネサスエレクトロニクス
   country: 日本
   listing: 東証プライム 6723
   checked: 2026-12
+  tier: 1
+  basis: 車載マイコンの大手
   conf: 2
 - id: kioxia
   name: キオクシア
   country: 日本
   listing: 東証プライム 285A
   checked: 2026-12
+  tier: 1
+  basis: NANDフラッシュの大手
   conf: 2
 - id: socionext
   name: ソシオネクスト
   country: 日本
   listing: 東証プライム 6526
   checked: 2026-12
+  tier: 2
+  basis: カスタムSoC
   conf: 2
 - id: rapidus
   name: Rapidus
   country: 日本
   listing: 非上場（2031年度頃の上場を目指すとの報道）
   checked: 2026-12
+  tier: 1
+  basis: 国産先端ロジックの量産を目指す
   conf: 2
 - id: lasertec
   name: レーザーテック
   country: 日本
   listing: 東証プライム 6920
   checked: 2026-12
+  tier: 1
+  basis: EUV マスク検査装置の主要事業者
   conf: 2
 - id: disco
   name: ディスコ
   country: 日本
   listing: 東証プライム 6146
   checked: 2026-12
+  tier: 1
+  basis: ダイシング・研削装置の最大手級
   conf: 2
 - id: nri
   name: 野村総合研究所（NRI）
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 1
+  basis: 国内SI・コンサル大手
   conf: 2
 - id: tis
   name: TIS
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 2
+  basis: 国内SI大手
   conf: 2
 - id: ctc
   name: 伊藤忠テクノソリューションズ
   country: 日本
   listing: 非上場（伊藤忠商事の完全子会社。2023年12月に上場廃止）
   checked: 2026-12
+  tier: 2
+  basis: 国内SI大手
   conf: 2
 - id: biprogy
   name: BIPROGY
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 2
+  basis: 国内SI大手
   conf: 2
 - id: nssol
   name: 日鉄ソリューションズ
   country: 日本
   listing: 東証プライム 2327
   checked: 2026-12
+  tier: 2
+  basis: 国内SI大手
   conf: 2
 - id: pksha
   name: PKSHA Technology
   country: 日本
   listing: 東証プライム 3993
   checked: 2026-12
+  tier: 2
+  basis: AIアルゴリズム・SaaS
   conf: 2
 - id: abeja
   name: ABEJA
   country: 日本
   listing: 東証 5574（市場区分は要確認）
   checked: 2026-12
+  tier: 2
+  basis: 企業向けAI基盤
   conf: 2
 - id: layerx
   name: LayerX
   country: 日本
   listing: 非上場
   checked: 2026-12
+  tier: 2
+  basis: 業務AIサービス
   conf: 2
 - id: sansan
   name: Sansan
   country: 日本
   listing: 東証 4443（市場区分は要確認）
   checked: 2026-12
+  tier: 2
+  basis: 名刺・営業DX・AI機能
   conf: 2
 - id: heroz
   name: HEROZ
   country: 日本
   listing: 東証スタンダード 4382（要確認）
   checked: 2026-12
+  tier: 2
+  basis: 将棋AI由来のAI開発
   conf: 2
 - id: exawizards
   name: エクサウィザーズ
   country: 日本
   listing: 東証 4259（市場区分は要確認）
   checked: 2026-12
+  tier: 2
+  basis: AI導入支援・生成AIサービス
   conf: 2
 - id: honda
   name: ホンダ
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 2
+  basis: 自動運転・AI研究。Noetra コア
   conf: 2
 - id: mitsubishi_electric
   name: 三菱電機
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 2
+  basis: 独自AI（Maisart）
   conf: 2
 - id: fujikura
   name: フジクラ
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 1
+  basis: 光ファイバー・データセンター向け配線の大手
   conf: 2
 - id: furukawa
   name: 古河電気工業
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 1
+  basis: 光ファイバー・ケーブルの大手
   conf: 2
 - id: sei
   name: 住友電気工業
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 1
+  basis: 光ファイバー・ケーブルの大手
   conf: 2
 - id: toshiba
   name: 東芝
   country: 日本
   listing: 非上場（2023年12月に上場廃止。JIP 陣営の子会社）
   checked: 2026-12
+  tier: 2
+  basis: 量子暗号・AI
   conf: 2
 - id: sbg
   name: ソフトバンクグループ
   country: 日本
   listing: 東証プライム 9984（要確認）
   checked: 2026-12
+  tier: 3
+  basis: OpenAI 等への投資元・親会社
   conf: 2
 - id: sbi
   name: SB Intuitions（ソフトバンクの子会社）
   country: 日本
   listing: 非上場（ソフトバンクの子会社）
   checked: 2026-12
+  tier: 2
+  basis: 国産LLM（Sarashina）
   conf: 2
 - id: itochu
   name: 伊藤忠商事（CTC の親会社）
   country: 日本
   listing: 東証プライム（要確認）
   checked: 2026-12
+  tier: 3
+  basis: CTC の親会社
   conf: 2
+- id: github
+  name: GitHub（Microsoft 傘下）
+  country: 米国
+  listing: 非上場（Microsoft の子会社）
+  tier: 1
+  basis: 開発者向けプラットフォームの代表格。Copilot を提供
+  conf: 3
+- id: vmware
+  name: VMware（Broadcom 傘下）
+  country: 米国
+  listing: 非上場（Broadcom の子会社）
+  tier: 1
+  basis: 仮想化基盤の代表格
+  conf: 3
+- id: cloudflare
+  name: Cloudflare
+  country: 米国
+  listing: NYSE（要確認）
+  tier: 1
+  basis: エッジ・CDN の主要事業者
+  conf: 3
+- id: westerndigital
+  name: Western Digital
+  country: 米国
+  listing: NASDAQ（要確認）
+  tier: 2
+  basis: HDD・フラッシュストレージの主要事業者
+  conf: 3
+- id: hitachivantara
+  name: Hitachi Vantara（日立の米国子会社）
+  country: 米国
+  listing: 非上場（日立の子会社）
+  tier: 2
+  basis: データ基盤・ストレージ。日立の米国法人
+  conf: 3
+- id: corning
+  name: Corning
+  country: 米国
+  listing: NYSE（要確認）
+  tier: 1
+  basis: 光ファイバー・ケーブルの世界的な大手
+  conf: 3
+- id: appliedmaterials
+  name: Applied Materials
+  country: 米国
+  listing: NASDAQ（要確認）
+  tier: 1
+  basis: 半導体製造装置の世界最大級
+  conf: 3
+- id: lam
+  name: Lam Research
+  country: 米国
+  listing: NASDAQ（要確認）
+  tier: 1
+  basis: エッチング・成膜装置の大手
+  conf: 3
+- id: kla
+  name: KLA
+  country: 米国
+  listing: NASDAQ（要確認）
+  tier: 1
+  basis: 検査・計測装置の大手
+  conf: 3
+- id: synopsys
+  name: Synopsys
+  country: 米国
+  listing: NASDAQ（要確認）
+  tier: 1
+  basis: 半導体設計ツール（EDA）の大手
+  conf: 3
+- id: cadence
+  name: Cadence Design Systems
+  country: 米国
+  listing: NASDAQ（要確認）
+  tier: 1
+  basis: 半導体設計ツール（EDA）の大手
+  conf: 3
+- id: sss
+  name: ソニーセミコンダクタソリューションズ
+  country: 日本
+  listing: 非上場（ソニーグループの子会社）
+  tier: 1
+  basis: イメージセンサーの世界的大手（要検証）
+  conf: 3
+- id: nvidiajp
+  name: NVIDIA Japan（エヌビディア合同会社）
+  country: 日本
+  listing: 非上場（NVIDIA の日本法人）
+  tier: 2
+  basis: 日本でのGPU・AI基盤の提供窓口
+  conf: 3
+- id: jasm
+  name: JASM（Japan Advanced Semiconductor Manufacturing）
+  country: 日本
+  listing: 非上場（TSMC の子会社。親会社は対象外）
+  tier: 1
+  basis: 国内で稼働する先端ロジックの受託製造工場
+  conf: 3
+- id: hitachihightech
+  name: 日立ハイテク
+  country: 日本
+  listing: 非上場（日立の完全子会社）
+  tier: 2
+  basis: 半導体製造・検査装置（要検証）
+  conf: 3
+- id: hitachisol
+  name: 日立ソリューションズ
+  country: 日本
+  listing: 非上場（日立の子会社）
+  tier: 2
+  basis: 日立グループのSI
+  conf: 3
+- id: necsi
+  name: NECソリューションイノベータ
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 2
+  basis: NECグループのSI
+  conf: 3
+- id: nihonibm
+  name: 日本IBM
+  country: 日本
+  listing: 非上場（IBM の日本法人）
+  tier: 2
+  basis: 国内SI・コンサル大手（要検証）
+  conf: 3
+- id: docomobiz
+  name: NTTドコモビジネス
+  country: 日本
+  listing: 非上場（NTT 系）
+  tier: 2
+  basis: 法人向けネットワーク・クラウド（要検証）
+  conf: 3
+- id: docomo
+  name: NTTドコモ
+  country: 日本
+  listing: 非上場（NTT の完全子会社）
+  tier: 1
+  basis: 国内最大級の移動体通信事業者（要検証）
+  conf: 3
+- id: dentsu
+  name: 電通総研
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 2
+  basis: 国内SI・コンサル
+  conf: 3
+- id: fsoft
+  name: 富士ソフト
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 2
+  basis: 国内SI
+  conf: 3
+- id: otsuka
+  name: 大塚商会
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 2
+  basis: 中堅・中小向けIT導入の大手
+  conf: 3
+- id: screen
+  name: SCREENホールディングス
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 1
+  basis: 洗浄装置などの大手（要検証）
+  conf: 3
+- id: ebara
+  name: 荏原製作所
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 2
+  basis: CMP装置などの半導体装置
+  conf: 3
+- id: canon
+  name: キヤノン
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 1
+  basis: 露光装置の主要事業者（要検証）
+  conf: 3
+- id: nikon
+  name: ニコン
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 2
+  basis: 露光装置の主要事業者
+  conf: 3
+- id: kokusai
+  name: KOKUSAI ELECTRIC
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 1
+  basis: 成膜装置の大手（要検証）
+  conf: 3
+- id: tseimitsu
+  name: 東京精密
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 2
+  basis: ウェーハ検査・ダイシング装置
+  conf: 3
+- id: shinetsu
+  name: 信越化学工業
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 1
+  basis: シリコンウェーハ・フォトレジストの世界的大手（要検証）
+  conf: 3
+- id: sumco
+  name: SUMCO
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 1
+  basis: シリコンウェーハの大手（要検証）
+  conf: 3
+- id: jsr
+  name: JSR
+  country: 日本
+  listing: 非上場（要確認）
+  tier: 2
+  basis: フォトレジスト材料
+  conf: 3
+- id: tok
+  name: 東京応化工業
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 1
+  basis: フォトレジストの大手（要検証）
+  conf: 3
+- id: resonac
+  name: レゾナック
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 1
+  basis: 半導体後工程材料の大手（要検証）
+  conf: 3
+- id: ajinomoto
+  name: 味の素
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 1
+  basis: ABF（層間絶縁材）の主要供給元（要検証）
+  conf: 3
+- id: ibiden
+  name: イビデン
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 1
+  basis: ICパッケージ基板の大手（要検証）
+  conf: 3
+- id: murata
+  name: 村田製作所
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 1
+  basis: 積層セラミックコンデンサの世界的大手（要検証）
+  conf: 3
+- id: tdk
+  name: TDK
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 2
+  basis: 電子部品の大手
+  conf: 3
+- id: kyocera
+  name: 京セラ
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 2
+  basis: 電子部品・半導体関連部材
+  conf: 3
+- id: rohm
+  name: ローム
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 2
+  basis: パワー半導体など
+  conf: 3
+- id: bbtower
+  name: ブロードバンドタワー
+  country: 日本
+  listing: 東証（要確認）
+  tier: 2
+  basis: 国内のデータセンター事業者
+  conf: 3
+- id: highreso
+  name: ハイレゾ
+  country: 日本
+  listing: 東証グロース（要確認）
+  tier: 2
+  basis: 国産GPUクラウド
+  conf: 3
+- id: freee
+  name: freee
+  country: 日本
+  listing: 東証グロース（要確認）
+  tier: 2
+  basis: 会計SaaSでAI機能を提供
+  conf: 3
+- id: moneyforward
+  name: マネーフォワード
+  country: 日本
+  listing: 東証グロース（要確認）
+  tier: 2
+  basis: 会計・経費SaaSでAI機能を提供
+  conf: 3
+- id: mercari
+  name: メルカリ
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 2
+  basis: AIアシスタント等を自社サービスに搭載
+  conf: 3
+- id: recruit
+  name: リクルートホールディングス
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 2
+  basis: AI研究所を持ち自社サービスに搭載
+  conf: 3
+- id: brainpad
+  name: ブレインパッド
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 2
+  basis: データ活用・AI導入支援
+  conf: 3
+- id: headwaters
+  name: ヘッドウォータース
+  country: 日本
+  listing: 東証グロース（要確認）
+  tier: 2
+  basis: 生成AI導入・開発支援
+  conf: 3
+- id: fronteo
+  name: FRONTEO
+  country: 日本
+  listing: 東証グロース（要確認）
+  tier: 2
+  basis: 自然言語処理AI（独自エンジン）
+  conf: 3
+- id: cinnamon
+  name: シナモンAI
+  country: 日本
+  listing: 非上場（要確認）
+  tier: 2
+  basis: 文書処理AIを企業向けに提供
+  conf: 3
+- id: cybozu
+  name: サイボウズ
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 2
+  basis: 業務アプリでAI機能を提供
+  conf: 3
+- id: nms
+  name: 日本マイクロソフト
+  country: 日本
+  listing: 非上場（Microsoft の日本法人）
+  tier: 2
+  basis: Azure・Copilot の国内提供
+  conf: 3
+- id: nora
+  name: 日本オラクル
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 2
+  basis: OCI の国内提供
+  conf: 3
+- id: awsj
+  name: アマゾン ウェブ サービス ジャパン
+  country: 日本
+  listing: 非上場（AWS の日本法人）
+  tier: 2
+  basis: AWS の国内提供
+  conf: 3
+- id: gcj
+  name: グーグル・クラウド・ジャパン
+  country: 日本
+  listing: 非上場（Google の日本法人）
+  tier: 2
+  basis: Google Cloud の国内提供
+  conf: 3
+- id: pconnect
+  name: パナソニック コネクト
+  country: 日本
+  listing: 非上場（パナソニック HD の子会社）
+  tier: 2
+  basis: 現場ソリューションにAIを活用
+  conf: 3
+- id: fixstars
+  name: フィックスターズ
+  country: 日本
+  listing: 東証（要確認）
+  tier: 2
+  basis: GPU・AI向けの高速化ソフト
+  conf: 3
+- id: denso
+  name: デンソー（JASM への出資者）
+  country: 日本
+  listing: 東証プライム（要確認）
+  tier: 3
+  basis: JASM への出資者（親会社・投資家の枠）
+  conf: 3
