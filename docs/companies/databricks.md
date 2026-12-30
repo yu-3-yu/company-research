@@ -15,7 +15,9 @@
 | サービス名 | Data Intelligence Platform（Mosaic AI）、Lakehouse、Lakebase、Genie、Agent Bricks、Unity Catalog | <span class="badge badge-2">二次</span> |
 | 国（本社） | 米国（サンフランシスコ） | <span class="badge badge-2">二次</span> |
 | 上場区分 | 非上場 | <span class="badge badge-2">二次</span> |
-| 設立・代表者・従業員数 | 未確認（今回の調査では確認していない） | <span class="badge badge-3">未確認</span> |
+| 設立 | 2013年（公式会社概要ページ） | <span class="badge badge-1">一次</span> |
+| 本社所在地 | サンフランシスコ（公式会社概要ページ） | <span class="badge badge-1">一次</span> |
+| 代表者・従業員数 | 未確認（公式会社概要ページに記載なし） | <span class="badge badge-3">未確認</span> |
 
 ## 事業内容
 
@@ -94,3 +96,4 @@
 - [HPCwire: Databricks と Anthropic の提携](https://www.hpcwire.com/aiwire/2025/03/26/databricks-and-anthropic-sign-landmark-deal-to-bring-claude-models-to-data-intelligence-platform/)
 - [TechCrunch: Databricks と OpenAI の提携](https://techcrunch.com/2025/09/25/databricks-will-bake-openai-models-into-its-products-in-100m-bet-to-spur-enterprise-adoption/)
 - [Contrary Research: Databricks](https://research.contrary.com/reports/databricks)
+- [Databricks: About us（公式）](https://www.databricks.com/company/about-us)（本文を確認）

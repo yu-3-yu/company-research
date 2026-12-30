@@ -15,6 +15,10 @@
 | サービス名 | Snapdragon、車載・IoT 向けチップ、AI200/AI250（データセンター向け推論） | <span class="badge badge-2">二次</span> |
 | 国（本社） | 米国（カリフォルニア州サンディエゴ） | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（NASDAQ: QCOM）。9月末決算 | <span class="badge badge-2">二次</span> |
+| 設立 | 1985年にカリフォルニア州で設立、1991年にデラウェア州へ再設立（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 本社所在地 | 5775 Morehouse Dr, San Diego, California（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 代表者 | Cristiano Amon（社長兼 CEO。2021年6月から） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 約 57,000 人（正社員・パート・臨時を含む、2026年9月27日時点） | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -86,3 +90,4 @@
 - [Qualcomm: 決算発表のお知らせ（2026年11月）](https://www.qualcomm.com/news/releases/2026/11/qualcomm-earnings-release-available-on-company-s-investor-relati)（検索結果の要約のみ確認）
 - [Qualcomm: Humain との AI インフラ展開（2025年10月）](https://www.qualcomm.com/news/releases/2025/10/humain-and-qualcomm-to-deploy-ai-infrastructure-in-saudi-arabia-)（検索結果の要約のみ確認）
 - [TechRepublic: Qualcomm Unveils AI Chips](https://techrepublic.com/article/news-qualcomm-unveils-ai-chips-to-rival-nvidia-amd)（検索結果の要約のみ確認）
+- [SEC EDGAR: Qualcomm FY2026（2026年9月期） Form 10-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/qcom-20260927.htm)（本文を確認。基本情報の補完に使用）

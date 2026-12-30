@@ -15,6 +15,9 @@
 | サービス名 | Instinct（AI 向け GPU）、EPYC（サーバー CPU）、Ryzen、Embedded | <span class="badge badge-1">一次</span> |
 | 国（本社） | 米国（カリフォルニア州サンタクララ） | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（NASDAQ: AMD） | <span class="badge badge-1">一次</span> |
+| 設立 | 1969年5月1日にデラウェア州で設立、1972年に株式公開（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 本社所在地 | 2485 Augustine Drive, Santa Clara, California（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 約 31,000 人（2025年12月27日時点） | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -88,3 +91,4 @@ AI 向け GPU では [NVIDIA](nvidia.md) が市場の中心で、AMD はその�
 - [OpenAI: AMD との戦略提携](https://openai.com/index/openai-amd-strategic-partnership)
 - [RCR Tech: AMD expects $100 billion in data center revenues by 2030](https://rcrtech.com/ai-infrastructure-news/amd-100-billion-data-center-ceo/)
 - [Pulse 2.0: AMD Q3 2026](https://pulse2.com/amd-q3-2026/)
+- [SEC EDGAR: AMD 2025年12月期 Form 10-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm)（本文を確認。基本情報の補完に使用）

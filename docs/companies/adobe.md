@@ -16,7 +16,9 @@ Photoshop、Illustrator、Acrobat などのクリエイティブ・文書ソフ�
 | 国（本社） | 米国 | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（NASDAQ: ADBE）。決算期は 11 月末 | <span class="badge badge-2">二次</span> |
 | 代表者 | 決算リリースの参照箇所では CEO を Anil Chakravarthy、暫定 CFO を Steve Day と記載（要再確認） | <span class="badge badge-3">未確認</span> |
-| 設立・従業員数 | 未確認 | <span class="badge badge-3">未確認</span> |
+| 設立 | 未確認（10-K はデラウェア州法人と記載するが設立年の記載を確認できず） | <span class="badge badge-3">未確認</span> |
+| 本社所在地 | San Jose, California（345 Park Avenue。Form 10-K） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 31,360 人（2025年11月28日時点） | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -92,3 +94,4 @@ Photoshop、Illustrator、Acrobat などのクリエイティブ・文書ソフ�
 ## 出典一覧
 
 - [SEC: Adobe 8-K Exhibit 99.1（2026年度 第4四半期・通期決算）](https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm)
+- [SEC EDGAR: Adobe FY2025（2025年11月期） Form 10-K](https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/adbe-20251128.htm)（本文を確認。基本情報の補完に使用）

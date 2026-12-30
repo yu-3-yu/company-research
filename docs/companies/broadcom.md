@@ -16,7 +16,9 @@
 | 国（本社） | 米国 | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（NASDAQ: AVGO）。決算期は 10 月末〜11 月初め（2026年度は 2026年11月 1 日終了） | <span class="badge badge-1">一次</span> |
 | 代表者 | Hock Tan（決算リリースに CEO として引用） | <span class="badge badge-1">一次</span> |
-| 設立・従業員数 | 未確認 | <span class="badge badge-3">未確認</span> |
+| 設立 | 未確認（10-K に設立年の記載を確認できず） | <span class="badge badge-3">未確認</span> |
+| 本社所在地 | Palo Alto, California（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 約 31,000 人（2026年11月 1 日時点） | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -90,3 +92,4 @@ AI 向けでは [NVIDIA](nvidia.md) の GPU に対し、顧客ごとに設計す
 ## 出典一覧
 
 - [SEC: Broadcom 8-K Exhibit 99.1（2026年度 第4四半期・通期決算）](https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm)
+- [SEC EDGAR: Broadcom FY2026（2026年11月 1 日期） Form 10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm)（本文を確認。基本情報の補完に使用）

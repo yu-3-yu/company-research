@@ -14,7 +14,7 @@
 | 企業名 | ルネサスエレクトロニクス株式会社 | <span class="badge badge-2">二次</span> |
 | サービス名 | マイコン、車載/産業向け半導体、デジタル電源、メモリインタフェース | <span class="badge badge-2">二次</span> |
 | 国（本社） | 日本 | <span class="badge badge-2">二次</span> |
-| 設立・本社・代表者・従業員数 | 未確認 | <span class="badge badge-3">未確認</span> |
+| 設立・本社・代表者・従業員数 | 設立 2002年11月1日（営業開始 2010年4月1日）。本社 東京都江東区豊洲3-2-24 豊洲フォレシア。代表執行役社長兼CEO 柴田 英利（時点記載なし）。従業員 21,629 名（連結、2025年12月末） | <span class="badge badge-1">一次</span> |
 | 上場区分 | 東証プライム 6723。12月期決算 | <span class="badge badge-2">二次</span> |
 
 ## 事業内容
@@ -86,3 +86,4 @@
 - [EE Times Japan（Yahoo!ニュース）](https://news.yahoo.co.jp/articles/ee56399dbae2f30b6017b4974ac086649a84a598)（検索結果の要約のみ確認）
 - [BigGo: 3Q 決算説明会](https://finance.biggo.jp/news/JP_6723.T_2026-10-29)（検索結果の要約のみ確認）
 - [ルネサス 決算説明資料（TDnet）](https://www.release.tdnet.info/inbs/140120261028557723.pdf)（取得できず、検索結果の要約のみ確認）
+- [ルネサス エレクトロニクス: 会社概要](https://www.renesas.com/ja/about/profile)

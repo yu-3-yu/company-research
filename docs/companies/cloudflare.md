@@ -16,7 +16,9 @@
 | 国（本社） | 米国 | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（NYSE: NET）。12月決算 | <span class="badge badge-2">二次</span> |
 | 代表者 | Matthew Prince（共同創業者・CEO） | <span class="badge badge-1">一次</span> |
-| 設立・従業員数 | 未確認 | <span class="badge badge-3">未確認</span> |
+| 設立 | 2009年7月にデラウェア州で設立（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 本社所在地 | 101 Townsend Street, San Francisco, California（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 5,156 人（正社員、2025年12月31日時点） | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -89,3 +91,4 @@ CDN ではAkamai、Fastly、Amazon CloudFront などと競合し、セキュリ�
 - [Cloudflare: 2026年第3四半期決算（SEC 8-K 添付資料 99.1）](https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000060/q326exhibit991.htm)
 - [Zacks 等の集計（10 万ドル超の顧客数）](https://www.zacks.com/stock/news/3025614/)（検索結果の要約のみ確認）
 - [Cloudflare ブログ: Forrester WAF リーダー選定（2025年3月）](https://blog.cloudflare.com/cloudflare-named-leader-waf-forrester-2025/)（登録済みデータの出典。本ページ作成時に再取得はしていない）
+- [SEC EDGAR: Cloudflare 2025年12月期 Form 10-K](https://www.sec.gov/Archives/edgar/data/1477333/000147733326000016/cloud-20251231.htm)（本文を確認。基本情報の補完に使用）

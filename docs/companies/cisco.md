@@ -15,6 +15,10 @@
 | サービス名 | ネットワーク機器（Catalyst、Meraki 等）、AI インフラ、Splunk（ログ分析・SIEM）、セキュリティ（Talos、Secure Access） | <span class="badge badge-2">二次</span> |
 | 国（本社） | 米国（カリフォルニア州サンノゼ） | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（NASDAQ: CSCO）。決算期は7月末（2027年度は2026年7月末〜） | <span class="badge badge-2">二次</span> |
+| 設立 | 1984年にカリフォルニア州で設立、2021年にデラウェア州へ再設立（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 本社所在地 | 170 West Tasman Drive, San Jose, California（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 代表者 | Chuck Robbins（会長兼 CEO。2015年7月から CEO） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 約 82,400 人（2026年7月25日時点） | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -99,3 +103,4 @@
 - [Cisco 2026 Annual Report](https://www.cisco.com/c/dam/en_us/about/annual-report/2026-cisco-full-annual-report.pdf)（本文を確認）
 - [Investing.com: Cisco Q4 FY2026 slides](https://www.investing.com/news/company-news/cisco-q4-fy2026-slides-ai-orders-surge-45x-networking-supercycle-93CH-4856380)
 - [SiliconANGLE: xAI raises $20B](https://siliconangle.com/2026/01/06/xai-raises-20b-funding-round-backed-nvidia-cisco/)
+- [SEC EDGAR: Cisco FY2026（2026年7月期） Form 10-K](https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/csco-20260725.htm)（本文を確認。基本情報の補完に使用）

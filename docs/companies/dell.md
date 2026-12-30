@@ -15,6 +15,8 @@
 | サービス名 | PowerEdge（AI サーバー）、Dell AI Factory、ストレージ、PC | <span class="badge badge-2">二次</span> |
 | 国（本社） | 米国（テキサス州ラウンドロック） | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（NYSE: DELL）。1月末決算 | <span class="badge badge-2">二次</span> |
+| 本社所在地 | One Dell Way, Round Rock, Texas（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 約 97,000 人（2026年1月30日時点） | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -88,3 +90,4 @@ AI サーバーでは [HPE](hpe.md)、Supermicro、Lenovo などと競合しま�
 - [SEC: Dell 10-Q（2026年10月30日期）](https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000054/dell-20261030.htm)（検索結果の要約のみ確認）
 - [Dell: Dell Technologies World 2026 発表まとめ](https://www.dell.com/en-us/blog/dell-technologies-world-2026-enterprise-ai-announcements-this-week/)（検索結果の要約のみ確認）
 - [ITPro: Dell AI Factory 拡張（GTC 2026）](https://www.itpro.com/infrastructure/dell-technologies-unveils-massive-expansion-to-dell-ai-factory-with-nvidia-at-gtc-2026)（検索結果の要約のみ確認）
+- [SEC EDGAR: Dell FY2026（2026年1月期） Form 10-K](https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm)（本文を確認。基本情報の補完に使用）

@@ -15,7 +15,7 @@
 | サービス名 | Sakana Fugu、Sakana Code、The AI Scientist（研究） | <span class="badge badge-1">一次</span> |
 | 国（本社） | 日本（東京） | <span class="badge badge-1">一次</span> |
 | 上場区分 | 非上場（2027年秋の上場準備との報道があるが会社は未発表） | <span class="badge badge-3">未確認</span> |
-| 設立・代表者・従業員数 | 本ページでは未確認（公式トップに記載なし） | <span class="badge badge-3">未確認</span> |
+| 設立・代表者・本社 | 設立 2023年7月。共同創業者 CEO David Ha、会長 Ren Ito（Corporate Info 記載）。本社 東京都港区麻布台1-3-1 麻布台ヒルズ 森JPタワー22階。従業員数は記載なし（未確認） | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -83,3 +83,4 @@
 - [Sakana AI: 公式サイト](https://sakana.ai/)
 - [ITmedia: Sakana AI 約 45 億円調達（2024年1月）](https://www.itmedia.co.jp/news/article/2401/16/1240116144/)（検索結果の要約のみ確認）
 - [THE BRIDGE: Sakana AI シリーズ A（2024年9月）](https://thebridge.jp/2024/09/sakana-ai-series-a2-round-funding)（検索結果の要約のみ確認）
+- [Sakana AI: Corporate Info](https://sakana.ai/company-info/)

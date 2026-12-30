@@ -14,6 +14,8 @@
 | 企業名 | International Business Machines Corporation（IBM） | <span class="badge badge-2">二次</span> |
 | サービス名 | watsonx、IBM Z、Red Hat（[別ページ](redhat.md)）、HashiCorp、Confluent、IBM Consulting | <span class="badge badge-2">二次</span> |
 | 国（本社） | 米国（ニューヨーク州アーモンク） | <span class="badge badge-2">二次</span> |
+| 設立 | 1911年（Computing-Tabulating-Recording Company として。1924年に IBM へ改称） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 27万人超（公式ページの記載。時点の明記なし） | <span class="badge badge-1">一次</span> |
 | 上場区分 | 上場（NYSE: IBM）。12月末決算 | <span class="badge badge-2">二次</span> |
 
 ## 事業内容
@@ -88,3 +90,4 @@ HashiCorp（Terraform、Vault）は IBM が買収した製品群で、Vault は 
 - [Zacks: IBM Q3](https://www.zacks.com/stock/news/3012560/ibm-beats-q3-earnings-estimates-on-software-infrastructure-growth)
 - [TechNews: IBM Q3 後の株価](https://finance.technews.tw/2026/10/22/ibm-q3-earnings-positives-weak-gross-margin-after-hours-stock-falls-4-percent/)
 - [Yahoo Finance: IBM completes Confluent acquisition](https://finance.yahoo.com/news/ibm-completes-11bn-confluent-acquisition-101728540.html)
+- [IBM About](https://www.ibm.com/about)（設立・従業員数）

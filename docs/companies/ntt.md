@@ -13,6 +13,8 @@ NTT ドコモ、NTT 東西、NTT データを束ねる国内最大級の通信�
 |---|---|---|
 | 企業名 | 日本電信電話株式会社（NTT） | <span class="badge badge-2">二次</span> |
 | 国（本社） | 日本（東京） | <span class="badge badge-2">二次</span> |
+| 代表者 | 代表取締役社長 島田 明（NTT株式会社） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 344,196 人（NTTグループ、2026年3月末時点） | <span class="badge badge-1">一次</span> |
 | 上場区分 | 上場（東証 9432）。決算期は3月 | <span class="badge badge-2">二次</span> |
 | 主な事業会社 | NTT ドコモ（総合 ICT）、NTT データグループ（グローバル・ソリューション）、NTT 東日本・西日本（地域通信） | <span class="badge badge-2">二次</span> |
 
@@ -83,3 +85,4 @@ NTT ドコモ、NTT 東西、NTT データを束ねる国内最大級の通信�
 
 - [NTT: 2026年度第2四半期 決算短信](https://group.ntt/jp/ir/library/results/2026/pdf/fy2026q2kessan1104.pdf)（原本。本文は読み取れず、検索結果の抜粋のみ）
 - [Business Network: NTT、ドコモの収益改善を受け通期予想を上方修正](https://businessnetwork.jp/article/38355/)
+- [NTT グループ公式トップ](https://www.group.ntt/jp/)（代表者・従業員数）

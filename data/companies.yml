@@ -418,6 +418,7 @@
   listing: 'NYSE: VRT（米国上場）'
   note: 本社所在地（米オハイオ州）は今回未確認。数値は報道経由
   checked: 2026-12
+  page: vertiv.md
 - id: seagate
   name: Seagate
   country: 米国
@@ -445,6 +446,7 @@
   listing: 'Nasdaq: EQIX（米国上場、REIT）'
   note: 『最大手』の順位根拠（他社比較）は未確認のため『最大手級』を維持。SEC 8-K が原典
   checked: 2026-12
+  page: equinix.md
 - id: cognizant
   name: Cognizant
   country: 米国
@@ -653,6 +655,7 @@
   tier: 1
   basis: EUV マスク検査装置の主要事業者
   conf: 2
+  page: lasertec.md
 - id: disco
   name: ディスコ
   country: 日本
@@ -775,6 +778,7 @@
   tier: 1
   basis: 光ファイバー・データセンター向け配線の大手
   conf: 2
+  page: fujikura.md
 - id: furukawa
   name: 古河電気工業
   country: 日本
@@ -783,6 +787,7 @@
   tier: 1
   basis: 光ファイバー・ケーブルの大手
   conf: 2
+  page: furukawa.md
 - id: sei
   name: 住友電気工業
   country: 日本
@@ -791,6 +796,7 @@
   tier: 1
   basis: 光ファイバー・ケーブルの大手
   conf: 2
+  page: sei.md
 - id: toshiba
   name: 東芝
   country: 日本
@@ -872,6 +878,7 @@
   tier: 1
   basis: 光通信の売上が拡大（2025年 Q4 約17億ドル、前年比+24%）。Meta と最大60億ドルの契約（二次）。世界シェアは未確認
   conf: 2
+  page: corning.md
 - id: appliedmaterials
   name: Applied Materials
   country: 米国
@@ -880,6 +887,7 @@
   tier: 1
   basis: 2025年の製造装置売上で世界2位（TechInsights、二次）
   conf: 2
+  page: appliedmaterials.md
 - id: lam
   name: Lam Research
   country: 米国
@@ -904,6 +912,7 @@
   tier: 1
   basis: EDA は Synopsys・Cadence・Siemens EDA の3社で85%超（二次）
   conf: 2
+  page: synopsys.md
 - id: cadence
   name: Cadence Design Systems
   country: 米国
@@ -1013,6 +1022,7 @@
   tier: 1
   basis: 枚葉洗浄装置で世界シェア1位と同社の統合報告書に記載（二次）
   conf: 2
+  page: screen.md
 - id: ebara
   name: 荏原製作所
   country: 日本
@@ -1061,6 +1071,7 @@
   tier: 1
   basis: シリコンウェーハで世界首位（約26%）、フォトレジストで世界3位級（日経調査の二次報道）
   conf: 2
+  page: shinetsu.md
 - id: sumco
   name: SUMCO
   country: 日本
@@ -1069,6 +1080,7 @@
   tier: 1
   basis: シリコンウェーハで世界2位（約18%、日経調査の二次報道）
   conf: 2
+  page: sumco.md
 - id: jsr
   name: JSR
   country: 日本

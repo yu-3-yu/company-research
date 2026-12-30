@@ -13,6 +13,10 @@ NTT グループの海外・グローバル IT サービスを担う大手 SI �
 |---|---|---|
 | 企業名 | 株式会社 NTTデータグループ | <span class="badge badge-2">二次</span> |
 | 国（本社） | 日本 | <span class="badge badge-2">二次</span> |
+| 設立 | 1988年5月23日 | <span class="badge badge-1">一次</span> |
+| 本社 | 東京都江東区豊洲3-3-3 豊洲センタービル | <span class="badge badge-1">一次</span> |
+| 代表者 | 代表取締役社長 中山 和彦 | <span class="badge badge-1">一次</span> |
+| 従業員数 | 201,140 人（グループ全体、2026年3月31日時点） | <span class="badge badge-1">一次</span> |
 | 親会社 | 日本電信電話（NTT）。TOB 後に 100% 保有 | <span class="badge badge-2">二次</span> |
 | 上場区分 | **非上場**（上場廃止。日付は解説記事で 2025年9月26日、公式開示は未確認） | <span class="badge badge-3">未確認</span> |
 
@@ -89,3 +93,4 @@ NTT グループの海外・グローバル IT サービスを担う大手 SI �
 - [M&A Online: NTT、NTTデータグループにTOB開始](https://maonline.jp/tobnews/2025_049a)
 - [the-shashi: NTTによるNTTデータグループの完全子会社化](https://the-shashi.com/tse/9432/decisions/ntt-data-2025/)
 - [JPX 開示: 2025年度決算短信等](https://www2.jpx.co.jp/disc/96130/140120250801527256.pdf)
+- [NTTデータグループ: 会社概要](https://www.nttdata.com/global/ja/about-us/profile)（設立・本社・代表者・従業員数）

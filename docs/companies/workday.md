@@ -15,7 +15,9 @@
 | サービス名 | Workday HCM、Financial Management、Student、Prism Analytics、AI エージェント、Sana | <span class="badge badge-1">一次</span> |
 | 国（本社） | 米国 | <span class="badge badge-2">二次</span> |
 | 代表者 | Aneel Bhusri（共同創業者、2026年2月9日に CEO 復帰。前任の Carl Eschenbach は退任し戦略顧問） | <span class="badge badge-1">一次</span> |
-| 設立・本社所在地・従業員数 | 未確認（今回の調査では出典を読めていません） | <span class="badge badge-3">未確認</span> |
+| 設立 | 未確認（10-K に設立年の記載を確認できず） | <span class="badge badge-3">未確認</span> |
+| 本社所在地 | 6110 Stoneridge Mall Road, Pleasanton, California（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 21,000 人超（2026年1月31日時点） | <span class="badge badge-1">一次</span> |
 | 上場区分 | 上場（NASDAQ: WDAY）。1月期決算 | <span class="badge badge-2">二次</span> |
 
 ## 事業内容
@@ -95,3 +97,4 @@
 - [Morningstar（PR Newswire）: Workday 第3四半期決算](https://www.morningstar.com/news/pr-newswire/20261124la05575/workday-announces-fiscal-2027-third-quarter-financial-results)（検索結果の要約のみ確認）
 - [Fortune: Bhusri の報酬](https://fortune.com/2026/02/13/workday-founder-aneel-bhusri-billionaire-pay-package/)（検索結果の要約のみ確認）
 - [Josh Bersin: Workday の再構築](https://joshbersin.com/2026/04/the-reinvention-of-workday-from-system-of-record-to-platform-of-agents/)（検索結果の要約のみ確認）
+- [SEC EDGAR: Workday FY2026（2026年1月期） Form 10-K](https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-20260131.htm)（本文を確認。基本情報の補完に使用）

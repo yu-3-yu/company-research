@@ -15,7 +15,7 @@ EC・金融（カード、銀行、証券）・モバイルを一つの経済圏
 | サービス名 | 楽天市場、楽天カード、楽天銀行・証券、楽天モバイル、Rakuten AI | <span class="badge badge-2">二次</span> |
 | 国（本社） | 日本（東京） | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（東証: 4755）。12月末決算 | <span class="badge badge-1">一次</span> |
-| 設立・代表者・従業員数 | 本ページでは未確認 | <span class="badge badge-3">未確認</span> |
+| 設立・代表者・本社・従業員数 | 設立 1997年2月7日。代表取締役会長兼社長 三木谷 浩史。本社 東京都世田谷区玉川1-14-1 楽天クリムゾンハウス。従業員 9,989 名（単体）、29,419 名（連結）（2025年12月31日現在）。資本金 4,595 億 800 万円 | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -88,3 +88,4 @@ EC・金融（カード、銀行、証券）・モバイルを一つの経済圏
 - [楽天グループ: 2026年12月期 第3四半期決算短信](https://corp.rakuten.co.jp/investors/assets/doc/documents/26Q3tanshin_J.pdf)（数値部分のみ判読）
 - [楽天グループ: 楽天シンフォニーとシスコの提携（2022年3月）](https://corp.rakuten.co.jp/news/press/2022/0301_01.html)（検索結果の要約のみ確認）
 - [ケータイ Watch: 楽天グループ 第3四半期](https://k-tai.watch.impress.co.jp/docs/news/2156437.html)（検索結果の要約のみ確認）
+- [楽天グループ: 会社概要](https://corp.rakuten.co.jp/about/)

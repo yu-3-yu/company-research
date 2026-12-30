@@ -14,7 +14,7 @@ CPU とファウンドリ（半導体受託製造）の大手です。**2026年Q
 | 企業名 | Intel Corporation | <span class="badge badge-2">二次</span> |
 | サービス名 | Xeon・Gaudi（データセンター/AI）、Core Ultra（PC 向け、Panther Lake）、Intel Foundry | <span class="badge badge-2">二次</span> |
 | 国（本社） | 米国（カリフォルニア州サンタクララ） | <span class="badge badge-2">二次</span> |
-| 代表者 | Lip-Bu Tan（CEO） | <span class="badge badge-2">二次</span> |
+| 代表者 | Lip-Bu Tan（CEO。2025年3月から。Form 10-K） | <span class="badge badge-1">一次</span> |
 | 上場区分 | 上場（NASDAQ: INTC）。12月期決算 | <span class="badge badge-2">二次</span> |
 
 ## 事業内容
@@ -90,3 +90,4 @@ CPU では AMD、Arm 系（Apple、Qualcomm 等）と競合し、AI アクセラ
 - [CNBC: Intel aims to find clients and catch TSMC with new chip fab in Arizona](https://www.cnbc.com/2025/12/19/intel-aims-to-find-clients-and-catch-tsmc-with-new-chip-fab-in-arizona.html)
 - [CNBC: Intel gives first look at new chips: Panther Lake, Clearwater Forest](https://www.cnbc.com/2025/10/09/intel-chips-panther-lake-clearwater-forest.html)
 - [Invezz: Intel stock has already doubled the value of US government's stake](https://invezz.com/news/2026/01/09/intel-stock-has-already-doubled-the-value-of-us-governments-stake/)
+- [SEC EDGAR: Intel 2025年12月期 Form 10-K](https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm)（本文を確認。代表者の確認に使用）

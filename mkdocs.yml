@@ -134,5 +134,17 @@ nav:
     - Rapidus: companies/rapidus.md
     - ディスコ: companies/disco.md
     - 村田製作所: companies/murata.md
+    - レーザーテック: companies/lasertec.md
+    - SCREENホールディングス: companies/screen.md
+    - 信越化学工業: companies/shinetsu.md
+    - SUMCO: companies/sumco.md
+    - フジクラ: companies/fujikura.md
+    - 古河電気工業: companies/furukawa.md
+    - 住友電気工業: companies/sei.md
+    - Equinix: companies/equinix.md
+    - Vertiv: companies/vertiv.md
+    - Corning: companies/corning.md
+    - Applied Materials: companies/appliedmaterials.md
+    - Synopsys: companies/synopsys.md
   - 運用:
     - 新しい企業を追加する: guide.md

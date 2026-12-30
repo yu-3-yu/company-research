@@ -15,6 +15,10 @@
 | サービス名 | Falcon Platform（EDR/XDR、Falcon Complete MDR、Falcon Next-Gen SIEM） | <span class="badge badge-2">二次</span> |
 | 国（本社） | 米国 | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（NASDAQ: CRWD）。決算期は1月末 | <span class="badge badge-2">二次</span> |
+| 本社所在地 | 206 E. 9th Street, Suite 1400, Austin, Texas（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 代表者 | George Kurtz（共同創業者・社長兼 CEO） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 10,698 人（正社員、2026年1月31日時点） | <span class="badge badge-1">一次</span> |
+| 設立 | 未確認（10-K に設立年の記載を確認できず） | <span class="badge badge-3">未確認</span> |
 
 ## 事業内容
 
@@ -86,3 +90,4 @@
 - [CrowdStrike IR: CrowdStrike to Acquire Zscaler](https://ir.crowdstrike.com/news-releases/news-release-details/crowdstrike-acquire-zscaler-bringing-network-security-and-zero)（検索結果の要約のみ確認）
 - [Zacks: CrowdStrike Q3 Earnings Call Details $43.9 Billion Zscaler Deal](https://www.zacks.com/stock/news/3038635/crowdstrike-q3-earnings-call-details-439-billion-zscaler-deal)
 - [GuruFocus: CrowdStrike Q3 FY2027](https://www.gurufocus.com/news/9214586/crowdstrike-holdings-inc-reports-q3-fiscal-2027-earnings-revenue-of-158-billion-beats-estimates-gaap-eps-of-002-surpasses-expectations)
+- [SEC EDGAR: CrowdStrike FY2026（2026年1月期） Form 10-K](https://www.sec.gov/Archives/edgar/data/1535527/000153552726000010/crwd-20260131.htm)（本文を確認。基本情報の補完に使用）

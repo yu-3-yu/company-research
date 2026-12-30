@@ -14,6 +14,7 @@ Linux（RHEL）とコンテナ基盤（OpenShift）のオープンソース企�
 | 企業名 | Red Hat, Inc.（IBM の子会社） | <span class="badge badge-2">二次</span> |
 | サービス名 | OpenShift / OpenShift AI、Red Hat Enterprise Linux（RHEL）、Red Hat AI | <span class="badge badge-1">一次</span> |
 | 国（本社） | 米国（ノースカロライナ州ローリー） | <span class="badge badge-2">二次</span> |
+| 設立 | 1993年。2019年から IBM 傘下 | <span class="badge badge-1">一次</span> |
 | 親会社 | IBM（2019年に買収） | <span class="badge badge-2">二次</span> |
 | 上場区分 | 非上場（IBM の子会社） | <span class="badge badge-2">二次</span> |
 
@@ -71,3 +72,4 @@ Linux（RHEL）とコンテナ基盤（OpenShift）のオープンソース企�
 - [Red Hat 報道発表（日本語）: Red Hat AI の進化](https://www.redhat.com/ja/about/press-releases/red-hat-unites-builders-and-operators-agentic-future-major-advancements-red-hat-ai)
 - [Red Hat 報道発表（日本語）: Red Hat AI Factory with NVIDIA](https://www.redhat.com/ja/about/press-releases/red-hat-ai-factory-nvidia-expands-support-new-class-autonomous-agents-enterprise)
 - [Forrester: Red Hat Summit 2026](https://www.forrester.com/blogs/red-hat-summit-2026-can-red-hat-win-its-claim-as-the-hybrid-ai-control-plane/)
+- [Red Hat: 会社情報](https://www.redhat.com/en/about/company)（設立）

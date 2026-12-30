@@ -16,7 +16,9 @@ Facebook・Instagram・WhatsApp を運営する広告収益型の巨大プラッ
 | 国（本社） | 米国 | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（NASDAQ: META） | <span class="badge badge-2">二次</span> |
 | 従業員数 | 66,775 人（2026年9月30日時点、前年比 -15%） | <span class="badge badge-1">一次</span> |
-| 設立・代表者 | 未確認（今回の調査では一次確認していない） | <span class="badge badge-3">未確認</span> |
+| 設立 | 2004年7月にデラウェア州で設立（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 本社所在地 | 1 Meta Way, Menlo Park, California（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 代表者 | Mark Zuckerberg（創業者・CEO）。2026年10月21日の決算リリースで「founder and CEO」と記載 | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -99,3 +101,4 @@ Facebook・Instagram・WhatsApp を運営する広告収益型の巨大プラッ
 - [RCR Wireless: CoreWeave と Meta](https://rcrwireless.com/20251001/ai-infrastructure/coreweave-meta-ai)
 - [Bloomberg: Meta と Google Cloud](https://www.bloomberg.com/news/articles/2025-08-22/meta-signs-10-billion-google-cloud-computing-deal-amid-ai-race)
 - [The Register: Meta のデータセンター計画](https://www.theregister.com/2025/07/15/meta_datacenter_build_plan/)
+- [SEC EDGAR: Meta 2025年12月期 Form 10-K](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm)（本文を確認。基本情報の補完に使用）

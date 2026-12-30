@@ -15,6 +15,9 @@ DRAM・NAND・HBM を手がける米国のメモリ大手です。**AI 需要で
 | サービス名 | DRAM、NAND、HBM（広帯域メモリ） | <span class="badge badge-2">二次</span> |
 | 国（本社） | 米国（アイダホ州ボイシ） | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（NASDAQ: MU）。8月末決算 | <span class="badge badge-2">二次</span> |
+| 本社所在地 | 8000 South Federal Way, Boise, Idaho（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 代表者 | Sanjay Mehrotra（会長兼 CEO。2017年5月就任） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 約 61,000 人（2026年9月 3 日時点） | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -86,3 +89,4 @@ HBM・DRAM では SK ハイニックス、サムスン電子と上位を争い�
 - [TIKR: HBM 2027 完売](https://www.tikr.com/blog/sold-out-of-hbm-for-calendar-2027-says-microns-ceo-samsungs-faster-hbm4e-comes-too-late-to-dent-it)（検索結果の要約のみ確認）
 - [TNW: 広島拡張着工](https://thenextweb.com/news/micron-breaks-ground-9-billion-hiroshima-expansion)（検索結果の要約のみ確認）
 - [Journal Arta: ニューヨーク州 250 億ドル計画](https://journalarta.com/en/2026/12/22/microns-25-billion-new-york-hbm-plan-puts-ai-memory-capacity-in-focus/)（検索結果の要約のみ確認）
+- [SEC EDGAR: Micron FY2026（2026年9月 3 日期） Form 10-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm)（本文を確認。基本情報の補完に使用）

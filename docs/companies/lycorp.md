@@ -15,7 +15,7 @@
 | サービス名 | LINE、Yahoo! JAPAN、PayPay、ZOZO、Agent i | <span class="badge badge-2">二次</span> |
 | 国（本社） | 日本（東京） | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（東証: 4689）。3月末決算 | <span class="badge badge-1">一次</span> |
-| 設立・代表者・従業員数 | 本ページでは未確認 | <span class="badge badge-3">未確認</span> |
+| 設立・代表者・本社 | 設立 1996年1月31日。代表取締役社長 CEO 出澤 剛。本社 東京都千代田区紀尾井町1-3 東京ガーデンテラス紀尾井町 紀尾井タワー。資本金 2,534 億 200 万円（2026年9月末）。従業員数は会社概要ページに記載なし（未確認） | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -83,3 +83,4 @@
 - [LINEヤフー: 2026年度第2四半期 決算説明資料](https://www.lycorp.co.jp/ja/ir/library/presentations/main/015/teaserItems2/02/linkList/02/link/jp2026q2_presentation.pdf)
 - [LINEヤフー: IR トップ](https://www.lycorp.co.jp/ja/ir/)
 - [LINEヤフー: 第2四半期決算説明会 質疑応答要旨](https://www.lycorp.co.jp/ja/ir/presentations/earnings/main/0112/teaserItems1/014/linkList/0/link/jp2026q1_qa.pdf)（検索結果の要約のみ確認）
+- [LINEヤフー: 会社概要](https://www.lycorp.co.jp/ja/company/overview/)

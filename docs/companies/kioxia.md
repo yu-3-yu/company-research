@@ -14,7 +14,7 @@ NAND フラッシュメモリの大手で、**AI データセンター向け SSD
 | 企業名 | キオクシアホールディングス株式会社 | <span class="badge badge-1">一次</span> |
 | サービス名 | NAND フラッシュメモリ、SSD | <span class="badge badge-2">二次</span> |
 | 国（本社） | 日本 | <span class="badge badge-2">二次</span> |
-| 設立・本社・代表者・従業員数 | 未確認 | <span class="badge badge-3">未確認</span> |
+| 設立・本社・代表者・従業員数 | 設立 2019年3月1日。本社 東京都港区芝浦3-1-21 田町ステーションタワーS。代表取締役社長 太田 裕雄。従業員 140 名（単体）、15,218 名（連結）（2026年3月31日現在）。資本金 348 億 400 万円（2026年9月30日） | <span class="badge badge-1">一次</span> |
 | 上場区分 | 東証プライム 285A。3月期決算 | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
@@ -84,3 +84,4 @@ NAND の大手の一つです。競合として [マイクロン](micron.md) が
 - [ITmedia: 設備投資を急がねば](https://www.itmedia.co.jp/business/articles/2611/02/news031.html)（検索結果の要約のみ確認）
 - [株探: キオクシア 上期最終](https://kabutan.jp/news/marketnews/?b=k202610300302)（検索結果の要約のみ確認）
 - [StockExpress: 初配当 90 円](https://stockexpress.jp/kioxia20261030/)（検索結果の要約のみ確認）
+- [キオクシアホールディングス: 会社概要](https://www.kioxia-holdings.com/ja-jp/about/company.html)

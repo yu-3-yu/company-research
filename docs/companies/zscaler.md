@@ -14,7 +14,10 @@
 | 企業名 | Zscaler, Inc. | <span class="badge badge-1">一次</span> |
 | サービス名 | Zero Trust Exchange（ZIA、ZPA、ZDX）、Red Canary（MDR・セキュリティ運用） | <span class="badge badge-2">二次</span> |
 | 国（本社） | 米国 | <span class="badge badge-2">二次</span> |
-| 設立・本社所在地・代表者・従業員数 | 未確認（今回の調査では出典を読めていません） | <span class="badge badge-3">未確認</span> |
+| 設立 | 2007年9月にデラウェア州で SafeChannel, Inc. として設立（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 本社所在地 | 120 Holger Way, San Jose, California（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 代表者 | Jay Chaudhry（CEO・会長） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 8,700 人超（2026年7月31日時点） | <span class="badge badge-1">一次</span> |
 | 上場区分 | 上場（NASDAQ: ZS）。7月期決算 | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
@@ -90,3 +93,4 @@ SSE/ZTNA では [Palo Alto Networks](paloalto.md)（Prisma）、[Fortinet](forti
 - [Zscaler IR: 同決算発表](https://ir.zscaler.com/node/16456)（検索結果の要約のみ確認）
 - [Zscaler: Red Canary 買収完了](https://ir.zscaler.com/node/15086)（検索結果の要約のみ確認。取得不可）
 - [Zscaler 日本法人: NTT ドコモグループ事例](https://www.zscaler.com/jp/press/ntt-docomo-group-customer-success)（登録済みデータ経由）
+- [SEC EDGAR: Zscaler FY2026（2026年7月期） Form 10-K](https://www.sec.gov/Archives/edgar/data/1713683/000171368326000157/zs-20260731.htm)（本文を確認。基本情報の補完に使用）

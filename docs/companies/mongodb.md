@@ -16,7 +16,7 @@ JSON に近い柔軟な形式でデータを扱う「ドキュメント型デー
 | 国（本社） | 米国 | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（NASDAQ: MDB）。決算期は 1 月末（FY2027 は 2027年1月期） | <span class="badge badge-2">二次</span> |
 | 代表者 | Dev Ittycheria（暫定の社長兼 CEO） | <span class="badge badge-2">二次</span> |
-| 設立・従業員数 | 未確認 | <span class="badge badge-3">未確認</span> |
+| 設立・本社・従業員数 | Delaware 州法人、2007年11月に 10gen, Inc. として設立。本社 1633 Broadway, 38th Floor, New York, NY。従業員 5,636 名（2026年1月31日現在） | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -91,3 +91,4 @@ JSON に近い柔軟な形式でデータを扱う「ドキュメント型デー
 - [Proactive Investors: MongoDB Investor Day（BofA）](https://www.proactiveinvestors.com/companies/news/1099397/mongodb-has-ai-momentum-on-its-side-bofa-says-following-investor-day-1099397.html)（検索結果の要約のみ確認）
 - [Quartr: MongoDB Investor Day 2026](https://quartr.com/events/mongodb-inc-mdb-investor-day-2026_3eHbKQDJ)（検索結果の要約のみ確認）
 - [MongoDB: Gartner Magic Quadrant リーダー](https://www.mongodb.com/ja-jp/resources/solutions/use-cases/gartner-magic-quadrant-leader)（登録済みデータの出典。本ページ作成時に再取得はしていない）
+- [SEC: MongoDB 10-K（2026年1月期、2026年3月11日提出）](https://www.sec.gov/Archives/edgar/data/1441816/000162828026016799/mdb-20260131.htm)

@@ -14,6 +14,8 @@ EC・広告・物流を持つ巨大企業で、IT 業界では世界最大のク
 | 企業名 | Amazon.com, Inc. | <span class="badge badge-1">一次</span> |
 | サービス名 | Amazon Web Services（AWS）、Amazon.com、広告、Prime など | <span class="badge badge-1">一次</span> |
 | 国（本社） | 米国（ワシントン州シアトル） | <span class="badge badge-2">二次</span> |
+| 代表者 | CEO: Andy Jassy | <span class="badge badge-1">一次</span> |
+| 従業員数 | 150万人超（公式ページの記載。時点の明記なし） | <span class="badge badge-1">一次</span> |
 | 上場区分 | 上場（NASDAQ: AMZN）。12月期決算 | <span class="badge badge-2">二次</span> |
 
 ## 事業内容
@@ -86,3 +88,4 @@ EC・広告・物流を持つ巨大企業で、IT 業界では世界最大のク
 - [Amazon: 2026年第3四半期 決算発表](https://aboutamazon.com/news/company-news/amazon-earnings-q3-2026-report)（直接確認）
 - [SEC: Amazon Form 8-K（2026年9月30日期 決算リリース）](https://www.sec.gov/Archives/edgar/data/0001018724/000101872426000038/amzn-20260930xex991.htm)（検索結果の要約のみ）
 - [Anadolu Agency: Amazon Q3](https://www.aa.com.tr/en/economy/amazon-net-sales-surge-12-to-202b-in-q3-as-cloud-unit-accelerates/4105482)（純利益・AWS 営業利益。検索結果の要約のみ）
+- [Amazon: About us](https://www.aboutamazon.com/about-us)（代表者・従業員数）

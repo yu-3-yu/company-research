@@ -15,7 +15,10 @@ CRM（顧客管理）クラウドの最大手で、AI エージェント製品�
 | サービス名 | Agentforce（Agentforce 360 Platform）、Sales / Service / Marketing Cloud、Data Cloud、Informatica | <span class="badge badge-2">二次</span> |
 | 国（本社） | 米国（サンフランシスコ） | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（NYSE: CRM）。1月末決算 | <span class="badge badge-2">二次</span> |
-| 設立・代表者・従業員数 | 未確認（今回の調査では確認していない） | <span class="badge badge-3">未確認</span> |
+| 設立 | 1999年（10-K に「Founded in 1999」） | <span class="badge badge-1">一次</span> |
+| 本社所在地 | Salesforce Tower, 415 Mission Street, San Francisco（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 代表者 | Marc Benioff（会長・CEO・共同創業者。10-K 提出時点） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 83,334 人（2026年1月31日時点） | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -90,3 +93,4 @@ CRM・業務アプリでは [Microsoft](microsoft.md)（Dynamics）や [Oracle](
 - [Salesforce: OpenAI 提携拡大](https://www.salesforce.com/news/press-releases/2025/10/15/openai-partnership-expansion-announcement/)
 - [Constellation Research: Salesforce Q3](https://www.constellationr.com/insights/news/salesforce-delivers-strong-q3-q4-outlook-hit-strong-us-dollar)
 - [Crypto Briefing: Salesforce Q3（AI ブッキング +180% の出所）](https://cryptobriefing.com/salesforce-q3-revenue-ai-bookings-surge/)
+- [SEC EDGAR: Salesforce FY2026（2026年1月期） Form 10-K](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm)（本文を確認。基本情報の補完に使用）

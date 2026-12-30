@@ -16,7 +16,7 @@
 | 国（本社） | 米国 | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（NASDAQ: DDOG）。12月決算 | <span class="badge badge-2">二次</span> |
 | 代表者 | Olivier Pomel（共同創業者・CEO） | <span class="badge badge-1">一次</span> |
-| 設立・従業員数 | 未確認 | <span class="badge badge-3">未確認</span> |
+| 設立・本社・従業員数 | Delaware 州法人、2010年6月設立。本社 620 8th Avenue, 45th Floor, New York, NY。従業員 約 8,100 名（2025年12月31日現在） | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -88,3 +88,4 @@
 
 - [Datadog: 2026年第3四半期決算（SEC 8-K 添付資料 99.1）](https://www.sec.gov/Archives/edgar/data/0001561550/000162828026069792/ex-991x20260930x8k.htm)
 - [RTTNews: Datadog earnings up in Q3](https://www.rttnews.com/3709647/datadog-earnings-up-in-q3.aspx?type=qf)（検索結果の要約のみ確認）
+- [SEC: Datadog 10-K（2025年12月期、2026年2月18日提出）](https://www.sec.gov/Archives/edgar/data/1561550/000162828026008819/ddog-20251231.htm)

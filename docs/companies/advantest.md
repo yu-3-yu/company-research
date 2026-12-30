@@ -14,7 +14,7 @@
 | 企業名 | 株式会社アドバンテスト | <span class="badge badge-1">一次</span> |
 | サービス名 | 半導体テスタ（SoC・メモリ）、テストシステム事業 | <span class="badge badge-2">二次</span> |
 | 国（本社） | 日本 | <span class="badge badge-2">二次</span> |
-| 設立・本社・代表者・従業員数 | 未確認（本調査では原本を確認していない） | <span class="badge badge-3">未確認</span> |
+| 設立・本社・代表者・従業員数 | 設立 1954年12月。本社 東京都千代田区丸の内1-6-2 新丸の内センタービルディング。Group CEO ダグラス・ラフィーバ。従業員 7,241 名（臨時従業員除く、2026年3月31日現在。国内 2,209、海外 5,032）。資本金 323 億 6,300 万円（2026年4月1日付） | <span class="badge badge-1">一次</span> |
 | 上場区分 | 東証プライム 6857。3月期決算 | <span class="badge badge-2">二次</span> |
 
 ## 事業内容
@@ -83,3 +83,4 @@
 - [note: 2027年3月期2Q決算の解説](https://note.com/t_ryoma1985/n/n039b9b75d040)（検索結果の要約のみ確認）
 - [SEMICON.TODAY: 2027年3月期1Q](http://semicon.today/archives/12163)（検索結果の要約のみ確認）
 - [アドバンテスト: 2025年10月28日 開示](https://www.advantest.com/ja/news/2025/g2l53r0000000obg-att/J_Info_20251028_01.pdf)（検索結果の要約のみ確認）
+- [アドバンテスト: アドバンテストを知る（会社概要）](https://www.advantest.com/ja/investors/individual-investors/understand/)

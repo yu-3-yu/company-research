@@ -14,8 +14,10 @@ FortiGate を軸にしたファイアウォール大手で、ネットワーク�
 | 企業名 | Fortinet, Inc. | <span class="badge badge-2">二次</span> |
 | サービス名 | FortiGate（次世代ファイアウォール）、FortiSASE、FortiSIEM、FortiGuard（脅威情報・サブスク）、FortiAIGate（AI セキュリティ） | <span class="badge badge-2">二次</span> |
 | 国（本社） | 米国 | <span class="badge badge-2">二次</span> |
-| 設立・本社所在地・代表者 | 未確認（今回の調査では出典を読めていません） | <span class="badge badge-3">未確認</span> |
-| 従業員数 | 未確認 | <span class="badge badge-3">未確認</span> |
+| 設立 | 2000年11月にデラウェア州で設立（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 本社所在地 | 909 Kifer Road, Sunnyvale, California（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 代表者 | Ken Xie（共同創業者・CEO・会長） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 15,109 人（2025年12月31日時点） | <span class="badge badge-1">一次</span> |
 | 上場区分 | 上場（NASDAQ: FTNT）。12月期決算 | <span class="badge badge-2">二次</span> |
 
 ## 事業内容
@@ -106,3 +108,4 @@ FortiGate を軸にしたファイアウォール大手で、ネットワーク�
 - [Fortinet: Virtue AI の買収（finviz 転載）](https://finviz.com/news/382844/fortinet-advances-continuous-ai-protection-with-the-acquisition-of-virtue-ai)（本文を確認）
 - [ITWeb: Fortinet 2026年7〜9月期決算](https://www.itweb.co.za/article/fortinet-reports-strong-third-quarter-2026-financial-results/PmxVE7KE5ylqQY85)（検索結果の要約のみ確認）
 - [Fortinet: 公式 IR（プレスリリース一覧）](https://investor.fortinet.com/news-releases)（取得不可）
+- [SEC EDGAR: Fortinet 2025年12月期 Form 10-K](https://www.sec.gov/Archives/edgar/data/1262039/000126203926000007/ftnt-20251231.htm)（本文を確認。基本情報の補完に使用）

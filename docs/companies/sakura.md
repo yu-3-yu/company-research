@@ -14,7 +14,7 @@
 | 企業名 | さくらインターネット株式会社 | <span class="badge badge-1">一次</span> |
 | サービス名 | さくらのクラウド、高火力（GPU クラウド）、さくら ONE、さくらの AI | <span class="badge badge-1">一次</span> |
 | 国（本社） | 日本 | <span class="badge badge-2">二次</span> |
-| 設立・本社・従業員数 | IR ページでは確認できず | <span class="badge badge-3">未確認</span> |
+| 設立・本社・従業員数 | 設立 1999年8月17日（創業 1996年12月23日）。本社 大阪府大阪市北区大深町6-38 グラングリーン大阪 北館 JAM BASE 3F。従業員 1,135 名（連結、2026年3月末）。資本金 11 億 8,316 万円（時点記載なし） | <span class="badge badge-1">一次</span> |
 | 代表者 | 田中 邦裕（代表取締役社長） | <span class="badge badge-1">一次</span> |
 | 上場区分 | 東証プライム（証券コード 3778）。3月期決算 | <span class="badge badge-1">一次</span> |
 
@@ -88,3 +88,4 @@
 - [株探: さくらネット 今期経常を上方修正（検索結果の要約のみ確認）](https://s.kabutan.jp/news/k202610280011/)
 - [@IT: 日本 GPU アライアンス（検索結果で確認）](https://atmarkit.itmedia.co.jp/ait/articles/2510/22/news059.html)
 - [日立: 北九州市戸畑区役所の取り組み](https://www.hitachi.com/ja-jp/press/articles/2026/12/1222/)
+- [さくらインターネット: 会社概要](https://www.sakura.ad.jp/corporate/information/profile/)

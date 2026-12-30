@@ -14,7 +14,10 @@
 | 企業名 | Palo Alto Networks, Inc. | <span class="badge badge-1">一次</span> |
 | サービス名 | Strata（ネットワーク）、Prisma（SASE・クラウド）、Cortex（SOC・XDR）、CyberArk（ID） | <span class="badge badge-1">一次</span> |
 | 国（本社） | 米国 | <span class="badge badge-2">二次</span> |
-| 設立・本社・従業員数 | 今回の公式ページ確認では未確認 | <span class="badge badge-3">未確認</span> |
+| 設立 | 2005年3月にデラウェア州で設立、同年4月に事業開始（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 本社所在地 | 3000 Tannery Way, Santa Clara, California（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 代表者 | Nikesh Arora（会長兼 CEO） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 21,921 人（2026年7月期末） | <span class="badge badge-1">一次</span> |
 | 上場区分 | 上場（NASDAQ: PANW）。7月期決算 | <span class="badge badge-2">二次</span> |
 
 ## 事業内容
@@ -86,3 +89,4 @@
 - [Palo Alto Networks: CyberArk 買収完了](https://paloaltonetworks.com/company/press/2026/palo-alto-networks-completes-acquisition-of-cyberark-to-secure-the-ai-era)
 - [ITPro: CyberArk 買収完了（検索結果の要約のみ確認）](https://www.itpro.com/business/acquisition/palo-alto-networks-ceo-hails-the-end-of-identity-silos-as-firm-closes-cyberark-acquisition)
 - [Nasdaq: PANW Q4 決算説明（検索結果の要約のみ確認）](https://www.nasdaq.com/articles/panw-q4-earnings-call-focuses-ai-led-platformization)
+- [SEC EDGAR: Palo Alto Networks FY2026（2026年7月期） Form 10-K](https://www.sec.gov/Archives/edgar/data/1327567/000132756726000023/panw-20260731.htm)（本文を確認。基本情報の補完に使用）

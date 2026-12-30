@@ -14,10 +14,10 @@
 | 企業名 | Rapidus株式会社 | <span class="badge badge-2">二次</span> |
 | サービス名 | 先端ロジック半導体（2nm 世代）の製造、PDK の提供 | <span class="badge badge-2">二次</span> |
 | 国（本社） | 日本 | <span class="badge badge-2">二次</span> |
-| 設立 | 未確認 | <span class="badge badge-3">未確認</span> |
-| 本社 | 未確認 | <span class="badge badge-3">未確認</span> |
-| 代表者 | 小池淳義 社長（報道） | <span class="badge badge-2">二次</span> |
-| 従業員数 | 未確認 | <span class="badge badge-3">未確認</span> |
+| 設立 | 2022年8月10日 | <span class="badge badge-1">一次</span> |
+| 本社 | 東京都千代田区麹町4丁目1番地 麹町ダイヤモンドビル | <span class="badge badge-1">一次</span> |
+| 代表者 | 代表取締役社長兼CEO 小池 淳義、取締役会長 東 哲郎 | <span class="badge badge-1">一次</span> |
+| 従業員数 | 1,024 名（2025年12月1日現在） | <span class="badge badge-1">一次</span> |
 | 上場区分 | 非上場（2031年度頃の上場を目指すとの報道） | <span class="badge badge-2">二次</span> |
 
 ## 事業内容
@@ -84,3 +84,4 @@
 - [MONOist: Rapidusの顧客獲得が進捗](https://monoist.itmedia.co.jp/mn/spv/2603/02/news062.html)（検索結果の要約のみ確認）
 - [Tom's Hardware: Rapidus targets 2nm mass production in 2027](https://www.tomshardware.com/tech-industry/semiconductors/rapidus-targets-2nm-mass-production-in-2027-with-a-four-times-capacity-ramp)（検索結果の要約のみ確認）
 - [Rapidus 公式ニュース](https://www.rapidus.inc/en/news_topics/news-info/)（2026年の記事は表示されず、確認できず）
+- [Rapidus: 会社概要](https://www.rapidus.inc/about/)

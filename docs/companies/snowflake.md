@@ -16,7 +16,9 @@
 | 国（本社） | 米国 | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（NYSE: SNOW）。決算期は 1 月末（FY2027 は 2027年1月期） | <span class="badge badge-2">二次</span> |
 | 代表者 | Sridhar Ramaswamy（CEO） | <span class="badge badge-2">二次</span> |
-| 設立・従業員数 | 未確認 | <span class="badge badge-3">未確認</span> |
+| 設立 | 2012年7月23日にデラウェア州で設立（Form 10-K） | <span class="badge badge-1">一次</span> |
+| 本社所在地 | 135 Constitution Drive, Menlo Park, California（Form 10-K 表紙の主たる事務所） | <span class="badge badge-1">一次</span> |
+| 従業員数 | 9,060 人（2026年1月31日時点） | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -90,3 +92,4 @@
 
 - [Snowflake IR: 2027年1月期 第3四半期決算](https://investors.snowflake.com/news/news-details/2026/Snowflake-Reports-Financial-Results-for-the-Third-Quarter-of-Fiscal-2027/default.aspx)
 - [Snowflake: Anthropic との 2 億ドル提携（2025年12月）](https://snowflake.com/en/news/press-releases/snowflake-and-anthropic-announce-200-million-partnership-to-bring-agentic-ai-to-global-enterprises/)（登録済みデータの出典。本ページ作成時に再取得はしていない）
+- [SEC EDGAR: Snowflake FY2026（2026年1月期） Form 10-K](https://www.sec.gov/Archives/edgar/data/1640147/000164014726000008/snow-20260131.htm)（本文を確認。基本情報の補完に使用）
