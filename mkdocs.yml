@@ -1,5 +1,5 @@
-site_name: 企業動向調査レポート
-site_description: 公開情報（IR・プレスリリース・有価証券報告書）を基にした、1社1ページの企業動向調査
+site_name: IT業界 動向調査レポート
+site_description: 公開情報を基にした、IT業界全体（供給側・導入側）の動向と企業調査
 docs_dir: docs
 
 theme:
@@ -68,12 +68,15 @@ markdown_extensions:
       permalink: true
 
 nav:
-  - ホーム: index.md
-  - 業界: 
-    - 業界マップ: industry/map.md
-    - 選定基準: industry/selection.md
-    - 比較表: industry/comparison.md
+  - ダッシュボード: index.md
+  - IT業界:
+    - IT業界の全体像: industry/overview.md
+    - 業界別の導入企業: industry/adopters.md
     - 第三者評価との比較: industry/analyst.md
+    - 選定基準: industry/selection.md
+  - 生成AIバリューチェーン:
+    - 業界マップ: industry/map.md
+    - 比較表: industry/comparison.md
   - 企業:
     - 企業一覧: companies/index.md
     - Anthropic: companies/anthropic.md

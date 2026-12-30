@@ -50,7 +50,7 @@ def _check_keys(rows, required, optional, fname, label):
 
 def _load(config):
     base = os.path.dirname(config["config_file_path"])
-    d = {k: _read(base, k) for k in ("companies", "services", "layers", "relations", "evaluations", "excluded")}
+    d = {k: _read(base, k) for k in ("companies", "services", "layers", "relations", "evaluations", "excluded", "industries", "adopters", "facts")}
 
     _check_keys(d["layers"], {"id", "name", "group"}, {"analyst"}, "layers.yml", lambda r: r.get("id"))
     _check_keys(d["companies"], {"id", "name", "country", "conf", "tier", "basis"}, {"page", "listing", "checked", "note"}, "companies.yml", lambda r: r.get("id"))
@@ -61,6 +61,17 @@ def _load(config):
                 "evaluations.yml", lambda r: f"{r.get('report')}/{r.get('target')}")
 
     _check_keys(d["excluded"], {"name", "country", "reason"}, set(), "excluded.yml", lambda r: r.get("name"))
+    _check_keys(d["industries"], {"id", "name"}, {"group"}, "industries.yml", lambda r: r.get("id"))
+    _check_keys(d["adopters"], {"id", "name", "country", "industry", "initiative", "when", "url", "conf"},
+                {"sub", "vendors", "other", "note"}, "adopters.yml", lambda r: r.get("id"))
+    _check_keys(d["facts"], {"topic", "fact", "source", "url", "conf", "as_of"}, set(), "facts.yml", lambda r: r.get("topic"))
+    d["ind_by_id"] = {i["id"]: i for i in d["industries"]}
+    for a in d["adopters"]:
+        if a["industry"] not in d["ind_by_id"]:
+            raise ValueError(f"adopters.yml: 未定義の業界 '{a['industry']}' ({a['id']})")
+        for v in a.get("vendors", []):
+            if v not in {c["id"] for c in d["companies"]}:
+                raise ValueError(f"adopters.yml: 未登録の供給元 id '{v}' ({a['id']})")
     d["layer_by_id"] = {l["id"]: l for l in d["layers"]}
     d["layer_order"] = [l["id"] for l in d["layers"]]
     d["by_id"] = {c["id"]: c for c in d["companies"]}
@@ -344,6 +355,74 @@ def _excluded(d, page):
     return "\n".join(rows)
 
 
+def _kpi(d, page):
+    us = sum(1 for c in d["companies"] if c["country"] == "米国")
+    jp = sum(1 for c in d["companies"] if c["country"] == "日本")
+    items = [(len(d["companies"]), "供給側の企業", f"米国{us}・日本{jp}"), (len(d["adopters"]), "導入企業・事例", "業界別に整理"),
+             (len({a["industry"] for a in d["adopters"]}), "利用業界", f"登録 {len(d['industries'])} 業界"),
+             (len(d["relations"]), "企業間の関係", "出資・提携など"), (len(d["evaluations"]), "第三者評価", "Gartner Magic Quadrant")]
+    cells = "".join(f'<div class="kpi"><b>{n}</b><span>{t}</span><small>{sub}</small></div>' for n, t, sub in items)
+    return f'<div class="kpi-row">{cells}</div>'
+
+
+def _facts(d, page):
+    rows = ["| テーマ | 内容 | 出典 | 確度 | 時点 |", "|---|---|---|---|---|"]
+    for f in d["facts"]:
+        rows.append(f"| **{f['topic']}** | {f['fact']} | [{f['source']}]({f['url']}) | {_badge(f['conf'])} | {f['as_of']} |")
+    return "\n".join(rows)
+
+
+def _stack(d, page):
+    cnt = {}
+    for a in d["adopters"]:
+        cnt[a["industry"]] = cnt.get(a["industry"], 0) + 1
+    top = "".join(f'<div class="st-ind"><b>{i["name"]}</b><small>導入 {cnt.get(i["id"], 0)}件</small></div>' for i in d["industries"])
+    rows = ""
+    for l in d["layers"]:
+        cs = [c for c in d["companies"] if l["id"] in c["layers"] and l["id"] != "holding"]
+        if not cs:
+            continue
+        lead = [c["name"].split("（")[0] for c in cs if c["tier"] == 1][:4]
+        rows += (f'<div class="st-layer"><b>{l["name"]}</b><small>{len(cs)}社</small>'
+                 f'<span>{"・".join(lead) if lead else "—"}</span></div>')
+    return (f'<div class="stack"><div class="st-title">利用側（導入する業界）</div><div class="st-inds">{top}</div>'
+            f'<div class="st-arrow">▲ 導入・利用 ／ 供給 ▼</div><div class="st-title">供給側（層）</div>{rows}</div>')
+
+
+def _adopters(d, page):
+    out = []
+    for i in d["industries"]:
+        As = [a for a in d["adopters"] if a["industry"] == i["id"]]
+        if not As:
+            continue
+        out.append(f"### {i['name']}（{len(As)}件）\n")
+        out.append("| 企業 | 国 | 取り組み | 供給元 | 時期 | 確度 |")
+        out.append("|---|---|---|---|---|---|")
+        for a in As:
+            vs = [_link(d["by_id"][v], page) for v in a.get("vendors", [])]
+            if a.get("other"):
+                vs.append(a["other"])
+            vend = "、".join(vs) or "—"
+            sub = f"<br><small>{a['sub']}</small>" if a.get("sub") else ""
+            note = f"<br><small>{a['note']}</small>" if a.get("note") else ""
+            out.append(f"| [{a['name']}]({a['url']}){sub} | {a['country']} | {a['initiative']}{note} | {vend} | {a['when']} | {_badge(a['conf'])} |")
+        out.append("")
+    return "\n".join(out)
+
+
+def _adopt_matrix(d, page):
+    inds = [i for i in d["industries"] if any(a["industry"] == i["id"] for a in d["adopters"])]
+    use = {}
+    for a in d["adopters"]:
+        for v in a.get("vendors", []):
+            use.setdefault(v, {}).setdefault(a["industry"], 0)
+            use[v][a["industry"]] += 1
+    rows = ["| 供給元 | " + " | ".join(i["name"] for i in inds) + " | 計 |", "|---|" + "---|" * (len(inds) + 1)]
+    for v, m in sorted(use.items(), key=lambda kv: -sum(kv[1].values())):
+        rows.append(f"| {_link(d['by_id'][v], page)} | " + " | ".join(str(m.get(i["id"], "")) or "" for i in inds) + f" | **{sum(m.values())}** |")
+    return "\n".join(rows)
+
+
 def on_page_markdown(markdown, page, config, files):
     if "%%" not in markdown:
         return markdown
@@ -351,7 +430,8 @@ def on_page_markdown(markdown, page, config, files):
     for token, fn in (("%%NETWORK%%", _network), ("%%MATRIX%%", _matrix), ("%%COMPANY_TABLE%%", _company_table),
                       ("%%COMPANY_INDEX%%", _company_index), ("%%SERVICES%%", _services),
                       ("%%EVAL_MATRIX%%", _eval_matrix), ("%%EVALS%%", _evals), ("%%LAYER_MAP%%", _layer_map),
-                      ("%%SELECTION_SUMMARY%%", _selection_summary), ("%%SELECTION_LIST%%", _selection_list), ("%%EXCLUDED%%", _excluded)):
+                      ("%%KPI%%", _kpi), ("%%FACTS%%", _facts), ("%%STACK%%", _stack), ("%%ADOPTERS%%", _adopters),
+                      ("%%ADOPT_MATRIX%%", _adopt_matrix), ("%%SELECTION_SUMMARY%%", _selection_summary), ("%%SELECTION_LIST%%", _selection_list), ("%%EXCLUDED%%", _excluded)):
         if token in markdown:
             markdown = markdown.replace(token, fn(d, page))
     if "%%RELATIONS%%" in markdown:
