@@ -36,6 +36,14 @@
 !!! warning "通期売上の食い違いについて（見立て）"
     FY2027 の見通し「+27〜35% で 594〜631 億ドル」から逆算すると基準額は約 467 億ドルになり、**467 億ドル説と整合します**。343 億ドルは前年度（FY2025）の値の可能性がありますが、原本（[10-K](https://www.sec.gov/Archives/edgar/data/0001645590/000164559026000100/hpe-20261031.htm)）で確認できていないため「未確認」とします。
 
+## 直近の動向
+
+| 時期 | 出来事 | 確度 |
+|---|---|---|
+| 2026年3月 | FY2026 第1四半期決算。Juniper 統合でネットワーキング売上が27億ドル（約2.5倍）、通期見通しを引き上げ | <span class="badge badge-2">二次</span> |
+| 2026年6月 | 第2四半期は売上107億ドル（+40%）。AIシステムの累計受注は164億ドル | <span class="badge badge-2">二次</span> |
+| 2026年12月 | 第4四半期のAIシステム受注は45億ドル、AIネットワーキング受注は12億ドルと報道（単一の解説記事） | <span class="badge badge-3">未確認</span> |
+
 ## 今後の動向・ロードマップ（〜2030年）
 
 !!! warning "公式の2030年計画は確認できていません"
@@ -51,6 +59,10 @@
 ## 関係先
 
 %%LOCALMAP:hpe%%
+
+## 第三者評価
+
+%%EVALS:hpe%%
 
 ## 導入先（業界別の導入事例）
 
@@ -72,3 +84,6 @@ AI サーバー市場で他の大手サーバーメーカーと競合します�
 - [Morningstar: HPE reports fiscal 2026 fourth quarter results](https://www.morningstar.com/news/business-wire/20261123129850/hpe-reports-fiscal-2026-fourth-quarter-results)
 - [Converge Digest: HPE Q4 FY2026](https://convergedigest.com/hpe-q4-fy2026-ai-networking-results/)
 - [HPE Q4 FY26 決算コール記録](https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-earnings-transcript.pdf)
+- https://www.hpe.com/us/en/newsroom/press-release/2026/03/hpe-reports-fiscal-2026-first-quarter-results.html（直近の動向）
+- https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q2-2026/q2-2026-transcript.pdf（直近の動向）
+- https://futurumgroup.com/insights/hpe-q4-fy-2026-juniper-opens-a-route-into-rival-ai-racks/（直近の動向）

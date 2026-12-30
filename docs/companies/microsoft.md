@@ -38,6 +38,14 @@
     - 設備投資は、リース分を含むかで数字が変わります。比較する際は定義を揃えてください。
     - OpenAI との関係による損益への影響は、決算では「調整項目」として現れるだけで、出資額・会計処理の詳細は確認できていません。
 
+## 直近の動向
+
+| 時期 | 出来事 | 確度 |
+|---|---|---|
+| 2026年4月 | OpenAI と契約を改定。OpenAI は任意のクラウドで製品を提供可能に、Microsoft の IP ライセンスは2032年まで非独占（約27%の出資は維持）と報道 | <span class="badge badge-2">二次</span> |
+| 2026年7月 | 2026年度第4四半期決算で通期売上3,310億ドル超、Azure は年間1,000億ドル超と報道 | <span class="badge badge-2">二次</span> |
+| 2026年7月 | 自社AIチップ Maia 200 が OpenAI・MAI のモデルに対応、モデルカタログは1.1万超と説明 | <span class="badge badge-2">二次</span> |
+
 ## 今後の動向・ロードマップ（〜2030年）
 
 !!! warning "公式の2030年計画は確認できていません"
@@ -78,3 +86,6 @@
 - [Jolt Journal: Microsoft Earnings](https://www.joltjournal.com/business/microsoft-earnings-fy27-q1/)
 - [Vested Finance: Q1 FY27 results](https://vestedfinance.com/blog/microsoft-q1-fy27-results-revenue-jumps-19-to-92-3-billion-as-azure-grows-48/)
 - [Data Studios: Azure +48%, capex $45.2B, $677B backlog](https://www.datastudios.org/post/microsoft-q1-fy27-results-azure-48-percent-33-2-billion-capex-45-2-billion)
+- https://www.theregister.com/2026/04/27/microsofts_and_openai_change_relationship/（直近の動向）
+- https://axios.com/2026/07/29/microsoft-earnings-azure-2026（直近の動向）
+- https://news.microsoft.com/source/2026/07/29/microsoft-cloud-and-ai-strength-fuels-fourth-quarter-results-4（直近の動向）

@@ -30,6 +30,14 @@ BADGE = {1: ("1", "一次"), 2: ("2", "二次"), 3: ("3", "未確認")}
 _cache = {}
 
 
+STAGES = {"展開": "展開", "試行": "試行・PoC", "準備": "準備・計画"}
+
+
+def _stage(a):
+    tag = STAGES[a["stage"]]
+    return tag + ("<br><small>AI以外のIT</small>" if a["kind"] == "IT基盤" else "")
+
+
 def _badge(c):
     n, label = BADGE[c]
     return f'<span class="badge badge-{n}">{label}</span>'
@@ -63,11 +71,13 @@ def _load(config):
 
     _check_keys(d["excluded"], {"name", "country", "reason"}, set(), "excluded.yml", lambda r: r.get("name"))
     _check_keys(d["industries"], {"id", "name"}, {"group"}, "industries.yml", lambda r: r.get("id"))
-    _check_keys(d["adopters"], {"id", "name", "country", "industry", "initiative", "when", "url", "conf"},
+    _check_keys(d["adopters"], {"id", "name", "country", "industry", "initiative", "when", "url", "conf", "stage", "kind"},
                 {"sub", "vendors", "other", "note"}, "adopters.yml", lambda r: r.get("id"))
     _check_keys(d["facts"], {"topic", "fact", "source", "url", "conf", "as_of"}, set(), "facts.yml", lambda r: r.get("topic"))
     d["ind_by_id"] = {i["id"]: i for i in d["industries"]}
     for a in d["adopters"]:
+        if a["stage"] not in STAGES or a["kind"] not in ("AI", "IT基盤"):
+            raise ValueError(f"adopters.yml: stage/kind の値が不正 ({a['id']})")
         if a["industry"] not in d["ind_by_id"]:
             raise ValueError(f"adopters.yml: 未定義の業界 '{a['industry']}' ({a['id']})")
         for v in a.get("vendors", []):
@@ -175,6 +185,23 @@ def _matrix(d, page):
     return "\n".join(lines)
 
 
+def _matrix_compact(d, page):
+    """社名だけの一覧（層 × 国）。tier 1 を太字にする。詳細は企業一覧・業界マップを参照"""
+    countries = _countries(d)
+    lines = ["| 層 | " + " | ".join(countries) + " |", "|---|" + "---|" * len(countries)]
+    for l in d["layers"]:
+        cells, any_ = [], False
+        for country in countries:
+            cs = [c for c in d["companies"] if c["country"] == country and l["id"] in c["layers"] and l["id"] != "holding"]
+            cs.sort(key=lambda c: (c["tier"], c["name"]))
+            names = [(f"**{_link(c, page)}**" if c["tier"] == 1 else _link(c, page)) for c in cs]
+            any_ = any_ or bool(names)
+            cells.append("、".join(names) if names else "—")
+        if any_:
+            lines.append(f"| **{l['name']}** | " + " | ".join(cells) + " |")
+    return "\n".join(lines)
+
+
 def _company_table(d, page):
     rows = ["| 国 | 企業名 | サービス・モデル名 | 層 | 確度 |", "|---|---|---|---|---|"]
     for c in sorted(d["companies"], key=lambda c: (c["country"] != "米国", c["country"])):
@@ -184,11 +211,11 @@ def _company_table(d, page):
 
 
 def _company_index(d, page):
-    rows = ["| 企業 | 国 | サービス | 上場区分 | 確認状況 | ページ |", "|---|---|---|---|---|---|"]
+    rows = ["| 企業 | 国 | 主な層 | tier | サービス | 上場区分 | 確認状況 | ページ |", "|---|---|---|---|---|---|---|---|"]
     for c in d["companies"]:
         has = "あり" if c.get("page") else "未作成"
         chk = f"{_badge(c['conf'])} {c['checked']}" if c.get("checked") else f"{_badge(c['conf'])} 未検証"
-        rows.append(f"| {_link(c, page)} | {c['country']} | {c['services']} | {c.get('listing', '—')} | {chk} | {has} |")
+        rows.append(f"| {_link(c, page)} | {c['country']} | {_lname(d, c['primary'])} | {c['tier']} | {c['services']} | {c.get('listing', '—')} | {chk} | {has} |")
     return "\n".join(rows)
 
 
@@ -382,7 +409,7 @@ def _fact_cards(d, page):
 
 
 def _adopt_summary(d, page):
-    rows = ["| 業界 | 件数 | 日本 | 米国 | 二次 | 未確認 | 主な供給元 |", "|---|---|---|---|---|---|---|"]
+    rows = ["| 業界 | 件数 | 日本 | 米国 | 展開 | 試行・準備 | AI以外のIT | 主な供給元 |", "|---|---|---|---|---|---|---|---|"]
     for i in d["industries"]:
         As = [a for a in d["adopters"] if a["industry"] == i["id"]]
         if not As:
@@ -393,7 +420,7 @@ def _adopt_summary(d, page):
                 cnt[v] = cnt.get(v, 0) + 1
         top = "、".join(d["by_id"][v]["name"].split("（")[0] for v, _ in sorted(cnt.items(), key=lambda kv: -kv[1])[:4]) or "—"
         rows.append(f"| [{i['name']}](#ind-{i['id']}) | **{len(As)}** | {sum(a['country']=='日本' for a in As)} | {sum(a['country']=='米国' for a in As)} | "
-                    f"{sum(a['conf']<3 for a in As)} | {sum(a['conf']==3 for a in As)} | {top} |")
+                    f"{sum(a['stage']=='展開' for a in As)} | {sum(a['stage']!='展開' for a in As)} | {sum(a['kind']=='IT基盤' for a in As)} | {top} |")
     return "\n".join(rows)
 
 
@@ -426,6 +453,17 @@ def _counts(d, page):
     us = sum(1 for c in d["companies"] if c["country"] == "米国")
     jp = sum(1 for c in d["companies"] if c["country"] == "日本")
     return f"米国 **{us}社**・日本 **{jp}社**（計 {us + jp} 社）"
+
+
+def _cmp_layer(d, lid, page):
+    if lid not in d["layer_by_id"]:
+        raise ValueError(f"%%CMP:{lid}%%: 未定義の層 id")
+    cs = [c for c in d["companies"] if lid in c["layers"]]
+    rows = ["| 企業 | 国 | tier | 提供するもの（この層） | 上場区分 | 選定の根拠 | 確度 |", "|---|---|---|---|---|---|---|"]
+    for c in sorted(cs, key=lambda c: (c["country"] != "米国", c["tier"], c["name"])):
+        sv = "、".join(sv["name"] for sv in c["svcs"] if lid in sv["layers"])
+        rows.append(f"| {_link(c, page)} | {c['country']} | {c['tier']} | {sv} | {c.get('listing', '—')} | {c['basis']} | {_badge(c['conf'])} |")
+    return f"{len(cs)}社（米国 {sum(c['country'] == '米国' for c in cs)}・日本 {sum(c['country'] == '日本' for c in cs)}）。企業データから自動生成しています。\n\n" + "\n".join(rows)
 
 
 def _facts(d, page):
@@ -465,8 +503,8 @@ def _adopters(d, page):
         if not As:
             continue
         out.append(f"### {i['name']}（{len(As)}件） {{ #ind-{i['id']} }}\n")
-        out.append("| 企業 | 国 | 取り組み | 供給元 | 時期 | 確度 |")
-        out.append("|---|---|---|---|---|---|")
+        out.append("| 企業 | 国 | 取り組み | 段階 | 供給元 | 時期 | 確度 |")
+        out.append("|---|---|---|---|---|---|---|")
         for a in As:
             vs = [_link(d["by_id"][v], page) for v in a.get("vendors", [])]
             if a.get("other"):
@@ -474,7 +512,7 @@ def _adopters(d, page):
             vend = "、".join(vs) or "—"
             sub = f"<br><small>{a['sub']}</small>" if a.get("sub") else ""
             note = f"<br><small>{a['note']}</small>" if a.get("note") else ""
-            out.append(f"| [{a['name']}]({a['url']}){sub} | {a['country']} | {a['initiative']}{note} | {vend} | {a['when']} | {_badge(a['conf'])} |")
+            out.append(f"| [{a['name']}]({a['url']}){sub} | {a['country']} | {a['initiative']}{note} | {_stage(a)} | {vend} | {a['when']} | {_badge(a['conf'])} |")
         out.append("")
     return "\n".join(out)
 
@@ -500,10 +538,10 @@ def _adopters_of(d, cid, page):
     if not As:
         return "導入事例は登録されていません（未調査を含みます）。"
     rows = [f"登録されている導入事例は **{len(As)}件** です（子会社が供給元の事例を含む。網羅ではありません）。", "",
-            "| 業界 | 導入企業 | 取り組み | 時期 | 確度 |", "|---|---|---|---|---|"]
+            "| 業界 | 導入企業 | 取り組み | 段階 | 時期 | 確度 |", "|---|---|---|---|---|---|"]
     for i in d["industries"]:
         for a in [a for a in As if a["industry"] == i["id"]]:
-            rows.append(f"| {i['name']} | [{a['name']}]({a['url']}) | {a['initiative']} | {a['when']} | {_badge(a['conf'])} |")
+            rows.append(f"| {i['name']} | [{a['name']}]({a['url']}) | {a['initiative']} | {_stage(a)} | {a['when']} | {_badge(a['conf'])} |")
     return "\n".join(rows)
 
 
@@ -511,7 +549,7 @@ def on_page_markdown(markdown, page, config, files):
     if "%%" not in markdown:
         return markdown
     d = _cache["data"]
-    for token, fn in (("%%NETWORK%%", _network), ("%%MATRIX%%", _matrix), ("%%COMPANY_TABLE%%", _company_table),
+    for token, fn in (("%%NETWORK%%", _network), ("%%MATRIX_COMPACT%%", _matrix_compact), ("%%MATRIX%%", _matrix), ("%%COMPANY_TABLE%%", _company_table),
                       ("%%COMPANY_INDEX%%", _company_index), ("%%SERVICES%%", _services),
                       ("%%EVAL_MATRIX%%", _eval_matrix), ("%%EVALS%%", _evals), ("%%LAYER_MAP%%", _layer_map),
                       ("%%KPI%%", _kpi), ("%%COUNTS%%", _counts), ("%%FACTS%%", _facts), ("%%STACK%%", _stack), ("%%ADOPTERS%%", _adopters),
@@ -520,6 +558,7 @@ def on_page_markdown(markdown, page, config, files):
             markdown = markdown.replace(token, fn(d, page))
     if "%%RELATIONS%%" in markdown:
         markdown = markdown.replace("%%RELATIONS%%", _rel_rows(d, d["relations"], page))
+    markdown = re.sub(r"%%CMP:([a-z0-9_]+)%%", lambda m: _cmp_layer(d, m.group(1), page), markdown)
     markdown = re.sub(r"%%LOCALMAP:([a-z0-9_]+)%%", lambda m: _local(d, m.group(1), page), markdown)
     markdown = re.sub(r"%%ADOPTERS_OF:([a-z0-9_]+)%%", lambda m: _adopters_of(d, m.group(1), page), markdown)
     return re.sub(r"%%EVALS:([a-z0-9_]+)%%", lambda m: _evals_of(d, m.group(1), page), markdown)

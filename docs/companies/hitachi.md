@@ -36,6 +36,15 @@ IT・エネルギー・社会インフラ・産業機器を抱える日本の総
 !!! warning "読み方の注意"
     決算短信の数値と、決算概要資料の調整後 EBITA が一致していません。算定基準の違いの可能性がありますが確認できていないため、短信の値を用い「未確認」としました。2025年度の Lumada 売上の内訳も今回は確認できていません。
 
+## 直近の動向
+
+| 時期 | 出来事 | 確度 |
+|---|---|---|
+| 2026年4月 | 2025年度（2026年3月期）の親会社株主に帰属する当期利益は8,023億円で過去最高 | <span class="badge badge-2">二次</span> |
+| 2026年7月 | 2026年度第1四半期の売上収益は20%増の2兆7,095億円。調整後EBITAも過去最高 | <span class="badge badge-2">二次</span> |
+| 2026年10月 | 第2四半期の売上収益は前年同期比15%増の2兆9,044億円。通期予想を再度上方修正 | <span class="badge badge-2">二次</span> |
+| 2026年6月ごろ | 2027年4月1日付で GlobalLogic と HDS を統合した「Hitachi Digital」を発足と報道（発表月は記事日付からの推定） | <span class="badge badge-3">未確認</span> |
+
 ## 今後の動向・ロードマップ（〜2030年）
 
 日立は**新経営計画「Inspire 2027」（2025年4月発表）**を公表しています。2030年そのものの数値計画は確認できていませんが、長期のめざす水準が示されています。
@@ -51,6 +60,10 @@ IT・エネルギー・社会インフラ・産業機器を抱える日本の総
 ## 関係先
 
 %%LOCALMAP:hitachi%%
+
+## 第三者評価
+
+%%EVALS:hitachi%%
 
 ## 導入先（業界別の導入事例）
 
@@ -73,3 +86,7 @@ IT・エネルギー・社会インフラ・産業機器を抱える日本の総
 - [Investing.com: 日立2025年度決算](https://jp.investing.com/news/company-news/article-93CH-1505567)
 - [クラウド Watch: Inspire 2027](https://cloud.watch.impress.co.jp/docs/news/2010738.html)
 - [Google Cloud: 日立と Google Cloud の生成 AI 協業](https://cloud.google.com/blog/ja/products/gcp/hitachi-and-google-cloud-accelerate-innovation-with-gen-ai/?hl=ja)
+- https://news.mynavi.jp/techplus/article/20260430-4403828/（直近の動向）
+- https://news.mynavi.jp/techplus/article/20260729-4754214/（直近の動向）
+- https://news.mynavi.jp/techplus/article/20261028-5211662/（直近の動向）
+- https://news.mynavi.jp/techplus/article/20260629-4642450/（直近の動向）

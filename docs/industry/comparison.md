@@ -14,17 +14,11 @@
 | 年換算売上 | 約 810 億ドル（2026年10月末。run-rate で会計上の売上高ではない） <span class="badge badge-3">未確認</span> | 約 500 億ドル（2026年9月頃。run-rate） <span class="badge badge-3">未確認</span> | Alphabet 連結の売上高 1,276 億ドル（2026年7〜9月）。Google Cloud は 307 億ドル <span class="badge badge-2">二次</span> |
 | 設立 | 2021 <span class="badge badge-2">二次</span> | 2015 <span class="badge badge-2">二次</span> | 2010（2014年に Google が買収） <span class="badge badge-2">二次</span> |
 
-## 基盤モデル: 日本の主要プレーヤー
+## 基盤モデル: 全プレーヤー（自動生成）
 
-| 企業名 | サービス・モデル名 | 位置づけ | 確度 |
-|---|---|---|---|
-| ソフトバンク（SB Intuitions） | Sarashina | 国産基盤モデル。新会社の中心 | <span class="badge badge-2">二次</span> |
-| NEC | cotomi（v3） | 国産基盤モデル。新会社の中心 | <span class="badge badge-2">二次</span> |
-| NTT（日本電信電話） | tsuzumi 2 | 国産基盤モデル。NTTデータが提供・導入を担う | <span class="badge badge-2">二次</span> |
-| 富士通 | Takane（32B） | 国産基盤モデル | <span class="badge badge-2">二次</span> |
-| Preferred Networks | PLaMo（3.0 Prime） | 国産基盤モデル | <span class="badge badge-2">二次</span> |
+米国・日本の基盤モデルの提供企業です。上の表は米国3社の詳細（手書き）、この表は登録した全社の一覧です。
 
-日本企業の財務・評価額は未調査です。企業ページを追加する際に埋めます。
+%%CMP:model%%
 
 ## インフラ・導入層の主要プレーヤー
 

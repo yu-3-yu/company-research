@@ -48,6 +48,10 @@ Linux（RHEL）とコンテナ基盤（OpenShift）のオープンソース企�
 
 %%LOCALMAP:redhat%%
 
+## 第三者評価
+
+%%EVALS:redhat%%
+
 ## 導入先（業界別の導入事例）
 
 %%ADOPTERS_OF:redhat%%

@@ -37,6 +37,14 @@
 !!! warning "読み方の注意"
     契約残高（RPO）は将来の売上の見込みで、実際に売上になるかは顧客の支払い能力と供給（データセンター・電力）次第です。特定の大口顧客（OpenAI など）への集中も論点です。
 
+## 直近の動向
+
+| 時期 | 出来事 | 確度 |
+|---|---|---|
+| 2026年6月 | FY2026 通期売上は前年比17%増の674億ドル、OCI（IaaS）売上は181億ドル（+77%） | <span class="badge badge-2">二次</span> |
+| 2026年6月 | 残存履行義務（RPO）は第4四半期に850億ドル増の6,380億ドル。増加の大半はAI向け大型契約と説明 | <span class="badge badge-2">二次</span> |
+| 2026年6月 | FY2026 のフリーキャッシュフローは237億ドルの赤字。FY2027 は約400億ドルの債務・株式調達を見込み、売上ガイダンスは900億ドル | <span class="badge badge-2">二次</span> |
+
 ## 今後の動向・ロードマップ（〜2030年）
 
 !!! warning "公式の2030年計画は確認できていません"
@@ -77,3 +85,4 @@
 - [Vested Finance: Oracle Q2 FY2027](https://vestedfinance.com/blog/us-stocks/oracle-q2-fy2027-results-cloud-revenue-jumps-80-free-cash-flow-falls/)
 - [BigGo Finance: Oracle Q2 2027](https://finance.biggo.com/news/US_ORCL_2026-12-14)
 - [Benzinga: Q2 2027 決算コール](https://www.benzinga.com/content/64147535/oracle-q2-2027-earnings-call-transcript)
+- https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Record-Q4-and-FY-2026-Results-Driven-by-Cloud-Infrastructure--Cloud-Applications/default.aspx（直近の動向）
