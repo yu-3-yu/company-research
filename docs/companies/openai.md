@@ -74,6 +74,10 @@
 | 2030年 | 公式計画がなく断定できない。8 GW の実現度と Anthropic との競争（評価額・売上の逆転報道）が変数 | Stargate の稼働状況、企業向け売上の比率 |
 | 日本 | SB OAI Japan を通じ、日本企業向けに SoftBank 経由で展開。国産モデル各社との競合・補完関係 | Crystal intelligence の導入社数、国産モデルとの併用事例 |
 
+## 関係先
+
+%%LOCALMAP:openai%%
+
 ## 業界内の位置づけ・競合
 
 生成 AI の基盤モデルでは Anthropic、Google DeepMind と並ぶ主要プレーヤーで、個人向け（ChatGPT）の知名度が強み。関係図は [業界マップ](../industry/map.md)、横並びは [比較表](../industry/comparison.md) を参照。[Anthropic](anthropic.md) とは評価額で逆転したと報じられています（2026年5月）。

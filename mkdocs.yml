@@ -31,6 +31,12 @@ theme:
     - search.suggest
     - search.highlight
 
+hooks:
+  - hooks/gen.py
+
+watch:
+  - data
+
 extra_css:
   - stylesheets/extra.css
 
