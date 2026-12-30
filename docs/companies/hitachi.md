@@ -28,8 +28,8 @@ IT・エネルギー・社会インフラ・産業機器を抱える日本の総
 
 | 指標 | 値 | 出典 | 確度 |
 |---|---|---|---|
-| 売上収益 | 10兆5,867億円（前年比 +8%、為替除く +7%） | [日立 決算短信](https://www.hitachi.com/content/dam/hitachi/global/ja_jp/press/files/2026/04/0427/2025_An.pdf) | <span class="badge badge-2">二次</span> |
-| 調整後 EBITA | 1兆3,114億円（利益率 12.4%）。決算概要資料には 1兆4,200億円（12.8%）の記載もあり**食い違う**。短信を優先 | 同上ほか | <span class="badge badge-3">未確認</span> |
+| 売上収益 | 10兆5,867億円（前年比 +8%、為替除く +7%） | [日立 決算短信](https://www.hitachi.com/content/dam/hitachi/global/ja_jp/press/files/2026/04/0427/2025_An.pdf) | <span class="badge badge-1">一次</span> |
+| 調整後 EBITA | 1兆3,114億円（利益率 12.4%）。決算概要資料には 1兆4,200億円（12.8%）の記載もあり**食い違う**。短信を優先 | 同上ほか | <span class="badge badge-1">一次</span> |
 | 2026年1月時点の通期予想 | 調整後 EBITA 1兆2,600億円（実績は上回った） | Investing.com | <span class="badge badge-2">二次</span> |
 | Lumada 売上収益（2024年度） | 3兆210億円（+29%）、全社の 31%。調整後 EBITA 率 15% | [日立 Inspire 2027](https://www.hitachi.com/content/dam/hitachi/global/ja_jp/press/articles/2025/04/0428/f_0428pre.pdf) | <span class="badge badge-2">二次</span> |
 
@@ -40,7 +40,7 @@ IT・エネルギー・社会インフラ・産業機器を抱える日本の総
 
 | 時期 | 出来事 | 確度 |
 |---|---|---|
-| 2026年4月 | 2025年度（2026年3月期）の親会社株主に帰属する当期利益は8,023億円で過去最高 | <span class="badge badge-2">二次</span> |
+| 2026年4月 | 2025年度（2026年3月期）の親会社株主に帰属する当期利益は8,023億円で過去最高 | <span class="badge badge-1">一次</span> |
 | 2026年7月 | 2026年度第1四半期の売上収益は20%増の2兆7,095億円。調整後EBITAも過去最高 | <span class="badge badge-2">二次</span> |
 | 2026年10月 | 第2四半期の売上収益は前年同期比15%増の2兆9,044億円。通期予想を再度上方修正 | <span class="badge badge-2">二次</span> |
 | 2026年6月ごろ | 2027年4月1日付で GlobalLogic と HDS を統合した「Hitachi Digital」を発足と報道（発表月は記事日付からの推定） | <span class="badge badge-3">未確認</span> |

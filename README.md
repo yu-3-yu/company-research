@@ -19,4 +19,4 @@ mkdocs serve   # http://127.0.0.1:8000/
 
 ## データの構成
 
-`data/` の YAML から各ページが自動生成されます。供給側は `companies.yml`・`services.yml`・`layers.yml`・`relations.yml`・`evaluations.yml`、導入側は `industries.yml`・`adopters.yml`、全体の数字は `facts.yml`、選定から外した候補は `excluded.yml` です。生成AIのバリューチェーンは、これらのうち供給側のデータで見る別ページ（`docs/industry/map.md`）です。
+`data/` の YAML から各ページが自動生成されます。供給側は `companies.yml`・`services.yml`・`layers.yml`・`relations.yml`・`evaluations.yml`、導入側は `industries.yml`・`adopters.yml`、全体の数字は `facts.yml`、層・業界の解説は `layer_notes.yml`・`industry_notes.yml`、選定から外した候補は `excluded.yml` です。生成AIのバリューチェーンは、これらのうち供給側のデータで見る別ページ（`docs/industry/map.md`）です。

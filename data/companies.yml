@@ -8,41 +8,60 @@
   country: 米国
   page: anthropic.md
   tier: 1
-  basis: フロンティア基盤モデルの開発元
+  basis: フロンティア基盤モデル（Claude）の開発元で、年換算売上は2026年7月時点で650億ドル超と報じられた（run-rate、監査済み売上ではない）。
   conf: 2
+  listing: NASDAQ上場（ティッカー ANT、2026年11月19日にIPO。公開価格83ドル、調達約813億ドル）
+  note: 上場日・価格は複数の二次報道で一致。run-rate値は情報源（匿名筋）依存。Anthropic公式IR未確認。
+  checked: 2026-12
 - id: openai
   name: OpenAI
   country: 米国
   page: openai.md
   tier: 1
-  basis: フロンティア基盤モデルの開発元
+  basis: フロンティア基盤モデル（GPT系）とChatGPTの開発元で、年換算売上は2026年後半に約$500億規模と報じられる（報道間で数値に幅あり）。
   conf: 2
+  listing: 非上場（2026年3月に$1,220億調達・評価額$8,520億。IPO準備報道あり）
+  note: 売上・評価額は報道ベースで数値に幅あり（Bloombergは$700億報道を過大と指摘）。IPOの機密申請はSacra記載のみで一次確認なし。
+  checked: 2026-12
 - id: google
   name: Google DeepMind（Alphabet）
   country: 米国
   page: google-deepmind.md
   tier: 1
-  basis: 基盤モデル・クラウド・TPU を持つ
+  basis: Google Cloud の2026年7-9月期売上は約307億ドル（前年同期比+103%）、受注残5,610億ドルで、基盤モデル・TPU・クラウドを自社で併せ持つ
   conf: 2
+  listing: 'Alphabet（Nasdaq: GOOGL/GOOG）の一部門。DeepMind は完全子会社'
+  note: 数値は報道経由（unite.ai 等）。Alphabet IR 原典は未確認
+  checked: 2026-12
 - id: amazon
   name: Amazon
   country: 米国
   tier: 1
-  basis: 世界最大級のクラウド（AWS）
+  basis: 世界最大級のクラウドAWSを運営し、AWSの2025年通期売上は1,287億ドル（前年比20%増）、2025年Q4は356億ドル。
   conf: 2
+  listing: NASDAQ上場（AMZN）
+  note: 2026年Q4決算は2027年2月発表予定のため最新は2025年Q4。市場シェア順位は別途要確認。
+  checked: 2026-12
+  page: amazon.md
 - id: microsoft
   name: Microsoft
   country: 米国
   page: microsoft.md
   tier: 1
-  basis: クラウド（Azure）・OS・生産性アプリの大手
+  basis: Azure・Windows/Microsoft 365・GitHubを持つクラウド/OS/生産性アプリ大手で、FY26 Q1（2025年9月期）の売上は約$777億、Azureは前年比40%成長。
   conf: 2
+  listing: 'NASDAQ: MSFT（上場）'
+  note: 検索で確認できた最新決算はFY26 Q1。2026年12月時点でFY27 Q1が出ている可能性があり最新値は要更新。本社は米ワシントン州レドモンド。
+  checked: 2026-12
 - id: nvidia
   name: NVIDIA
   country: 米国
   tier: 1
-  basis: AI向けGPUの最大手
-  conf: 2
+  basis: 2026年8-10月期（FY27 Q3）売上は1,158億ドル（前年同期比+103%）、うちデータセンターが1,076億ドルでAI向けGPUの最大手
+  conf: 1
+  listing: 'Nasdaq: NVDA（米国上場）'
+  checked: 2026-12
+  page: nvidia.md
 - id: softbank
   name: ソフトバンク（ソフトバンク株式会社）
   country: 日本
@@ -51,6 +70,7 @@
   tier: 1
   basis: 国内通信大手でAI基盤に投資
   conf: 2
+  page: softbank.md
 - id: nec
   name: NEC
   country: 日本
@@ -59,6 +79,7 @@
   tier: 1
   basis: 国内ITベンダー大手・独自LLM
   conf: 2
+  page: nec.md
 - id: nttdata
   name: NTTデータ（NTTデータグループ）
   country: 日本
@@ -67,6 +88,7 @@
   tier: 1
   basis: 国内SI最大手
   conf: 2
+  page: nttdata.md
 - id: fujitsu
   name: 富士通
   country: 日本
@@ -75,6 +97,7 @@
   tier: 1
   basis: 国内ITベンダー大手・独自LLM
   conf: 2
+  page: fujitsu.md
 - id: pfn
   name: Preferred Networks
   country: 日本
@@ -104,28 +127,41 @@
   country: 米国
   page: oracle.md
   tier: 1
-  basis: データベース・OCI の大手
-  conf: 2
+  basis: データベースの大手で、OCIの2027年度Q1（2026年6-8月）売上は前年比121%増の74億ドル、RPOは6,640億ドル。
+  conf: 1
+  listing: NYSE上場（ORCL）
+  note: Oracle公式プレスリリースの数値。
+  checked: 2026-12
 - id: hpe
   name: HPE（Hewlett Packard Enterprise）
   country: 米国
   page: hpe.md
   tier: 1
-  basis: サーバー・ハイブリッドクラウドの大手
-  conf: 2
+  basis: サーバー・ハイブリッドクラウドの大手で、Juniper買収によりネットワークも強化。FY2026 Q4（2026年10月期）売上は約$145.5億（前年比約50%増）、Cloud & AI部門が$113億。
+  conf: 1
+  listing: 'NYSE: HPE（上場）'
+  note: Juniper Networks買収は完了済み（Networking部門に統合）。数値は検索要約経由、原典はHPEプレスリリース。
+  checked: 2026-12
 - id: redhat
   name: Red Hat
   country: 米国
   page: redhat.md
   tier: 1
-  basis: 企業向けLinux・OpenShift の代表
+  basis: IBM の2026年Q3報道でRed Hat/ハイブリッドクラウドは前年比+11%、OpenShift のARRは2026年Q2時点で約22億ドルと企業向けLinux・Kubernetesの代表
   conf: 2
+  listing: '非上場（IBM の完全子会社。2019年に IBM が買収、親会社は NYSE: IBM）'
+  note: 買収完了（2019年）は私の既知情報で今回URLでは未確認。数値は二次報道
+  checked: 2026-12
 - id: ibm
   name: IBM（Red Hat の親会社）
   country: 米国
   tier: 1
-  basis: 企業向けAI・SI・ハイブリッドクラウドの大手
+  basis: 企業向けAI・ハイブリッドクラウド・コンサルの大手で、2026年Q3売上は約171億ドル、コンサル受注残の35%に生成AIが組み込まれていると説明。
   conf: 2
+  listing: NYSE上場（IBM）
+  note: Q3売上は二次報道。IBMの生成AI案件総額はQ3 2025の95億ドル超が最後の確認値。Red Hatは100%子会社。
+  checked: 2026-12
+  page: ibm.md
 - id: hitachi
   name: 日立製作所
   country: 日本
@@ -139,188 +175,281 @@
   country: 日本
   page: scsk.md
   tier: 2
-  basis: 国内SI大手
+  basis: 国内SI大手。2026年3月期は売上7,803億円（+30.9%）・営業利益862億円（決算短信で確認。ネットワンシステムズ連結後）。
   conf: 2
+  listing: 2026年3月12日に東証プライム上場廃止（住友商事が公開買付け・株式併合で完全子会社化）
+  note: 住友商事のTOB（1株5,700円、約8,818億円）が2025年12月12日に成立、2026年2月の臨時株主総会で株式併合承認、2026年3月に上場廃止。非上場の住友商事完全子会社として扱うべき。the-shashi.comは二次情報で、東証/住友商事のIR原典で日付確認が望ましい。
+  checked: 2026-12
 - id: sumitomo
   name: 住友商事（SCSK の親会社）
   country: 日本
   tier: 3
-  basis: SCSK の親会社
+  basis: 住友商事は2025年12月のTOB（1株5,700円、総額約8,820億円）でSCSKを完全子会社化した
   conf: 2
+  listing: 住友商事は東証プライム（8053）。SCSKは2025年のTOBで完全子会社化され2026年3月12日に東証プライム上場廃止
+  note: SCSK は上場廃止済み。SCSK を上場企業として扱っている箇所は修正が必要。TOB成立の事実は二次報道で確認
+  checked: 2026-12
 - id: meta
   name: Meta
   country: 米国
   tier: 1
-  basis: オープンウェイトモデルの代表（Llama）
-  conf: 3
+  basis: Llamaで知られるが、2026年4月に初の独自モデルMuse Sparkをクローズドで公開しLlama路線から転換し、同年8月にMuse Glimmer（30B）をApache 2.0で公開するなど再びオープンウェイトも提供。
+  conf: 2
+  listing: NASDAQ上場（META）
+  note: basisの『オープンウェイトモデルの代表（Llama）』は現状やや古い。Muse Spark 1.2のオープン重み公開の実施は未確認。
+  checked: 2026-12
 - id: xai
   name: xAI
   country: 米国
   tier: 2
-  basis: フロンティア級モデルを自社提供
-  conf: 3
+  basis: Grokを開発するフロンティア級モデル事業者だったが、現在はSpaceX内のAI部門。2025年は売上$32億・営業損失$64億（SpaceX目論見書報道）。
+  conf: 2
+  listing: 独立企業ではなくなった：2026年2月2日にSpaceXが買収。SpaceXは2026年6月12日にNasdaq（SPCX）上場
+  note: 独立した企業エントリとしては統合・再分類が必要（SpaceX傘下）。評価額は$2,500億（合併時の分析）。IPO詳細は二次報道ベース。
+  checked: 2026-12
 - id: perplexity
   name: Perplexity
   country: 米国
   tier: 2
-  basis: AI検索サービス
-  conf: 3
+  basis: AI検索サービス。評価額は2025年9月の200億ドルから2026年12月に約350億ドルへ上昇（NVIDIA出資）
+  conf: 2
+  listing: 非上場（2026年12月に評価額約350億ドルの調達をCEOが発表。IPO提出は確認できず）
+  note: 調達額は非公開。トラッカー間で日付・金額が不一致。HQはサンフランシスコと認識（未確認）
+  checked: 2026-12
 - id: adobe
   name: Adobe
   country: 米国
   tier: 1
-  basis: クリエイティブ分野の代表（Firefly）
-  conf: 3
+  basis: クリエイティブ分野の代表で、FY2026 Q4（2026年12月9日発表）の総ARRは281億ドル、AI-first売上は4.5億ドル超（Firefly等）。
+  conf: 2
+  listing: NASDAQ上場（ADBE）
+  note: 二次報道ベース。AdobeはARRの四半期開示をやめる方針。ARR成長率9.5%は目標10.2%を下回った。
+  checked: 2026-12
 - id: salesforce
   name: Salesforce
   country: 米国
   tier: 1
-  basis: CRM・エージェント製品の代表
-  conf: 3
+  basis: CRM・エージェント製品（Agentforce）の代表格で、FY27 Q3（2026年10月期）売上は$116億（前年比13%、Informatica寄与$4.7億含む）。
+  conf: 1
+  listing: 'NYSE: CRM（上場）'
+  note: Informaticaを買収済み。Q3でAgentforce ARRの開示を取りやめた点に留意。本社はサンフランシスコ。
+  checked: 2026-12
 - id: servicenow
   name: ServiceNow
   country: 米国
   tier: 2
-  basis: 業務ワークフローのAI製品
-  conf: 3
+  basis: 2026年Q3のサブスクリプション売上は39.88億ドル（前年比+21%）、cRPO 136.5億ドルでITSM・業務ワークフローAIの大手
+  conf: 2
+  listing: 'NYSE: NOW（米国上場）'
+  note: 数値は報道経由。SEC 8-K が原典
+  checked: 2026-12
 - id: snowflake
   name: Snowflake
   country: 米国
   tier: 1
-  basis: データ基盤の代表
-  conf: 3
+  basis: データクラウド基盤の代表で、FY2027 Q3（2026年8-10月）のプロダクト売上は16.8億ドル（前年比45%増）、年間ガイダンスは62.3億ドル。
+  conf: 2
+  listing: NYSE上場（SNOW）
+  note: 上場市場(NYSE)は私の既知情報で今回の検索では未確認。EPS等に情報源間の差異あり。
+  checked: 2026-12
 - id: databricks
   name: Databricks
   country: 米国
   tier: 1
-  basis: データ基盤の代表
-  conf: 3
+  basis: データ・AI基盤（Lakehouse）の代表格で、年換算売上は$70億超・前年比80%超成長（2026年8月発表）。
+  conf: 2
+  listing: 非上場（2026年8月に$50億調達・評価額$1,900億）
+  note: 評価額はTechCrunchが7月に$1,880億、会社発表は8月に$1,900億と表記が分かれる。本社はサンフランシスコ。
+  checked: 2026-12
 - id: palantir
   name: Palantir
   country: 米国
   tier: 2
-  basis: AIプラットフォーム（AIP）を提供
-  conf: 3
+  basis: 2026年Q3売上は23.13億ドル（前年比+96%）、米国商用は9.84億ドル（+148%）で初めて米政府向けを上回り、AIPが成長を牽引
+  conf: 2
+  listing: 'Nasdaq: PLTR（米国上場）'
+  note: 2026年通期ガイダンスは85.3億ドル。数値は SEC 8-K 経由の検索結果
+  checked: 2026-12
 - id: scaleai
   name: Scale AI
   country: 米国
   tier: 2
-  basis: 学習データ・評価サービス
-  conf: 3
+  basis: AI向け学習データ・評価サービスの大手で、Meta出資時の企業価値は約290億ドル。
+  conf: 2
+  listing: 非上場（Metaが2025年6月に約143億ドルで49%の非議決権株を取得）
+  note: 2025年6月報道が最新で、2026年の持分・経営状況の変化は未確認。創業者Wang氏はMetaへ移籍し、Droege氏が暫定CEO。
+  checked: 2026-12
 - id: huggingface
   name: Hugging Face
   country: 米国
   tier: 1
-  basis: モデル共有基盤の代表
-  conf: 3
+  basis: オープンなモデル共有基盤の代表格で、開発者1,800万人超・利用企業20万社超（NVIDIA発表）。
+  conf: 2
+  listing: 非上場。2026年9月にNVIDIAが約$129億で買収を発表、2026年12月時点で未完了（EU審査中、完了は2027年上期見込み）
+  note: 買収はEU委員会審査・米DOJ照会ありで未完了。完了後はNVIDIA傘下だが独自ブランド維持の方針。創業はニューヨーク、本社は米国（仏系創業者）。
+  checked: 2026-12
 - id: anysphere
   name: Anysphere
   country: 米国
   tier: 2
-  basis: AIコーディング（Cursor）
+  basis: AIコーディング（Cursor）。年換算売上は2026年2月に20億ドル超、同年中頃に約40億ドルと報じられた
   conf: 3
+  listing: 非上場。2026年8月にSpaceXが買収したとの報道あり（完了状況は情報源により不一致）
+  note: 買収報道が事実なら独立企業ではなく SpaceX 子会社。完了有無の一次情報は未確認のため掲載区分は要判断
+  checked: 2026-12
 - id: apple
   name: Apple
   country: 米国
   tier: 2
-  basis: 端末向けAIを自社提供
-  conf: 3
+  basis: 端末向けAIを自社提供しつつ、2026年1月にGoogleとGeminiを基盤とする次世代Apple Foundation Modelsで提携し、WWDC 2026でGemini基盤のSiri AIを発表。
+  conf: 2
+  listing: NASDAQ上場（AAPL）
+  note: オンデバイス/PCC/Google Cloudの処理振り分けは報道間で食い違い、未確定。『自社提供』の表現は要修正の可能性。
+  checked: 2026-12
 - id: amd
   name: AMD
   country: 米国
   tier: 1
-  basis: GPU・CPUの大手
-  conf: 3
+  basis: GPU（Instinct）・サーバーCPU（EPYC）の大手で、2026年Q3売上は約$134億（前年比45%増）、データセンター部門は$85億（同97%増）。
+  conf: 1
+  listing: 'NASDAQ: AMD（上場）'
+  note: 本社はカリフォルニア州サンタクララ。数値はAMDのSEC提出リリースと報道要約による。
+  checked: 2026-12
 - id: intel
   name: Intel
   country: 米国
   tier: 1
-  basis: CPU・ファウンドリの大手
-  conf: 3
+  basis: 2026年Q3売上は165億ドル（前年比+21%）、Intel Foundry 67億ドル（+58%）、データセンター/AI 73億ドル（+78%）とCPU・ファウンドリの大手
+  conf: 2
+  listing: 'Nasdaq: INTC（米国上場）'
+  note: ファウンドリ営業損失額は情報源で不一致。数値は報道経由
+  checked: 2026-12
 - id: broadcom
   name: Broadcom
   country: 米国
   tier: 1
-  basis: カスタムAIチップ・ネットワーク半導体の大手
-  conf: 3
+  basis: カスタムAIチップ（XPU）とネットワーク半導体の大手で、FY2026通期のAI半導体売上は約580億ドル、Q4のAI売上は223億ドル（前年比245%増）。
+  conf: 1
+  listing: NASDAQ上場（AVGO）
+  note: SEC 8-K(Q4 FY2026)で確認。FY2027 AI売上目標1,250億ドルは予想値。
+  checked: 2026-12
 - id: qualcomm
   name: Qualcomm
   country: 米国
   tier: 1
-  basis: モバイル向け半導体の最大手
-  conf: 3
+  basis: モバイル向けSoCの最大手（スマートフォン向けQCT）。FY2026売上は$431億、ただしQ4のハンドセット売上は前年比26%減で、車載（約$20億、89%増）・データセンターへ多角化中。
+  conf: 2
+  listing: 'NASDAQ: QCOM（上場）'
+  note: 『最大手』はハンドセット向けAP/モデムでの位置づけ。直近でハンドセット売上が大きく減少している点に留意。本社はサンディエゴ。
+  checked: 2026-12
 - id: micron
   name: Micron
   country: 米国
   tier: 1
-  basis: DRAM・HBM の大手
-  conf: 3
+  basis: 2026年9-11月期（FY27 Q1）売上は約636億ドル（前年比+366%）、DRAMが465億ドルで、HBMは2027年分まで完売と発表
+  conf: 2
+  listing: 'Nasdaq: MU（米国上場）'
+  note: HBM単独の売上額は未確認。数値は報道経由
+  checked: 2026-12
 - id: arista
   name: Arista Networks
   country: 米国
   tier: 2
-  basis: データセンター向けネットワーク
-  conf: 3
+  basis: データセンター向けネットワークの有力企業で、2026年Q3売上は36.6億ドル（前年比58.5%増）、通期ガイダンスは約133億ドル。
+  conf: 1
+  listing: NYSE上場（ANET）
+  note: SEC 8-K／決算プレスリリースで確認。上場市場(NYSE)は既知情報。
+  checked: 2026-12
 - id: cisco
   name: Cisco
   country: 米国
   tier: 1
-  basis: ネットワーク機器の最大手
-  conf: 3
+  basis: ネットワーク機器の最大手で、FY2026売上は$633億（前年比12%増）、AIインフラ受注は同年$93億。
+  conf: 1
+  listing: 'NASDAQ: CSCO（上場）'
+  note: 本社はカリフォルニア州サンノゼ。Splunk買収済み。
+  checked: 2026-12
 - id: dell
   name: Dell Technologies
   country: 米国
   tier: 1
-  basis: サーバー・ストレージの最大手級
-  conf: 3
+  basis: FY27 Q3（2026年10月末）売上は549億ドル（前年比+103%）、AIサーバー受注602億ドル、AIサーバー受注残1,323億ドルでサーバー最大手級
+  conf: 2
+  listing: 'NYSE: DELL（米国上場）'
+  note: 数値は報道経由。IR原典は未確認
+  checked: 2026-12
 - id: supermicro
   name: Super Micro Computer
   country: 米国
   tier: 2
-  basis: AIサーバーの主要事業者
-  conf: 3
+  basis: AIサーバーの主要事業者で、FY2027 Q1（2026年7-9月）売上は約199億ドル（前年同期50億ドル）、AIソリューションが売上の71%。
+  conf: 1
+  listing: NASDAQ上場（SMCI）
+  note: 上位1顧客が売上の44%を占め集中度が高い。粗利率は12.7%と低下。決算は一部暫定。
+  checked: 2026-12
 - id: netapp
   name: NetApp
   country: 米国
   tier: 2
-  basis: ストレージの主要事業者
-  conf: 3
+  basis: オールフラッシュ・ハイブリッドクラウドストレージの主要事業者で、FY27 Q2（2026年10月期）売上は$23.0億（前年比35%増）。
+  conf: 2
+  listing: 'NASDAQ: NTAP（上場）'
+  note: 数値は報道要約経由。本社はカリフォルニア州サンノゼ。
+  checked: 2026-12
 - id: vertiv
   name: Vertiv
   country: 米国
   tier: 1
-  basis: データセンターの電源・冷却の大手
-  conf: 3
+  basis: 2026年Q3売上は43.13億ドル（前年比+61%）、オーガニック受注は+100%超で、通期ガイダンスは144.5〜148.5億ドルとデータセンター電源・冷却の大手
+  conf: 2
+  listing: 'NYSE: VRT（米国上場）'
+  note: 本社所在地（米オハイオ州）は今回未確認。数値は報道経由
+  checked: 2026-12
 - id: seagate
   name: Seagate
   country: 米国
   tier: 1
-  basis: HDDの最大手級
-  conf: 3
+  basis: HDDの最大手級で、FY2027 Q1（2026年7-10月）売上は42億ドル（前年同期26億ドル）、データセンター向け出荷は198EB、HAMRが拡大中。
+  conf: 1
+  listing: NASDAQ上場（STX、アイルランド法人）
+  note: 本社はアイルランド登記（運営拠点は米国カリフォルニア）。国籍表記を『米国（アイルランド登記）』にするのが正確。HAMRの比率は前四半期時点の値を含む。
+  checked: 2026-12
 - id: coreweave
   name: CoreWeave
   country: 米国
   tier: 2
-  basis: AI専用GPUクラウド
-  conf: 3
+  basis: AI専用GPUクラウドの代表格で、2026年Q3売上は$36.6億（前年比168%増）、受注残は約$1,325億。
+  conf: 2
+  listing: 'NASDAQ: CRWV（上場、2025年3月IPO）'
+  note: 負債は約$470億で財務レバレッジが高い。2026年通期売上ガイダンスは$130億〜$133億。本社はニュージャージー州。IPO年は当方の既存知識で未検索確認。
+  checked: 2026-12
 - id: equinix
   name: Equinix
   country: 米国
   tier: 1
-  basis: データセンター（コロケーション）の最大手級
-  conf: 3
+  basis: 2026年Q3売上は25.71億ドル（前年比+11%）、通期ガイダンス103.25〜103.65億ドルで、相互接続を軸にしたコロケーション最大手級
+  conf: 2
+  listing: 'Nasdaq: EQIX（米国上場、REIT）'
+  note: 『最大手』の順位根拠（他社比較）は未確認のため『最大手級』を維持。SEC 8-K が原典
+  checked: 2026-12
 - id: cognizant
   name: Cognizant
   country: 米国
   tier: 2
-  basis: 大手SI
-  conf: 3
+  basis: 米国本社の大手ITサービス企業で、2026年Q3売上は56.6億ドル（前年比4.6%増）、通期見通しは220.5-221.4億ドル。
+  conf: 1
+  listing: NASDAQ上場（CTSH）
+  note: Q3は売上高成長が鈍化し通期ガイダンスを下方修正との報道あり。
+  checked: 2026-12
 - id: kyndryl
   name: Kyndryl
   country: 米国
   tier: 1
-  basis: 基盤運用サービスの最大手級
-  conf: 3
+  basis: 基盤運用（インフラ）サービスの最大手級で、FY27 Q2（2026年9月期）売上は約$36.5億（前年比1.9%減、Consultは増加）。
+  conf: 2
+  listing: 'NYSE: KD（上場、2021年IBMからスピンオフ）'
+  note: 売上は微減傾向でConsult事業へシフト中。本社はニューヨーク。スピンオフ年は既存知識。
+  checked: 2026-12
 - id: sakana
   name: Sakana AI
   country: 日本
@@ -340,27 +469,30 @@
 - id: stockmark
   name: Stockmark
   country: 日本
-  listing: 上場は確認できず（要確認）
+  listing: 上場は確認できず（公式サイトに上場の記載なし。非上場と推定）
   checked: 2026-12
   tier: 2
-  basis: 日本語LLM・業務AI
+  basis: 自社開発の日本語LLM・VLMと、AI PaaS「SAT」、製造業向け「Aconnect」を提供する業務AI企業
   conf: 3
+  note: 上場有無・本社所在地は公式の会社概要で未確認。2026年12月に大手16社とAI-Readyプロジェクトを発表
 - id: rinna
   name: rinna
   country: 日本
-  listing: 非上場とみられる（要確認）
+  listing: 非上場（2020年にMicrosoftの日本法人チームから独立した株式会社。現在の株主構成は未確認）
   checked: 2026-12
   tier: 2
-  basis: 日本語LLM
+  basis: 日本語特化LLMの研究開発と企業向けカスタム提供（Tamashiru Custom）を行う。
   conf: 3
+  note: 2026年の資本関係・業績に関する一次情報は見つからず。主要プレーヤーとしての定量根拠なし。tier2のままか要検討。
 - id: karakuri
   name: カラクリ
   country: 日本
-  listing: 非上場とみられる（要確認）
+  listing: 非上場（転職サイト記載。上場を目指す旨の記載あり）
   checked: 2026-12
   tier: 2
-  basis: カスタマーサポートAI
-  conf: 3
+  basis: カスタマーサポート特化型AI「KARAKURI」シリーズを提供。2023年2月に10億円を調達、累計約18.1億円。
+  conf: 2
+  note: 累計調達額は資料で食い違い（15.6億円とする掲載も）。最新ラウンドや上場状況は確認できず。NEDO採択（2024〜2025年度）でCS向けAIエージェントモデルを開発。
 - id: lycorp
   name: LINEヤフー（LY Corporation グループ）
   country: 日本
@@ -401,6 +533,7 @@
   tier: 1
   basis: 国内通信最大手・tsuzumi
   conf: 2
+  page: ntt.md
 - id: sony
   name: ソニーグループ
   country: 日本
@@ -767,8 +900,9 @@
   listing: 非上場（NVIDIA の日本法人。法人形態は合同会社）
   checked: 2026-12
   tier: 2
-  basis: 日本でのGPU・AI基盤の提供窓口
+  basis: 親会社NVIDIAは2026年Q3売上1,158億ドルでAI向けGPU最大手であり、日本での提供・営業窓口となる
   conf: 3
+  note: 日本法人の法人形態・資本関係は今回未検証。親会社の数値は IR で確認済み
 - id: jasm
   name: JASM（Japan Advanced Semiconductor Manufacturing）
   country: 日本
@@ -780,27 +914,30 @@
 - id: hitachihightech
   name: 日立ハイテク
   country: 日本
-  listing: 非上場（日立の完全子会社）
+  listing: 非上場（日立製作所の完全子会社）
   checked: 2026-12
   tier: 2
-  basis: 検査・計測（CD-SEM など）で首位級と自社資料にあるが未確認
-  conf: 3
+  basis: 半導体の測長SEM（CD-SEM）で世界シェア約7割でトップとされる（MONOist記事）。
+  conf: 2
+  note: 完全子会社化の時期と同社単体の最新売上は今回確認できず。シェア値は2025年3月の報道で、日立公式の数値ではない。
 - id: hitachisol
   name: 日立ソリューションズ
   country: 日本
-  listing: 非上場（日立の子会社）
+  listing: 非上場（日立製作所グループ）
   checked: 2026-12
   tier: 2
-  basis: 日立グループのSI
-  conf: 3
+  basis: 日立グループのデジタルシステム＆サービス中核のSI。2026年3月期売上は単独約2,213億円、連結従業員約14,630名。
+  conf: 2
+  note: 日立製作所の持株比率は今回確認できず（完全子会社かは未確認）。『子会社』は妥当。
 - id: nihonibm
   name: 日本IBM
   country: 日本
   listing: 非上場（IBM の日本法人）
   checked: 2026-12
   tier: 2
-  basis: IDC Japan の2024年国内ITサービス売上で5位（二次、原典は未確認）
-  conf: 3
+  basis: IDC Japan の2024年国内ITサービス売上ランキングで5位（富士通、日立、NEC、NTTデータに次ぐ。市場規模は7兆205億円）
+  conf: 2
+  note: 順位は IDC Japan 発表の二次報道で確認。2025年実績ランキングは未発表／未確認。法人形態は未検証
 - id: docomobiz
   name: NTTドコモビジネス
   country: 日本
@@ -988,11 +1125,12 @@
 - id: highreso
   name: ハイレゾ
   country: 日本
-  listing: 非上場の可能性あり（要確認。2025年に豊田通商への第三者割当増資の記載）
+  listing: 非上場（IPO準備中。2025年7月に豊田通商が出資、2026年2月に三菱UFJキャピタルが第三者割当で出資）
   checked: 2026-12
   tier: 2
-  basis: 国産GPUクラウド
-  conf: 3
+  basis: GPUクラウド『GPUSOROBAN』と自社設計GPUデータセンターを運営する国産GPUクラウド事業者。
+  conf: 2
+  note: 売上など定量値は確認できず。豊田通商の出資は第三者割当かは未確認。上場申請の公表は見つからず。
 - id: freee
   name: freee
   country: 日本
@@ -1100,11 +1238,12 @@
 - id: pconnect
   name: パナソニック コネクト
   country: 日本
-  listing: 非上場（パナソニック HD の子会社）
+  listing: 非上場（パナソニック ホールディングスの事業会社）
   checked: 2026-12
   tier: 2
-  basis: 現場ソリューションにAIを活用
-  conf: 3
+  basis: 現場ソリューション（SCM、Blue Yonder等）にAIを活用。2025年度（2026年3月期）売上は1兆3,803億円。
+  conf: 2
+  note: Blue Yonderは上場方針を撤回と報道（2026年12月、monoist、未精読）。11月にBlue Yonder CEO交代（暫定CEOにSalil Joshi）。
 - id: fixstars
   name: フィックスターズ
   country: 日本
@@ -1124,10 +1263,12 @@
 - id: obic
   name: オービック
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 東証プライム（4684）
   tier: 2
-  basis: 国内の ERP・SI の大手（要検証。NECソリューションイノベータの合併を受けた追加）
-  conf: 3
+  basis: 2026年3月期の連結売上高は1,352億円（前期比+11.5%）、営業利益888億円、純利益751億円と過去最高で、ERP『OBIC7』を軸にした国内大手
+  conf: 1
+  note: 『SI大手』『NECソリューションイノベータ合併を受けた追加』の関連は未確認。ERPパッケージ主体で、SIerの順位根拠は別途必要
+  checked: 2026-12
 - id: workday
   name: Workday
   country: 米国
@@ -1341,12 +1482,12 @@
 - id: lac
   name: ラック
   country: 日本
-  listing: 東証（未確認）
+  listing: 東証上場（証券コード3857）。プライム市場かは今回未確認
   checked: 2026-12
   tier: 1
-  basis: 国内SOC/MSS の草分けで JSOC を運営
-  conf: 3
-  note: 上場情報は未確認（記載が割れている）。公開前に JPX で要確認
+  basis: 国内SOC/MSSの草分けでJSOCを運営し、2024年3月期売上は494.8億円（前期比12.4%増）、中計の目標は売上600億円。
+  conf: 2
+  note: 2026年3月期決算は検索で取得できず（最新確認値は2024年3月期）。市場区分は要確認。
 - id: nrisecure
   name: NRIセキュアテクノロジーズ
   country: 日本
@@ -1559,12 +1700,12 @@
 - id: uniritta
   name: ユニリタ
   country: 日本
-  listing: 東証スタンダード 3800
+  listing: 東証（証券コード3800、スタンダード市場とみられる）
   checked: 2026-12
   tier: 2
-  basis: ジョブ管理・データ連携の国産ミドルウェア
-  conf: 3
-  note: 主要製品名は未確認（仮置き）。採用前に公式で確認
+  basis: ジョブ管理・データ連携の国産ミドルウェア。2026年3月期連結売上は123.4億円（前年比5.6%増）、営業利益9.6億円。
+  conf: 2
+  note: 3800の東証上場は決算短信で確認したが、スタンダード市場かは今回の検索では未確認。2027年3月期Q1は営業利益が50.5%減。
 - id: ashisuto
   name: アシスト
   country: 日本

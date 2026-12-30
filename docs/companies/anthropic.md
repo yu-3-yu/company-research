@@ -20,7 +20,7 @@ AI アシスタント「Claude」を開発する、安全性研究を掲げる A
 | 代表者 | CEO: Dario Amodei、President: Daniela Amodei（[公式 Leadership](https://www.anthropic.com/company/leadership)） | <span class="badge badge-1">一次</span> |
 | 従業員数 | 資料によって 2,500 人〜5,000 人と食い違う | <span class="badge badge-3">未確認</span> |
 | 主な出資者 | Amazon、[Google](google-deepmind.md)、Coatue、GIC、Microsoft、NVIDIA ほか | <span class="badge badge-2">二次</span> |
-| 上場区分 | 非上場（作成時点で上場を確認できず）。SEC への S-1 提出が報じられている | <span class="badge badge-2">二次</span> |
+| 上場区分 | 2026年11月19日に Nasdaq Global Select Market（ティッカー ANT）へ上場済み。公募価格は 1 株 83 ドルで、10月26日に S-1 を提出、11月18日に価格決定、11月20日にクローズした（総額は引受人オプション行使分を含め約 935 億ドル）。 | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -32,8 +32,8 @@ AI アシスタント「Claude」を開発する、安全性研究を掲げる A
 
 | 指標 | 値 | 出典 | 確度 |
 |---|---|---|---|
-| 資金調達（2026年2月, Series G） | 300 億ドル / 評価額 3,800 億ドル（ポスト） | [CNBC](https://www.cnbc.com/2026/02/12/anthropic-closes-30-billion-funding-round-at-380-billion-valuation.html) | <span class="badge badge-2">二次</span> |
-| 資金調達（2026年5月, Series H） | 650 億ドル / 評価額 9,650 億ドル（ポスト） | [Bloomberg](https://www.bloomberg.com/news/articles/2026-05-28/anthropic-raises-at-965-billion-valuation-eclipsing-openai)、[CNBC](https://www.cnbc.com/2026/05/28/anthropic-open-ai-startup-value.html) | <span class="badge badge-2">二次</span> |
+| 資金調達（2026年2月, Series G） | 300 億ドル / 評価額 3,800 億ドル（ポスト） | [CNBC](https://www.cnbc.com/2026/02/12/anthropic-closes-30-billion-funding-round-at-380-billion-valuation.html) | <span class="badge badge-1">一次</span> |
+| 資金調達（2026年5月, Series H） | 650 億ドル / 評価額 9,650 億ドル（ポスト） | [Bloomberg](https://www.bloomberg.com/news/articles/2026-05-28/anthropic-raises-at-965-billion-valuation-eclipsing-openai)、[CNBC](https://www.cnbc.com/2026/05/28/anthropic-open-ai-startup-value.html) | <span class="badge badge-1">一次</span> |
 | 年換算売上（2026年10月末） | 約 810 億ドル（会計上の売上高ではない） | S-1/A の報道経由 | <span class="badge badge-3">未確認</span> |
 | 売上高（2026年1〜9月） | 約 332 億ドル（うち Q3 約 170 億ドル） | S-1/A の報道経由 | <span class="badge badge-3">未確認</span> |
 | 営業損益（2026年1〜9月） | 約 12.6 億ドルの営業損失 | S-1/A の報道経由 | <span class="badge badge-3">未確認</span> |
@@ -50,7 +50,7 @@ AI アシスタント「Claude」を開発する、安全性研究を掲げる A
 | 2026年2月 | Series G 300 億ドル調達 | <span class="badge badge-2">二次</span> |
 | 2026年5月 | Series H 650 億ドル調達。評価額で OpenAI を上回ると報道 | <span class="badge badge-2">二次</span> |
 | 2026年後半 | S-1 を提出、その後 S-1/A で9か月分の業績を開示したと報道 | <span class="badge badge-2">二次</span> |
-| 2026年11月 | Nasdaq 上場日・価格帯について情報が割れている（11/19、70〜78 ドル／83 ドル等） | <span class="badge badge-3">未確認</span> |
+| 2026年11月 | 2026年11月19日に取引開始、公募価格は 83 ドルで確定（公式発表）。70〜78 ドルは価格帯の仮条件段階の数字とみられる。別途、AMD・Broadcom・Google・Micron・Microsoft・NVIDIA・TSMC Partners への Class N 株の私募（約 260 億ドル）も併せて実施された。 | <span class="badge badge-1">一次</span> |
 
 ## 今後の動向・ロードマップ（〜2030年）
 
@@ -62,7 +62,7 @@ AI アシスタント「Claude」を開発する、安全性研究を掲げる A
 | 時期 | 内容 | 区分 | 確度 |
 |---|---|---|---|
 | 2026年末まで | AWS で約 1 GW の計算資源を確保。Amazon とは今後10年で 1,000 億ドル超、最大 5 GW の枠組み（[公式発表](https://www.anthropic.com/news/anthropic-amazon-compute)） | 公表 | <span class="badge badge-1">一次</span> |
-| 2026年 | 利用可能な計算資源が 3.5 GW を超え得ると説明、2027年にはその約2倍を計画と報道 | 報道 | <span class="badge badge-2">二次</span> |
+| 2026年 | 2026年4月6日の Google・Broadcom との合意で、2027年から複数ギガワット級の次世代 TPU 容量が稼働開始（のち公式ページで 5 GW の合意と記載）。2026年4月20日の Amazon との拡張では最大 5 GW、10年で 1,000 億ドル超を AWS に投じる。 | 報道 | <span class="badge badge-1">一次</span> |
 | 2030年まで | オーストラリア政府に 5 GW の新規計算資源を2030年までに、長期では 20 GW を目指すと伝えたと報道 | 報道 | <span class="badge badge-3">未確認</span> |
 | 〜2030年末 | 計算資源・インフラの契約残高は約 8,954 億ドル、うち約 4,475 億ドルが2030年末までに発生見込みと報道。別の報道では約 5,870 億ドル（〜2045年、6月時点）と食い違う（定義・時点の差とみられる） | 報道 | <span class="badge badge-3">未確認</span> |
 | 2026年〜 | 日本での現地体制の拡大（東京オフィス開設時に表明） | 公表 | <span class="badge badge-1">一次</span> |

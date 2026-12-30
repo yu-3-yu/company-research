@@ -31,11 +31,11 @@
 
 | 指標 | 値 | 出典 | 確度 |
 |---|---|---|---|
-| 資金調達（2026年3月31日） | 約 1,220 億ドル / 評価額 約 8,520 億ドル（ポスト）。Amazon 500 億ドル（うち 350 億ドルは IPO か AGI 達成が条件）、NVIDIA・SoftBank 各 300 億ドルと報道 | [Sacra](https://sacra.com/c/openai/) ほか | <span class="badge badge-3">未確認</span> |
+| 資金調達（2026年3月31日） | 1,220 億ドルのコミット資本で調達を完了、評価額 8,520 億ドル（ポスト）。Amazon・NVIDIA・SoftBank がアンカー、Microsoft も継続参加 | [Sacra](https://sacra.com/c/openai/) ほか | <span class="badge badge-1">一次</span> |
 | 追加調達の協議 | 評価額 1.25 兆ドル（プレ）で協議と報道。初回クローズは約 110 億ドル程度との報道もあり不確実 | 複数の二次情報 | <span class="badge badge-3">未確認</span> |
 | 年換算売上（2026年9月頃） | 約 500 億ドル。当初報じられた 680〜700 億ドルは提携先の総額を含むとして修正されたと報道 | 二次情報 | <span class="badge badge-3">未確認</span> |
 | 年末目標 | 2026年末に年換算 700 億ドル以上を見込むと報道 | Bloomberg 報道の引用 | <span class="badge badge-3">未確認</span> |
-| Microsoft との関係（2025年10月） | Microsoft が約 27% を保有（当時約 1,350 億ドル相当）。Azure の追加利用 2,500 億ドルを OpenAI が約束し、Microsoft の計算資源の優先権は撤廃 | 二次情報 | <span class="badge badge-2">二次</span> |
+| Microsoft との関係（2025年10月） | 2025年10月の再編後、Microsoft の持分は約 1,350 億ドル相当（希薄化後ベースで約 27%）。OpenAI は Azure を追加で 2,500 億ドル分購入する契約を結び、Microsoft の計算資源の優先交渉権は撤廃された。なお2026年4月に契約はさらに改定され、Microsoft のライセンスは非独占になった。を OpenAI が約束し、Microsoft の計算資源の優先権は撤廃 | 二次情報 | <span class="badge badge-1">一次</span> |
 
 !!! warning "読み方の注意"
     - 年換算売上は会計上の売上高ではありません。提携先の総額を含むか否かで数百億ドル単位で変わることが、すでに報道で修正されています。
@@ -49,7 +49,7 @@
 | 2025年11月 | SoftBank と日本向け合弁 SB OAI Japan を設立 | <span class="badge badge-1">一次</span> |
 | 2026年2月 | 企業向け基盤「Frontier」を発表。Crystal intelligence をその上に構築する方針 | <span class="badge badge-2">二次</span> |
 | 2026年3月 | 約 1,220 億ドルを調達、評価額 8,520 億ドル | <span class="badge badge-3">未確認</span> |
-| 2026年6月 | SEC に IPO を非公開で申請と報道。ただし「2026年はなし」「2027年前半」など時期は割れる | <span class="badge badge-3">未確認</span> |
+| 2026年6月 | 2026年6月8日、OpenAI は SEC に S-1 ドラフトを非公開で提出したと自ら発表した。IPO の時期は未定で、非公開企業のままの利点もあるため当面待つ可能性があると説明している。 | <span class="badge badge-1">一次</span> |
 
 ## 今後の動向・ロードマップ（〜2030年）
 

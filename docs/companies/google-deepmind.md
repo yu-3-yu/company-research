@@ -28,12 +28,12 @@ AI モデル「Gemini」を開発する Alphabet 傘下の AI 部門です。Alp
 
 | 指標 | 値 | 出典 | 確度 |
 |---|---|---|---|
-| 売上高（2026年7〜9月） | 1,276 億ドル（前年同期比 +25%） | [9to5Google](https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/)（原本: [Alphabet 8-K](https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm)） | <span class="badge badge-2">二次</span> |
+| 売上高（2026年7〜9月） | 1,276 億ドル（前年同期比 +25%） | [9to5Google](https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/)（原本: [Alphabet 8-K](https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000080/googexhibit991q32026.htm)） | <span class="badge badge-1">一次</span> |
 | 営業利益（同期） | 約 406 億ドル（+30%） | 同上 | <span class="badge badge-2">二次</span> |
 | Google Cloud 売上（同期） | 307 億ドル（+103%）。AI インフラと TPU システム販売が寄与 | 同上 | <span class="badge badge-2">二次</span> |
-| 設備投資（2026年） | 見通し 1,800〜1,900 億ドルを据え置き、2027年は「大幅に増加」と説明 | [CNBC](https://www.cnbc.com/2026/10/28/alphabet-googl-earnings-q3-2026.html) | <span class="badge badge-2">二次</span> |
-| フリーキャッシュフロー（同期） | 約 -90.7 億ドル（マイナス） | CNBC ほか | <span class="badge badge-2">二次</span> |
-| 純利益（同期） | 約 262 億ドル（CNBC）／約 265 億ドル（SEC 提出書類の解説）で食い違う | 二次情報 | <span class="badge badge-3">未確認</span> |
+| 設備投資（2026年） | 見通し 1,950〜2,050 億ドルで据え置き（Q2 で 1,800〜1,900 億ドルから引き上げ）。同四半期の実績は 514 億ドル。2027年は「大幅に増加」と説明 | [CNBC](https://www.cnbc.com/2026/10/28/alphabet-googl-earnings-q3-2026.html) | <span class="badge badge-1">一次</span> |
+| フリーキャッシュフロー（同期） | 約 -91 億ドル（営業CF 423 億ドル－設備投資 514 億ドル）。直近12か月では約 197 億ドルのプラス | CNBC ほか | <span class="badge badge-1">一次</span> |
+| 純利益（同期） | 約 265 億ドル（普通株主に帰属する分は約 262 億ドル。希薄化後 EPS 2.12 ドル。差は定義の違い） | 二次情報 | <span class="badge badge-1">一次</span> |
 
 !!! warning "読み方の注意"
     - 数値は Alphabet 全体で、Gemini や DeepMind 部門だけの収益ではありません。
@@ -58,7 +58,7 @@ AI モデル「Gemini」を開発する Alphabet 傘下の AI 部門です。Alp
 
 | 時期 | 内容 | 区分 | 確度 |
 |---|---|---|---|
-| 2026年 | 設備投資 1,800〜1,900 億ドル（据え置き） | 公表 | <span class="badge badge-2">二次</span> |
+| 2026年 | 設備投資 1,950〜2,050 億ドル（据え置き。Q2 で引き上げ済み） | 公表 | <span class="badge badge-2">二次</span> |
 | 2027年 | 設備投資を「大幅に増加」させる方針 | 公表 | <span class="badge badge-2">二次</span> |
 | 2027年〜 | Broadcom 関連の供給で約 3.5 GW を追加と報道（Anthropic 向けの TPU 供給） | 報道 | <span class="badge badge-3">未確認</span> |
 

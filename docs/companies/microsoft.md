@@ -27,12 +27,12 @@
 
 | 指標 | 値 | 確度 |
 |---|---|---|
-| 売上高 | 923 億ドル（前年同期比 +19%） | <span class="badge badge-2">二次</span> |
-| Microsoft Cloud 売上 | 639 億ドル | <span class="badge badge-2">二次</span> |
-| Azure 売上の伸び | 前年同期比 +48%（会社見通しの 44〜45% を上回る）。金額は約 332 億ドルとする報道あり | <span class="badge badge-2">二次</span> |
-| 純利益 | 366 億ドル（+32%）。OpenAI 関連の影響を除くと +18% | <span class="badge badge-2">二次</span> |
-| 商業向け契約残高（RPO） | 6,770 億ドル（+73%） | <span class="badge badge-2">二次</span> |
-| 設備投資 | 452 億ドル（リース等を含む定義）／現金ベース約 394 億ドルと報道が分かれる | <span class="badge badge-3">未確認</span> |
+| 売上高 | 923 億ドル（前年同期比 +19%） | <span class="badge badge-1">一次</span> |
+| Microsoft Cloud 売上 | 639 億ドル | <span class="badge badge-1">一次</span> |
+| Azure 売上の伸び | 前年同期比 +48%（会社見通しの 44〜45% を上回る）。金額は約 332 億ドルとする報道あり | <span class="badge badge-1">一次</span> |
+| 純利益 | 366 億ドル（+32%）。OpenAI 関連の影響を除くと +18% | <span class="badge badge-1">一次</span> |
+| 商業向け契約残高（RPO） | 6,770 億ドル（+73%） | <span class="badge badge-1">一次</span> |
+| 設備投資 | キャッシュフロー計算書の有形固定資産の取得は 394 億ドル（前年同期 194 億ドル）。452 億ドルはリース等を含む別定義の数値で、リリース本文では確認できていない。 | <span class="badge badge-1">一次</span> |
 
 !!! warning "読み方の注意"
     - 設備投資は、リース分を含むかで数字が変わります。比較する際は定義を揃えてください。

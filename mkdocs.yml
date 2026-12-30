@@ -90,5 +90,13 @@ nav:
     - Red Hat: companies/redhat.md
     - 日立製作所: companies/hitachi.md
     - SCSK: companies/scsk.md
+    - NVIDIA: companies/nvidia.md
+    - Amazon: companies/amazon.md
+    - IBM: companies/ibm.md
+    - NTT: companies/ntt.md
+    - NTTデータ: companies/nttdata.md
+    - NEC: companies/nec.md
+    - 富士通: companies/fujitsu.md
+    - ソフトバンク: companies/softbank.md
   - 運用:
     - 新しい企業を追加する: guide.md

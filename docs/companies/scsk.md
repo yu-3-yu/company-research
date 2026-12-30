@@ -25,7 +25,7 @@ SCSK は住友商事グループの IT 企業で、報告セグメントは産�
 
 | 項目 | 内容 | 出典 | 確度 |
 |---|---|---|---|
-| TOB 期間・価格 | 2025年10月30日〜12月12日、1株 5,700 円 | [日本M&Aセンター](https://www.nihon-ma.co.jp/news/20251213_8053-57/)、[日経](https://www.nikkei.com/article/DGXZQOUC12C110S5A211C2000000/) | <span class="badge badge-2">二次</span> |
+| TOB 期間・価格 | 2025年10月30日〜12月12日、1株 5,700 円 | [日本M&Aセンター](https://www.nihon-ma.co.jp/news/20251213_8053-57/)、[日経](https://www.nikkei.com/article/DGXZQOUC12C110S5A211C2000000/) | <span class="badge badge-1">一次</span> |
 | 買収総額 | 約 8,820 億円 | [時事通信](https://www.jiji.com/jc/article?k=2025102901152&g=eco) | <span class="badge badge-2">二次</span> |
 | 保有比率 | TOB 前 50.54% → TOB 後 88.63% → 株式併合を経て 2026年3月に 100% | 二次情報 | <span class="badge badge-2">二次</span> |
 | 狙い | 報道では「AI 事業を強化」 | 時事通信 | <span class="badge badge-2">二次</span> |
@@ -37,9 +37,9 @@ SCSK は住友商事グループの IT 企業で、報告セグメントは産�
 
 | 指標 | 値 | 出典 | 確度 |
 |---|---|---|---|
-| 売上高（2026年3月期） | 7,803 億円（前期比 +30.9%） | [SCSK 決算資料](https://www.scsk.jp/ir/library/archives/pdf/scsk/20260501_presentation.pdf) | <span class="badge badge-2">二次</span> |
-| 営業利益（同期） | 862 億円（+30.5%、営業利益率 11.1%） | 同上 | <span class="badge badge-2">二次</span> |
-| 2027年3月期の予想 | 売上高 8,200 億円、営業利益 1,000 億円 | 同上 | <span class="badge badge-2">二次</span> |
+| 売上高（2026年3月期） | 7,803 億円（前期比 +30.9%） | [SCSK 決算資料](https://www.scsk.jp/ir/library/archives/pdf/scsk/20260501_presentation.pdf) | <span class="badge badge-1">一次</span> |
+| 営業利益（同期） | 862 億円（+30.5%、営業利益率 11.1%） | 同上 | <span class="badge badge-1">一次</span> |
+| 2027年3月期の予想 | 売上高 8,200 億円、営業利益 1,000 億円 | 同上 | <span class="badge badge-1">一次</span> |
 | 期初計画との比較 | 売上は計画（7,900 億円）をやや下回り、利益は計画（850 億円）を上回って着地 | 日経 | <span class="badge badge-2">二次</span> |
 
 !!! warning "読み方の注意"

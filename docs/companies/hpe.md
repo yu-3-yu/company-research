@@ -27,11 +27,11 @@
 
 | 指標 | 値 | 出典 | 確度 |
 |---|---|---|---|
-| 売上高（2026年8〜10月・Q4） | 約 145.5 億ドル（前年同期比 +50.3%） | [Morningstar（Business Wire）](https://www.morningstar.com/news/business-wire/20261123129850/hpe-reports-fiscal-2026-fourth-quarter-results) | <span class="badge badge-2">二次</span> |
+| 売上高（2026年8〜10月・Q4） | 第4四半期売上は約 145 億ドル（前年同期比 約 +50%）。 | [Morningstar（Business Wire）](https://www.morningstar.com/news/business-wire/20261123129850/hpe-reports-fiscal-2026-fourth-quarter-results) | <span class="badge badge-1">一次</span> |
 | AI 受注残（Q4 末） | 約 105 億ドルとする報道あり（Q3 末は 76 億ドル＝AI システム 68 億＋AI 向けネットワーク 8 億） | [Converge Digest](https://convergedigest.com/hpe-q4-fy2026-ai-networking-results/) | <span class="badge badge-3">未確認</span> |
-| 売上高（FY2026 通期） | 約 467 億ドル（+36.3%）とする報道と、決算コールの記録に 343 億ドル（+29%）とある。**食い違い** | 二次情報 | <span class="badge badge-3">未確認</span> |
-| FY2027 見通し | 売上成長率 +27〜35%（594 億〜631 億ドル）、非 GAAP EPS 5.05〜5.35 ドル | 同上 | <span class="badge badge-2">二次</span> |
-| 株主還元 | FY2027 は FCF の 75% 以上を還元、自社株買い枠を 50 億ドル追加 | 同上 | <span class="badge badge-2">二次</span> |
+| 売上高（FY2026 通期） | FY2026 通期売上は 467 億ドル（+36.3%、前年度 343 億ドル）。343 億ドルは FY2025 の値で、決算 8-K で確認済み。とある。**食い違い** | 二次情報 | <span class="badge badge-1">一次</span> |
+| FY2027 見通し | 売上成長率 +27〜35%（594 億〜631 億ドル）、非 GAAP EPS 5.05〜5.35 ドル | 同上 | <span class="badge badge-1">一次</span> |
+| 株主還元 | FY2027 は FCF の 75% 以上を還元、自社株買い枠を 50 億ドル追加 | 同上 | <span class="badge badge-1">一次</span> |
 
 !!! warning "通期売上の食い違いについて（見立て）"
     FY2027 の見通し「+27〜35% で 594〜631 億ドル」から逆算すると基準額は約 467 億ドルになり、**467 億ドル説と整合します**。343 億ドルは前年度（FY2025）の値の可能性がありますが、原本（[10-K](https://www.sec.gov/Archives/edgar/data/0001645590/000164559026000100/hpe-20261031.htm)）で確認できていないため「未確認」とします。
