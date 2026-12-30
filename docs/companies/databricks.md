@@ -5,7 +5,7 @@
 
 ## 一言でいうと
 
-データ分析と AI を一つに載せる「レイクハウス」基盤の大手で、非上場ながら年換算売上 70 億ドル超と急成長しています。**2026年8月に 50 億ドルを調達（評価額 1,900 億ドル）しましたが、評価額の表記に食い違いがあり、IPO の時期は未確認**です。
+データ分析と AI を一つに載せる「レイクハウス」基盤の大手で、非上場ながら年換算売上 80 億ドルと急成長しています。**2026年8月に 50 億ドルを調達（評価額 1,900 億ドル）し、12月には約 40 億ドルを評価額 2,360 億ドルで調達すると発表しましたが、IPO の時期は未確認**です。
 
 ## 基本情報
 
@@ -28,12 +28,14 @@
 
 | 指標 | 値 | 確度 |
 |---|---|---|
+| 年換算売上（2026年12月16日発表） | 80 億ドル、前年比 70% 超成長（第3四半期） | <span class="badge badge-1">一次</span> |
+| 直近の調達（2026年12月16日発表） | 約 40 億ドルの戦略資金調達、評価額 2,360 億ドル。TPG 主導、Clearlake・J.P. Morgan Asset Management・T. Rowe Price が共同主導。クローズ済みかは本文に記載なし | <span class="badge badge-1">一次</span> |
 | 年換算売上（2026年8月13日発表） | 70 億ドル超、前年比 80% 超成長 | <span class="badge badge-1">一次</span> |
 | 年換算売上（2026年2月9日発表） | 54 億ドル、前年比 65% 超成長 | <span class="badge badge-1">一次</span> |
 | フリーキャッシュフロー | 直近 12 カ月で調整後フリーキャッシュフローが黒字と会社が発表 | <span class="badge badge-1">一次</span> |
-| 直近の調達（2026年8月） | 約 50 億ドルの戦略ラウンド、評価額 1,900 億ドル。Coatue 主導、Blackstone、MGX、T. Rowe Price、Sixth Street Growth 等が参加 | <span class="badge badge-1">一次</span> |
+| 前々回の調達（2026年8月） | 約 50 億ドルの戦略ラウンド、評価額 1,900 億ドル。Coatue 主導、Blackstone、MGX、T. Rowe Price、Sixth Street Growth 等が参加 | <span class="badge badge-1">一次</span> |
 | 前回の調達（2026年2月発表） | 約 50 億ドルの株式調達と約 20 億ドルの追加借入枠、評価額 1,340 億ドル | <span class="badge badge-1">一次</span> |
-| 2026年7月の評価額表記 | TechCrunch は 1,880 億ドルと報道。8月の会社発表の 1,900 億ドルと差があり、理由は未確認 | <span class="badge badge-3">未確認</span> |
+| 2026年7月の評価額表記 | 7月16日の会社発表は 1,880 億ドルで、ターム・シート署名済み・夏のクローズ予定と記載。8月13日の発表で 1,900 億ドル（50 億ドル）に確定しており、差は手続き上の更新とみられる（理由の明記は未確認） | <span class="badge badge-1">一次</span> |
 
 !!! warning "読み方の注意"
     「年換算売上（run-rate）」は直近の月・四半期を年に引き延ばした指標で、会計上の通期売上ではありません。Sacra などの第三者推計は会社発表と別物として扱ってください。
@@ -46,6 +48,7 @@
 | 2025年9月 | OpenAI と複数年提携。最低 1 億ドルの支払いを約束と報道 | <span class="badge badge-2">二次</span> |
 | 2026年1月 | Lakebase が一般提供（Contrary Research の記載） | <span class="badge badge-2">二次</span> |
 | 2026年2月9日 | 年換算売上 54 億ドル超、評価額 1,340 億ドルの調達を発表 | <span class="badge badge-1">一次</span> |
+| 2026年12月16日 | 年換算売上 80 億ドル、評価額 2,360 億ドルの戦略資金調達を発表 | <span class="badge badge-1">一次</span> |
 | 2026年8月13日 | 年換算売上 70 億ドル超、評価額 1,900 億ドルの戦略ラウンドを発表 | <span class="badge badge-1">一次</span> |
 
 ## 今後の動向・ロードマップ（〜2030年）
@@ -83,7 +86,8 @@
 
 ## 出典一覧
 
-- [Databricks: 年換算売上 70 億ドル超（2026年8月）](https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales)（検索結果の要約のみ確認）
+- [Databricks: 年換算売上 80 億ドル・評価額 2,360 億ドル（2026年12月）](https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year)
+- [Databricks: 年換算売上 70 億ドル超（2026年8月）](https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales)（本文を確認）
 - [Databricks: 年換算売上 54 億ドル（2026年2月）](https://databricks.com/company/newsroom/press-releases/databricks-grows-65-yoy-surpasses-5-4-billion-revenue-run-rate)
 - [Databricks: 1,880 億ドル評価の調達](https://www.databricks.com/company/newsroom/press-releases/databricks-raising-strategic-round-funding-188-billion-valuation)
 - [TechCrunch: 評価額 1,880 億ドル（2026年7月）](https://techcrunch.com/2026/07/17/databricks-hits-188b-valuation-extending-its-run-as-ais-favorite-second-act/)

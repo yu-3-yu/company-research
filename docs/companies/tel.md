@@ -15,7 +15,7 @@
 | サービス名 | 半導体製造装置（成膜、塗布・現像、エッチング、洗浄など）とサービス | <span class="badge badge-2">二次</span> |
 | 国（本社） | 日本（東京） | <span class="badge badge-2">二次</span> |
 | 上場区分 | 東証プライム（コード 8035）。3月期決算 | <span class="badge badge-2">二次</span> |
-| 設立・代表者・従業員数 | 今回は未確認 | <span class="badge badge-3">未確認</span> |
+| 設立・代表者・従業員数 | 設立 1963年11月11日。代表取締役社長・CEO 河合 利樹。資本金 549 億円。従業員 20,812 名（連結）、2,436 名（単体） | <span class="badge badge-1">一次</span> |
 
 !!! warning "混同に注意"
     子会社・関連会社の「東京エレクトロンデバイス」（2760）は別の上場会社で、本ページの対象外です。
@@ -30,11 +30,11 @@
 
 | 指標 | 値 | 確度 |
 |---|---|---|
-| 売上高（上期） | 1 兆 6,674 億円（前年同期比 +41%） | <span class="badge badge-2">二次</span> |
-| 営業利益（上期） | 5,067 億円（+67%） | <span class="badge badge-2">二次</span> |
-| 経常利益（上期） | 5,144 億円（+67.6%） | <span class="badge badge-2">二次</span> |
+| 売上高（上期） | 1 兆 6,674 億円（前年同期比 +41.3%） | <span class="badge badge-1">一次</span> |
+| 営業利益（上期） | 5,067 億円（+67.2%） | <span class="badge badge-1">一次</span> |
+| 経常利益（上期） | 5,144 億円。親会社株主帰属中間純利益は 3,069 億円（+67.6%） | <span class="badge badge-1">一次</span> |
 | 7〜9月期 | 売上高 9,350 億円（前年同期比 +48%、前四半期比 +28%）、営業利益 2,953 億円（+86%）、営業利益率 31.6%、純利益 2,125 億円 | <span class="badge badge-2">二次</span> |
-| 通期予想（初開示） | 売上高 3 兆 7,000 億円（+51%）、営業利益 1 兆 1,690 億円（+87%） | <span class="badge badge-2">二次</span> |
+| 通期予想（初開示） | 売上高 3 兆 7,000 億円（+51.4%）、営業利益 1 兆 1,690 億円（+87.1%） | <span class="badge badge-1">一次</span> |
 | 2026年3月期（通期） | 売上高 2 兆 4,435 億円、営業利益 6,249 億円、営業利益率 25.6% | <span class="badge badge-2">二次</span> |
 | 自社株買い | 上限 1,500 億円、取得期間 2026年11月1日〜2027年3月31日 | <span class="badge badge-2">二次</span> |
 
@@ -84,7 +84,8 @@
 
 ## 出典一覧
 
-- [東京エレクトロン: 2027年3月期 第2四半期決算短信](https://www.tel.co.jp/ir/irta3a00000006g5-att/fy27q2tanshin-j.pdf)（検索結果の要約のみ確認）
+- [東京エレクトロン: 会社概要](https://www.tel.com/about/summary/index.html)
+- [東京エレクトロン: 2027年3月期 第2四半期決算短信](https://www.tel.co.jp/ir/irta3a00000006g5-att/fy27q2tanshin-j.pdf)（原本を確認）
 - [東京エレクトロン: 第2四半期 決算説明資料（2026年10月30日）](https://www.tel.co.jp/ir/library/report/kuoaek00000000iu-att/fy27q2presentations-j2.pdf)（検索結果の要約のみ確認）
 - [株探: 通期予想の初開示・配当](https://kabutan.jp/news/?b=k202610300239)
 - [SEMICON.TODAY: 2027年3月期第2四半期の深堀記事](https://semicon.today/archives/17464)

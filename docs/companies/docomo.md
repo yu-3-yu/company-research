@@ -15,6 +15,7 @@
 | サービス名 | ドコモ MAX、ahamo、ドコモ mini2、d払い 等 | <span class="badge badge-2">二次</span> |
 | 国（本社） | 日本（東京） | <span class="badge badge-2">二次</span> |
 | 上場区分 | 非上場（NTT の 100% 子会社）。決算は NTT の決算と同時期に開示 | <span class="badge badge-2">二次</span> |
+| 代表者・営業開始・従業員数 | 代表取締役社長 前田 義晃。営業開始 1992年7月1日。資本金 9,496 億 8,000 万円。従業員 9,876 名（単体）、グループ 53,780 名（2026年3月31日現在） | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -27,10 +28,10 @@
 
 | 指標 | 値 | 確度 |
 |---|---|---|
-| 営業収益 | 3 兆 2,821 億円（前年同期比 +8.2%） | <span class="badge badge-2">二次</span> |
-| 営業利益 | 4,821 億円（+1.5%） | <span class="badge badge-2">二次</span> |
-| 通期予想（上方修正） | 営業収益 6 兆 8,410 億円、営業利益 9,630 億円 | <span class="badge badge-2">二次</span> |
-| 親会社 NTT（参考） | 上期営業収益 7 兆 3,621 億円（+8.7%）、営業利益は 12.2% 減。通期予想を上方修正 | <span class="badge badge-2">二次</span> |
+| 営業収益 | 3 兆 2,821 億円（前年同期比 +8.2%） | <span class="badge badge-1">一次</span> |
+| 営業利益 | 4,821 億円（+1.5%） | <span class="badge badge-1">一次</span> |
+| 通期予想（上方修正） | 営業収益 6 兆 8,410 億円、営業利益 9,630 億円 | <span class="badge badge-1">一次</span> |
+| 親会社 NTT（参考） | 上期営業収益 7 兆 3,621 億円（+8.7%）、営業利益 8,300 億円（-12.2%）。通期予想は営業収益 15 兆 800 億円、営業利益 1 兆 7,300 億円（NTT 決算短信） | <span class="badge badge-1">一次</span> |
 
 !!! warning "読み方の注意"
     NTT 全体は減益ですが、ドコモ単体は増益です。NTT 側の減益の主因は、報道ではグローバル・ソリューション事業と整理されています。
@@ -49,7 +50,7 @@
 
 | 時期 | 内容 | 区分 | 確度 |
 |---|---|---|---|
-| 2026年度 | 営業収益 6 兆 8,410 億円、営業利益 9,630 億円 | 公表 | <span class="badge badge-2">二次</span> |
+| 2026年度 | 営業収益 6 兆 8,410 億円、営業利益 9,630 億円 | 公表 | <span class="badge badge-1">一次</span> |
 | 〜2030年度 | NTT が EBITDA 4 兆円の達成時期を 2027年度から 2030年度へ見直し（報道）。ドコモは値上げと非通信（金融など）で収益改善を図る | 公表（報道経由） | <span class="badge badge-2">二次</span> |
 | 2030年頃 | ドコモ単体の 2030年目標数値 | — | <span class="badge badge-3">未確認</span> |
 
@@ -80,6 +81,7 @@
 ## 出典一覧
 
 - [ドコモ: 2026年度 第2四半期決算について（PDF）](https://www.docomo.ne.jp/corporate/ir/binary/pdf/library/presentation/261104/presentation_fy2026_2q.pdf)
+- [ドコモ: 会社概要](https://www.docomo.ne.jp/corporate/about/outline/)
 - [NTT: 2026年度 第2四半期 決算短信（PDF）](https://group.ntt/jp/ir/library/timely_disclosure/2026/pdf/017.pdf)
 - [ドコモ: 網保守エージェントの商用開始（2026年2月）](https://www.docomo.ne.jp/info/news_release/2026/02/25_01.html)
 - [ITmedia Mobile: ドコモが12月1日から値上げ](https://www.itmedia.co.jp/mobile/articles/2612/01/news058.html)

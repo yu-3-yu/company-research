@@ -110,5 +110,17 @@ nav:
     - トレンドマイクロ: companies/trendmicro.md
     - 野村総合研究所: companies/nri.md
     - 東京エレクトロン: companies/tel.md
+    - Snowflake: companies/snowflake.md
+    - Adobe: companies/adobe.md
+    - Broadcom: companies/broadcom.md
+    - Qualcomm: companies/qualcomm.md
+    - Micron: companies/micron.md
+    - Dell Technologies: companies/dell.md
+    - 楽天グループ: companies/rakuten.md
+    - LINEヤフー: companies/lycorp.md
+    - Sakana AI: companies/sakana.md
+    - Preferred Networks: companies/pfn.md
+    - さくらインターネット: companies/sakura.md
+    - Palo Alto Networks: companies/paloalto.md
   - 運用:
     - 新しい企業を追加する: guide.md

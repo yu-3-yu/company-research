@@ -15,7 +15,7 @@
 | サービス名 | Trend Vision One（XDR・エンドポイント・クラウド・ネットワーク等）、個人向けセキュリティ製品 | <span class="badge badge-2">二次</span> |
 | 国（本社） | 日本（東京） | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（東証: 4704）。12月期決算。市場区分は未確認 | <span class="badge badge-3">未確認</span> |
-| 設立・代表者・従業員数 | 今回は未確認 | <span class="badge badge-3">未確認</span> |
+| 設立・代表者・従業員数 | 設立 1989年10月24日。代表取締役社長（CEO）エバ・チェン。資本金 199 億 2,600 万円、従業員 6,717 名（2025年12月31日現在） | <span class="badge badge-1">一次</span> |
 
 ## 事業内容
 
@@ -28,11 +28,11 @@
 
 | 指標 | 値 | 確度 |
 |---|---|---|
-| 売上高 | 2,239 億 1,300 万円（前年同期比 +10.4%） | <span class="badge badge-2">二次</span> |
-| 営業利益 | 350 億 2,300 万円（-21.2%）。人件費、AI トークンを含むクラウド費用、ブランド費用の増加が主因 | <span class="badge badge-2">二次</span> |
-| 経常利益 | 375 億 2,000 万円（-5.0%） | <span class="badge badge-2">二次</span> |
-| 親会社株主帰属 四半期純利益 | 238 億 3,900 万円（-11.5%） | <span class="badge badge-2">二次</span> |
-| 通期会社予想（据え置き） | 売上高 3,015 億円（+9.2%）、営業利益 444 億円（-23.2%）、純利益 307 億円 | <span class="badge badge-2">二次</span> |
+| 売上高 | 2,239 億 1,300 万円（前年同期比 +10.4%） | <span class="badge badge-1">一次</span> |
+| 営業利益 | 350 億 2,300 万円（-21.2%）。人件費、AI トークンを含むクラウド費用、ブランド費用の増加が主因（要因は報道） | <span class="badge badge-1">一次</span> |
+| 経常利益 | 375 億 2,000 万円（-5.0%） | <span class="badge badge-1">一次</span> |
+| 親会社株主帰属 四半期純利益 | 238 億 3,900 万円（-11.5%） | <span class="badge badge-1">一次</span> |
+| 通期会社予想（据え置き） | 売上高 3,015 億円（+9.2%）、営業利益 444 億円（-23.2%）、純利益 307 億円 | <span class="badge badge-1">一次</span> |
 | 日本地域の売上 | 前年同期比 -0.6% | <span class="badge badge-2">二次</span> |
 | Vision One の ARR | 約 8 億ドル（+37%）との報道 | <span class="badge badge-3">未確認</span> |
 | 2025年12月期の売上 | 約 2,760 億円（本サイトの登録値） | <span class="badge badge-2">二次</span> |
@@ -55,7 +55,7 @@
 | 時期 | 内容 | 区分 | 確度 |
 |---|---|---|---|
 | 2027年度 | 中期戦略「Road to 2027」: 売上高 27 億ドル（約 4,050 億円）を目標。Vision One への集約とサブスク移行 | 公表 | <span class="badge badge-2">二次</span> |
-| 2026年12月期 | 売上 3,015 億円、営業利益 444 億円（会社予想） | 公表 | <span class="badge badge-2">二次</span> |
+| 2026年12月期 | 売上 3,015 億円、営業利益 444 億円（会社予想） | 公表 | <span class="badge badge-1">一次</span> |
 | 2030年 | 公表された2030年向けの数値計画は確認できず | - | <span class="badge badge-3">未確認</span> |
 
 **見立て（推測）**: AI 機能の利用増でクラウド費用が先行し、利益率の回復時期が焦点。確認する指標は、Vision One の ARR、営業利益率、日本地域の売上、投資ファンドによる買収報道の続報。
@@ -85,8 +85,9 @@
 
 ## 出典一覧
 
+- [トレンドマイクロ: 会社概要](https://www.trendmicro.com/ja_jp/about/profile.html)
 - [トレンドマイクロ: 2026年12月期 第3四半期決算報告（CFO 資料）](https://www.trendmicro.com/content/dam/trendmicro/global/ja/about/investor-relations/reports-presentation/2026/2026q3/Y2026Q3_CFO_J_final.pdf)（検索結果の要約のみ確認）
-- [2026年12月期 第3四半期決算短信](https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261112/20261110571239.pdf)（検索結果の要約のみ確認）
+- [2026年12月期 第3四半期決算短信](https://finance-frontend-pc-dist.west.edge.storage-yahoo.jp/disclosure/20261112/20261110571239.pdf)（原本を確認）
 - [Investing.com: Q3 売上高が過去最高](https://jp.investing.com/news/transcripts/article-93CH-1755281)
 - [PayPay 証券: 投資ファンドの買収検討報道](https://media.paypay-sec.co.jp/cat2/mj250213_1)
 - [トレンドマイクロ: NTT セキュリティとの協業（2024年11月）](https://www.trendmicro.com/ja_jp/about/press-release/2024/pr-20241107-01.html)

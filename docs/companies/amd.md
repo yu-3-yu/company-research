@@ -1,7 +1,7 @@
 # AMD
 
 !!! info "このページについて"
-    作成時点: 2026年12月 / 対象: 公開情報 / 金額は特記なき限り米ドル。決算数値は AMD の公式リリース（検索結果に含まれた本文抜粋）で確認。詳細は [AMD IR](https://ir.amd.com/) を参照してください。
+    作成時点: 2026年12月 / 対象: 公開情報 / 金額は特記なき限り米ドル。決算数値は AMD の公式リリース本文で確認。詳細は [AMD IR](https://ir.amd.com/) を参照してください。
 
 ## 一言でいうと
 
@@ -18,7 +18,7 @@
 
 ## 事業内容
 
-- **データセンター**: EPYC プロセッサと Instinct GPU（MI450 シリーズ、MI455X など）、ラック型システム「Helios」。
+- **データセンター**: EPYC プロセッサと Instinct GPU（MI450 シリーズなど）、ラック型システム「Helios」。
 - **クライアント・ゲーム**: PC 向け Ryzen、ゲーム機・GPU。今回確認できた範囲では詳細は未確認。
 - **組み込み（Embedded）**: 2026年Q3は成長が寄与したと公表されています。
 - 層の位置づけ: 半導体（チップ）層（[業界マップ](../industry/map.md)）。
@@ -29,9 +29,9 @@
 |---|---|---|
 | 売上高 | 134 億ドル（前年同期比 +45%） | <span class="badge badge-1">一次</span> |
 | データセンター部門売上 | 85 億ドル（+97%、過去最高）。EPYC と Instinct の合算で、Instinct 単独額は非開示 | <span class="badge badge-1">一次</span> |
-| Non-GAAP 1株利益 | 2.09 ドル（+74%） | <span class="badge badge-1">一次</span> |
+| Non-GAAP 1株利益 | 2.09 ドル（+74%）。GAAP 1株利益 1.46 ドル（+95%）、GAAP 純利益 24.3 億ドル（+95%） | <span class="badge badge-1">一次</span> |
 | 第4四半期の見通し | 売上高 約 170 億ドル（±3%） | <span class="badge badge-1">一次</span> |
-| GAAP 利益・通期の確定値 | 検索結果では未確認 | <span class="badge badge-3">未確認</span> |
+| 通期の確定値 | 第3四半期時点では未確定（第4四半期は見通しのみ） | <span class="badge badge-3">未確認</span> |
 
 !!! warning "読み方の注意"
     データセンター部門の数字は CPU と GPU の合計です。「AI 売上」としての切り出しは公表値ではなく、報道・アナリストの推計が混在します。
@@ -40,9 +40,9 @@
 
 | 時期 | 出来事 | 確度 |
 |---|---|---|
-| 2025年10月 | OpenAI と、Instinct GPU を 6GW 展開する契約を発表。AMD は OpenAI に最大 1.6 億株の新株予約権を付与 | <span class="badge badge-2">二次</span> |
+| 2025年10月 | OpenAI と、Instinct GPU を 6GW 展開する契約を発表。AMD は OpenAI に最大 1.6 億株の新株予約権を付与（出典の OpenAI 公式ページ未取得のため据え置き） | <span class="badge badge-2">二次</span> |
 | 2025年11月 | Financial Analyst Day で 2030年に向けた目標を公表（下記） | <span class="badge badge-1">一次</span> |
-| 2026年7〜9月 | MI455X の本格出荷を開始。Anthropic、Meta、Microsoft、OpenAI、Oracle が Helios ラックの初期導入を進めたと経営陣が説明 | <span class="badge badge-1">一次</span> |
+| 2026年7〜9月 | Helios ラックの生産が拡大。Anthropic、Meta、Microsoft、OpenAI、Oracle が初期の Helios ラックでモデル・ワークロードを稼働（公式リリース。MI455X の名称は同リリースに記載なし） | <span class="badge badge-1">一次</span> |
 | 2026年11月3日 | 第3四半期決算で過去最高のデータセンター売上を発表 | <span class="badge badge-1">一次</span> |
 
 ## 今後の動向・ロードマップ（〜2030年）

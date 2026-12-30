@@ -43,7 +43,7 @@ IT・エネルギー・社会インフラ・産業機器を抱える日本の総
 | 2026年4月 | 2025年度（2026年3月期）の親会社株主に帰属する当期利益は8,023億円で過去最高 | <span class="badge badge-1">一次</span> |
 | 2026年7月 | 2026年度第1四半期の売上収益は20%増の2兆7,095億円。調整後EBITAも過去最高 | <span class="badge badge-2">二次</span> |
 | 2026年10月 | 第2四半期の売上収益は前年同期比15%増の2兆9,044億円。通期予想を再度上方修正 | <span class="badge badge-2">二次</span> |
-| 2026年6月ごろ | 2027年4月1日付で GlobalLogic と HDS を統合した「Hitachi Digital」を発足と報道（発表月は記事日付からの推定） | <span class="badge badge-3">未確認</span> |
+| 2026年10月28日 | 米国子会社 GlobalLogic Inc. と Hitachi Digital Services LLC を統合し、2027年4月1日に Hitachi Digital Inc. を発足すると発表（2026年1月の統合計画に沿う。[日立 公式プレス](https://www.hitachi.com/en/press/articles/2026/10/1028c/)） | <span class="badge badge-1">一次</span> |
 
 ## 今後の動向・ロードマップ（〜2030年）
 
@@ -53,7 +53,7 @@ IT・エネルギー・社会インフラ・産業機器を抱える日本の総
 |---|---|---|---|
 | 2028年3月期（2027年度） | Lumada の売上収益比率 50%（2025年3月期は 31%）、Lumada の調整後 EBITA 率 18%（同 15%） | 公表 | <span class="badge badge-2">二次</span> |
 | 長期（時期の明示なし） | Lumada 売上収益比率 80%、Lumada の調整後 EBITA 率 20% を「めざす水準」とする | 公表 | <span class="badge badge-2">二次</span> |
-| 〜2027年度 | 生成 AI への投資は約 3,000 億円、生成 AI 人材を3年間で 5 万人に増やすと報道 | 報道 | <span class="badge badge-3">未確認</span> |
+| 〜2027年度 | 2024年6月の Microsoft との協業発表で、生成 AI に2024年度に 3,000 億円を投じ、生成 AI 人材（GenAI Professional）を 5 万人以上育成する方針（協業は3年間・数十億ドル規模の見込み）。「〜2027年度」の期間設定は公式発表では確認できず（[日立 公式プレス](https://www.hitachi.com/New/cnews/month/2024/06/240604c.html)） | 公表 | <span class="badge badge-1">一次</span> |
 
 **見立て（推測）**: 「機器を売る会社」から「データ・AI で課題解決を売る会社」への転換が主題。2030年前後の姿は長期の水準（Lumada 80%）が目安になるが、時期が示されていないため断定できない。確認する指標は、Lumada の売上比率、生成 AI 関連の受注、ストレージ事業の収益性。
 

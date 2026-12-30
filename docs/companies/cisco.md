@@ -1,7 +1,7 @@
 # Cisco
 
 !!! info "このページについて"
-    作成時点: 2026年12月 / 対象: 公開情報 / 金額は特記なき限り米ドル。決算数値は [Cisco ニュースルーム](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-reports-first-quarter-earnings.html) と検索結果の要約で確認しています。原本は Cisco の IR 資料・SEC 提出書類を参照してください。
+    作成時点: 2026年12月 / 対象: 公開情報 / 金額は特記なき限り米ドル。決算数値は [Cisco ニュースルームの第1四半期決算](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-reports-first-quarter-earnings.html) と [FY2026 通期決算（IR）](https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FOURTH-QUARTER-AND-FISCAL-YEAR-2026-EARNINGS/default.aspx) の本文で確認済みです。
 
 ## 一言でいうと
 
@@ -29,23 +29,23 @@
 
 | 指標 | 値 | 確度 |
 |---|---|---|
-| 売上高 | 185 億ドル（前年同期 149 億ドルから +24%） | <span class="badge badge-2">二次</span> |
-| 製品売上 | 約 147 億ドル（+32%）。ネットワーク +43% | <span class="badge badge-2">二次</span> |
-| サービス売上 | 約 38.5 億ドル（+1%） | <span class="badge badge-2">二次</span> |
-| GAAP 純利益 | 46 億ドル（1株 1.14 ドル、前年同期 0.72 ドル） | <span class="badge badge-2">二次</span> |
-| Non-GAAP 1株利益 | 1.40 ドル（+40%） | <span class="badge badge-2">二次</span> |
+| 売上高 | 185 億ドル（前年同期 149 億ドルから +24%） | <span class="badge badge-1">一次</span> |
+| 製品売上 | 約 147 億ドル（+32%）。ネットワーク +43% | <span class="badge badge-1">一次</span> |
+| サービス売上 | 約 38.5 億ドル（+1%） | <span class="badge badge-1">一次</span> |
+| GAAP 純利益 | 46 億ドル（1株 1.14 ドル、前年同期 0.72 ドル） | <span class="badge badge-1">一次</span> |
+| Non-GAAP 1株利益 | 1.40 ドル（+40%） | <span class="badge badge-1">一次</span> |
 
 ### 2026年度通期（2025年8月〜2026年7月）
 
 | 指標 | 値 | 確度 |
 |---|---|---|
-| 売上高 | 633 億ドル（+12%） | <span class="badge badge-2">二次</span> |
-| GAAP 純利益 | 133 億ドル（+30%） | <span class="badge badge-2">二次</span> |
+| 売上高 | 633 億ドル（+12%） | <span class="badge badge-1">一次</span> |
+| GAAP 純利益 | 133 億ドル（+30%） | <span class="badge badge-1">一次</span> |
 | AI インフラ受注（超大規模事業者） | 93 億ドル（前年比 約4.5倍）。うち第4四半期が約 40 億ドル | <span class="badge badge-2">二次</span> |
 | AI インフラ売上（超大規模事業者） | 約 40 億ドル（売上の約 6%） | <span class="badge badge-2">二次</span> |
 
 !!! warning "読み方の注意"
-    2026年度の AI 受注額・売上額は、年次報告書の記述を検索要約で確認した値です。2027年度の AI 目標は情報源により金額が異なり、第1四半期決算時点の 90 億ドルを最新として扱っています。
+    2026年度の AI 受注額（93 億ドル）・売上額（約 40 億ドル）は第4四半期決算の IR 本文で確認済みです（「約4.5倍」は第三者の要約による倍率）。2027年度の AI 目標は、第4四半期時点 75 億ドル、第1四半期決算で 90 億ドルに引き上げられており、90 億ドルを最新として扱っています。
 
 ## 直近の動向
 
@@ -53,9 +53,9 @@
 |---|---|---|
 | 2026年1月 | xAI のシリーズ E（200 億ドル）に Cisco Investments が戦略投資家として参加 | <span class="badge badge-2">二次</span> |
 | 2026年1月 | ジョージタウン大学とキャンパス全体の Wi-Fi 7 で複数年提携 | <span class="badge badge-2">二次</span> |
-| 2026年8月12日 | 2026年度第4四半期決算。通期売上 633 億ドル、AI 受注 93 億ドル | <span class="badge badge-2">二次</span> |
+| 2026年8月12日 | 2026年度第4四半期決算。通期売上 633 億ドル、AI 受注 93 億ドル | <span class="badge badge-1">一次</span> |
 | 2026年10月 | ノートルダム大学とキャンパスネットワーク刷新を発表 | <span class="badge badge-2">二次</span> |
-| 2026年11月12日 | 2027年度第1四半期決算。通期見通しを引き上げ | <span class="badge badge-2">二次</span> |
+| 2026年11月12日 | 2027年度第1四半期決算。通期見通しを引き上げ | <span class="badge badge-1">一次</span> |
 
 ## 今後の動向・ロードマップ（〜2030年）
 
@@ -63,9 +63,9 @@
 
 | 時期 | 内容 | 区分 | 確度 |
 |---|---|---|---|
-| 2027年度（〜2027年7月） | 売上 748〜758 億ドル、Non-GAAP 1株利益 5.47〜5.53 ドル | 公表 | <span class="badge badge-2">二次</span> |
-| 2027年度 | 超大規模事業者向け AI インフラ売上 約 90 億ドル（2026年度の2倍超） | 公表 | <span class="badge badge-2">二次</span> |
-| 2027年度 第2四半期 | 売上 180〜182 億ドル | 公表 | <span class="badge badge-2">二次</span> |
+| 2027年度（〜2027年7月） | 売上 748〜758 億ドル、Non-GAAP 1株利益 5.47〜5.53 ドル | 公表 | <span class="badge badge-1">一次</span> |
+| 2027年度 | 超大規模事業者向け AI インフラ売上 約 90 億ドル（2026年度の2倍超） | 公表 | <span class="badge badge-1">一次</span> |
+| 2027年度 第2四半期 | 売上 180〜182 億ドル | 公表 | <span class="badge badge-1">一次</span> |
 
 **見立て（推測）**: AI 向け受注が一般企業向けの更新需要にも波及するかが焦点。確認する指標は、ネットワーク製品売上の伸び率、AI 以外の受注、粗利益率、サービス売上の伸び（+1% と鈍い）。
 
@@ -94,8 +94,8 @@
 
 ## 出典一覧
 
-- [Cisco: Cisco Reports First Quarter Earnings（2026年11月）](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-reports-first-quarter-earnings.html)（検索結果の要約のみ確認）
+- [Cisco: Cisco Reports First Quarter Earnings（2026年11月）](https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-reports-first-quarter-earnings.html)（本文を確認）
 - [HyperFRAME Research: Cisco Q1 FY27](https://hyperframeresearch.com/2026/11/11/cisco-delivers-record-q1-fy27-growth-driven-by-ai-networking-supercycle/)
-- [Cisco 2026 Annual Report](https://www.cisco.com/c/dam/en_us/about/annual-report/2026-cisco-full-annual-report.pdf)（検索結果の要約のみ確認）
+- [Cisco 2026 Annual Report](https://www.cisco.com/c/dam/en_us/about/annual-report/2026-cisco-full-annual-report.pdf)（本文を確認）
 - [Investing.com: Cisco Q4 FY2026 slides](https://www.investing.com/news/company-news/cisco-q4-fy2026-slides-ai-orders-surge-45x-networking-supercycle-93CH-4856380)
 - [SiliconANGLE: xAI raises $20B](https://siliconangle.com/2026/01/06/xai-raises-20b-funding-round-backed-nvidia-cisco/)

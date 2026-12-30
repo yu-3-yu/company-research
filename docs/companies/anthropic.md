@@ -18,7 +18,7 @@ AI アシスタント「Claude」を開発する、安全性研究を掲げる A
 | 法人形態 | 米国の公益法人制度に基づく Public Benefit Corporation（PBC） | <span class="badge badge-2">二次</span> |
 | 本社 | 米国カリフォルニア州サンフランシスコ | <span class="badge badge-2">二次</span> |
 | 代表者 | CEO: Dario Amodei、President: Daniela Amodei（[公式 Leadership](https://www.anthropic.com/company/leadership)） | <span class="badge badge-1">一次</span> |
-| 従業員数 | 資料によって 2,500 人〜5,000 人と食い違う | <span class="badge badge-3">未確認</span> |
+| 従業員数 | 約 5,300 人（2026年9月30日時点、S-1/A の記載。それ以前の 2,500〜5,000 人とする資料は時点違い） | <span class="badge badge-1">一次</span> |
 | 主な出資者 | Amazon、[Google](google-deepmind.md)、Coatue、GIC、Microsoft、NVIDIA ほか | <span class="badge badge-2">二次</span> |
 | 上場区分 | 2026年11月19日に Nasdaq Global Select Market（ティッカー ANT）へ上場済み。公募価格は 1 株 83 ドルで、10月26日に S-1 を提出、11月18日に価格決定、11月20日にクローズした（総額は引受人オプション行使分を含め約 935 億ドル）。 | <span class="badge badge-1">一次</span> |
 
@@ -34,11 +34,11 @@ AI アシスタント「Claude」を開発する、安全性研究を掲げる A
 |---|---|---|---|
 | 資金調達（2026年2月, Series G） | 300 億ドル / 評価額 3,800 億ドル（ポスト） | [CNBC](https://www.cnbc.com/2026/02/12/anthropic-closes-30-billion-funding-round-at-380-billion-valuation.html) | <span class="badge badge-1">一次</span> |
 | 資金調達（2026年5月, Series H） | 650 億ドル / 評価額 9,650 億ドル（ポスト） | [Bloomberg](https://www.bloomberg.com/news/articles/2026-05-28/anthropic-raises-at-965-billion-valuation-eclipsing-openai)、[CNBC](https://www.cnbc.com/2026/05/28/anthropic-open-ai-startup-value.html) | <span class="badge badge-1">一次</span> |
-| 年換算売上（2026年10月末） | 約 810 億ドル（会計上の売上高ではない） | S-1/A の報道経由 | <span class="badge badge-3">未確認</span> |
-| 売上高（2026年1〜9月） | 約 332 億ドル（うち Q3 約 170 億ドル） | S-1/A の報道経由 | <span class="badge badge-3">未確認</span> |
-| 営業損益（2026年1〜9月） | 約 12.6 億ドルの営業損失 | S-1/A の報道経由 | <span class="badge badge-3">未確認</span> |
-| 純損益（2026年1〜9月） | 約 1,040 億ドルの純損失。うち約 943 億ドルは転換社債・デリバティブ等の公正価値変動（非現金） | S-1/A の報道経由 | <span class="badge badge-3">未確認</span> |
-| 営業キャッシュフロー（同期間） | 約 66 億ドルのプラス | S-1/A の報道経由 | <span class="badge badge-3">未確認</span> |
+| 年換算売上（2026年10月末） | 約 810 億ドル（2026年10月31日時点の Run-Rate Revenue。9月30日時点から +100 億ドル。直近28日の従量課金×13＋月額課金×12 で算出する運用指標で、会計上の売上高ではない） | [SEC S-1/A（2026-11-17）](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) | <span class="badge badge-1">一次</span> |
+| 売上高（2026年1〜9月） | 332.42 億ドル（Q3 は約 170 億ドル、前年同期比 +1,127%。前年同期 1〜9月は 25.45 億ドル） | [SEC S-1/A（2026-11-17）](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) | <span class="badge badge-1">一次</span> |
+| 営業損益（2026年1〜9月） | 12.60 億ドルの営業損失（前年同期は 52.24 億ドルの損失） | [SEC S-1/A（2026-11-17）](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) | <span class="badge badge-1">一次</span> |
+| 純損益（2026年1〜9月） | 1,040.39 億ドルの純損失。うち 943.24 億ドルは転換社債・デリバティブ・SAFE の公正価値変動（非現金） | [SEC S-1/A（2026-11-17）](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) | <span class="badge badge-1">一次</span> |
+| 営業キャッシュフロー（同期間） | 66 億ドルのプラス（前年同期は 20 億ドルの流出） | [SEC S-1/A（2026-11-17）](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) | <span class="badge badge-1">一次</span> |
 
 !!! warning "読み方の注意"
     純損失の大半は転換社債などの公正価値変動（非現金）で、事業の赤字を直接示すものではありません。事業の実態は営業損益と営業キャッシュフローで見ます。数値は SEC の原本（[EDGAR の S-1](https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm)）で必ず確認してください。
@@ -63,8 +63,8 @@ AI アシスタント「Claude」を開発する、安全性研究を掲げる A
 |---|---|---|---|
 | 2026年末まで | AWS で約 1 GW の計算資源を確保。Amazon とは今後10年で 1,000 億ドル超、最大 5 GW の枠組み（[公式発表](https://www.anthropic.com/news/anthropic-amazon-compute)） | 公表 | <span class="badge badge-1">一次</span> |
 | 2026年 | 2026年4月6日の Google・Broadcom との合意で、2027年から複数ギガワット級の次世代 TPU 容量が稼働開始（のち公式ページで 5 GW の合意と記載）。2026年4月20日の Amazon との拡張では最大 5 GW、10年で 1,000 億ドル超を AWS に投じる。 | 報道 | <span class="badge badge-1">一次</span> |
-| 2030年まで | オーストラリア政府に 5 GW の新規計算資源を2030年までに、長期では 20 GW を目指すと伝えたと報道 | 報道 | <span class="badge badge-3">未確認</span> |
-| 〜2030年末 | 計算資源・インフラの契約残高は約 8,954 億ドル、うち約 4,475 億ドルが2030年末までに発生見込みと報道。別の報道では約 5,870 億ドル（〜2045年、6月時点）と食い違う（定義・時点の差とみられる） | 報道 | <span class="badge badge-3">未確認</span> |
+| 2030年まで | オーストラリア政府に 5 GW の新規計算資源を2030年までに、長期では 20 GW を目指すと伝えたと報道（S-1/A 本文では確認できず） | 報道 | <span class="badge badge-3">未確認</span> |
+| 〜2030年末 | 購入コミットメント・リースの確定支出総額は約 9,009 億ドル（2026年9月30日時点およびその後。ほぼ全てが計算資源・インフラ）、うち約 4,516 億ドルが2030年末までに発生見込み、残りの大半は2031〜2045年（S-1/A）。11月初旬の報道にある 8,954 億ドルは先の版の数字とみられ、最新版では 9,009 億ドル。約 5,870 億ドルとする別の報道は6月時点の数字 | [SEC S-1/A（2026-11-17）](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm) | <span class="badge badge-1">一次</span> |
 | 2026年〜 | 日本での現地体制の拡大（東京オフィス開設時に表明） | 公表 | <span class="badge badge-1">一次</span> |
 
 ### 見立て（推測）

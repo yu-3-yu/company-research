@@ -1,7 +1,7 @@
 # Salesforce
 
 !!! info "このページについて"
-    作成時点: 2026年12月 / 対象: 公開情報 / 金額は特記なき限り米ドル。決算数値は検索結果の要約経由で、原本は [Salesforce の決算発表](https://www.salesforce.com/news/press-releases/2026/12/03/fy27-q3-earnings) を参照してください。
+    作成時点: 2026年12月 / 対象: 公開情報 / 金額は特記なき限り米ドル。主要数値は [Salesforce の決算発表](https://www.salesforce.com/news/press-releases/2026/12/03/fy27-q3-earnings) 本文で確認済みです（Non-GAAP EPS 見通しは表が画像のため本文では確認できず、二次情報のまま）。
 
 ## 一言でいうと
 
@@ -28,12 +28,12 @@ CRM（顧客管理）クラウドの最大手で、AI エージェント製品�
 
 | 指標 | 値 | 確度 |
 |---|---|---|
-| 売上高 | 116 億ドル（前年同期比 +13%、Informatica 寄与 4.7 億ドルを含む） | <span class="badge badge-2">二次</span> |
+| 売上高 | 116 億ドル（前年同期比 +13%、Informatica 寄与 4.7 億ドルを含む） | <span class="badge badge-1">一次</span> |
 | 残存履行義務（RPO） | 653 億ドル（+10%） | <span class="badge badge-2">二次</span> |
-| FY27 通期売上見通し | 462.5〜464.0 億ドル（中央値を 0.75 億ドル引き上げ） | <span class="badge badge-2">二次</span> |
+| FY27 通期売上見通し | 462.5〜464.0 億ドル（中央値を 0.75 億ドル引き上げ） | <span class="badge badge-1">一次</span> |
 | FY27 Non-GAAP EPS 見通し | 17.31〜17.33 ドル | <span class="badge badge-2">二次</span> |
-| 第4四半期 売上見通し | 121.4〜122.9 億ドル（+8〜10%）。ドル高で為替追い風が縮小 | <span class="badge badge-2">二次</span> |
-| Agentic Work Units | 累計 152 億（第3四半期 72 億）と会社が公表 | <span class="badge badge-2">二次</span> |
+| 第4四半期 売上見通し | 121.4〜122.9 億ドル（+8〜10%）。ドル高で為替追い風が縮小 | <span class="badge badge-1">一次</span> |
+| Agentic Work Units | 累計 152 億（第3四半期 72 億）と会社が公表 | <span class="badge badge-1">一次</span> |
 | AI 関連ブッキング +180% | 第三者メディアの報道。会社発表では未確認 | <span class="badge badge-3">未確認</span> |
 
 !!! warning "読み方の注意"
@@ -54,8 +54,8 @@ CRM（顧客管理）クラウドの最大手で、AI エージェント製品�
 
 | 時期 | 内容 | 区分 | 確度 |
 |---|---|---|---|
-| FY27（2027年1月期） | 売上 462.5〜464.0 億ドル、Non-GAAP EPS 17.31〜17.33 ドル | 公表 | <span class="badge badge-2">二次</span> |
-| 2026年11月〜2027年1月 | 第4四半期売上 121.4〜122.9 億ドル | 公表 | <span class="badge badge-2">二次</span> |
+| FY27（2027年1月期） | 売上 462.5〜464.0 億ドル、Non-GAAP EPS 17.31〜17.33 ドル | 公表 | <span class="badge badge-1">一次</span> |
+| 2026年11月〜2027年1月 | 第4四半期売上 121.4〜122.9 億ドル | 公表 | <span class="badge badge-1">一次</span> |
 
 **見立て（推測）**: 焦点は、Agentforce が席数課金の既存 SaaS を置き換えるのか上乗せになるのか。確認する指標は、Informatica を除く有機成長率、RPO の伸び、AI 製品の課金モデルと開示の有無。
 
@@ -84,7 +84,7 @@ CRM・業務アプリでは [Microsoft](microsoft.md)（Dynamics）や [Oracle](
 
 ## 出典一覧
 
-- [Salesforce: FY27 Q3 決算発表](https://www.salesforce.com/news/press-releases/2026/12/03/fy27-q3-earnings)（検索結果の要約のみ確認）
+- [Salesforce: FY27 Q3 決算発表](https://www.salesforce.com/news/press-releases/2026/12/03/fy27-q3-earnings)（本文を確認）
 - [Salesforce: Informatica 買収完了](https://www.salesforce.com/news/press-releases/2025/11/18/salesforce-completes-acquisition-of-informatica/)
 - [Salesforce: Anthropic 提携拡大](https://www.salesforce.com/news/press-releases/2025/10/14/anthropic-regulated-industries-partnership-expansion-announcement/)
 - [Salesforce: OpenAI 提携拡大](https://www.salesforce.com/news/press-releases/2025/10/15/openai-partnership-expansion-announcement/)

@@ -1,7 +1,7 @@
 # Intel
 
 !!! info "このページについて"
-    作成時点: 2026年12月 / 対象: 公開情報 / 金額は特記なき限り米ドル。決算数値は [Intel の SEC 提出書類（2026年Q3決算）](https://www.sec.gov/Archives/edgar/data/0000050863/000005086326000188/q326earningsrelease.htm) の検索要約で確認しています。
+    作成時点: 2026年12月 / 対象: 公開情報 / 金額は特記なき限り米ドル。決算数値は [Intel の SEC 提出書類（2026年Q3決算）](https://www.sec.gov/Archives/edgar/data/0000050863/000005086326000188/q326earningsrelease.htm) の本文で確認しています。
 
 ## 一言でいうと
 
@@ -27,13 +27,13 @@ CPU とファウンドリ（半導体受託製造）の大手です。**2026年Q
 
 | 指標 | 値 | 確度 |
 |---|---|---|
-| 売上高 | 165 億ドル（前年比 +21%） | <span class="badge badge-2">二次</span> |
-| Intel Products 売上 | 154 億ドル（+22%） | <span class="badge badge-2">二次</span> |
-| データセンター/AI 売上 | 73 億ドル（+78%） | <span class="badge badge-2">二次</span> |
-| クライアント・物理 AI 部門 売上 | 81 億ドル（-5%） | <span class="badge badge-2">二次</span> |
-| Intel Foundry 売上 | 67 億ドル（+58%） | <span class="badge badge-2">二次</span> |
-| 1株利益 | GAAP 0.60 ドル、Non-GAAP 0.52 ドル | <span class="badge badge-2">二次</span> |
-| ファウンドリの営業損益 | 情報源で数値が一致せず | <span class="badge badge-3">未確認</span> |
+| 売上高 | 165 億ドル（前年比 +21%、前年同期 137 億ドル） | <span class="badge badge-1">一次</span> |
+| Intel Products 売上 | 154 億ドル（+22%） | <span class="badge badge-1">一次</span> |
+| データセンター/AI 売上 | 73 億ドル（+78%） | <span class="badge badge-1">一次</span> |
+| クライアント・物理 AI 部門 売上 | 81 億ドル（-5%） | <span class="badge badge-1">一次</span> |
+| Intel Foundry 売上 | 67 億ドル（+58%） | <span class="badge badge-1">一次</span> |
+| 1株利益 | GAAP 0.60 ドル（前年同期 0.90 ドル）、Non-GAAP 0.52 ドル（同 0.23 ドル） | <span class="badge badge-1">一次</span> |
+| ファウンドリの営業損益 | 営業損失 約 19 億ドル（1,853 百万ドル。前年同期は約 23 億ドルの損失） | <span class="badge badge-1">一次</span> |
 
 !!! warning "読み方の注意"
     ファウンドリ売上には自社製品向けの内部取引が含まれると見られ、外部顧客からの売上とは異なります（内訳は未確認）。
@@ -53,7 +53,7 @@ CPU とファウンドリ（半導体受託製造）の大手です。**2026年Q
 
 | 時期 | 内容 | 区分 | 確度 |
 |---|---|---|---|
-| 2026年Q4 | 売上 150〜160 億ドル、Non-GAAP 1株利益 0.25 ドルの見通し | 公表 | <span class="badge badge-2">二次</span> |
+| 2026年Q4 | 売上 150〜160 億ドル、Non-GAAP 1株利益 0.25 ドル（GAAP 0.10 ドル）の見通し | 公表 | <span class="badge badge-1">一次</span> |
 | 2027年 | 14A のリスク生産開始 | 報道 | <span class="badge badge-3">未確認</span> |
 | 2026年後半 | 複数の外部ファウンドリ顧客の確約を見込むと CEO が発言（実現は未確認） | 報道 | <span class="badge badge-3">未確認</span> |
 | 2027年前半まで | CFO は PC 市場の軟調が少なくとも 2027年上期まで続くと見る | 公表 | <span class="badge badge-2">二次</span> |
@@ -79,13 +79,13 @@ CPU では AMD、Arm 系（Apple、Qualcomm 等）と競合し、AI アクセラ
 ## リスク・論点
 
 - **外部顧客の獲得**: 18A/14A で大口の外部顧客が確定していない点。
-- **ファウンドリの収益性**: 売上は伸びるが営業損益の数値は情報源間で不一致。
+- **ファウンドリの収益性**: 売上は伸びるが、Q3 も約 19 億ドルの営業損失（前年同期より縮小）。
 - **PC 需要**: クライアント部門は減収で、回復の時期が不透明。
 - **政府との関係**: 米政府が大株主で、株主訴訟など手続き面の指摘もある。
 
 ## 出典一覧
 
-- [Intel: Q3 2026 earnings release（SEC 8-K）](https://www.sec.gov/Archives/edgar/data/0000050863/000005086326000188/q326earningsrelease.htm)（検索結果の要約のみ確認）
+- [Intel: Q3 2026 earnings release（SEC 8-K）](https://www.sec.gov/Archives/edgar/data/0000050863/000005086326000188/q326earningsrelease.htm)（本文を確認）
 - [Yahoo Finance: Intel Reports Third-Quarter 2026 Financial Results](https://finance.yahoo.com/markets/stocks/articles/intel-reports-third-quarter-2026-200100524.html)
 - [CNBC: Intel aims to find clients and catch TSMC with new chip fab in Arizona](https://www.cnbc.com/2025/12/19/intel-aims-to-find-clients-and-catch-tsmc-with-new-chip-fab-in-arizona.html)
 - [CNBC: Intel gives first look at new chips: Panther Lake, Clearwater Forest](https://www.cnbc.com/2025/10/09/intel-chips-panther-lake-clearwater-forest.html)

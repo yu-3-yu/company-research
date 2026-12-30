@@ -1,7 +1,7 @@
 # Meta
 
 !!! info "このページについて"
-    作成時点: 2026年12月 / 対象: 公開情報 / 金額は特記なき限り米ドル。決算数値は検索結果の要約経由で確認したもので、原本は [Meta IR](https://investor.atmeta.com/) を参照してください。
+    作成時点: 2026年12月 / 対象: 公開情報 / 金額は特記なき限り米ドル。決算数値は [Meta IR の決算発表](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/) の本文で確認済みです。
 
 ## 一言でいうと
 
@@ -15,7 +15,8 @@ Facebook・Instagram・WhatsApp を運営する広告収益型の巨大プラッ
 | サービス名 | Facebook、Instagram、WhatsApp、Meta AI、Muse（モデル群）、Llama、Reality Labs | <span class="badge badge-2">二次</span> |
 | 国（本社） | 米国 | <span class="badge badge-2">二次</span> |
 | 上場区分 | 上場（NASDAQ: META） | <span class="badge badge-2">二次</span> |
-| 設立・本社・代表者・従業員数 | 未確認（今回の調査では一次確認していない） | <span class="badge badge-3">未確認</span> |
+| 従業員数 | 66,775 人（2026年9月30日時点、前年比 -15%） | <span class="badge badge-1">一次</span> |
+| 設立・代表者 | 未確認（今回の調査では一次確認していない） | <span class="badge badge-3">未確認</span> |
 
 ## 事業内容
 
@@ -29,17 +30,17 @@ Facebook・Instagram・WhatsApp を運営する広告収益型の巨大プラッ
 
 | 指標 | 値 | 確度 |
 |---|---|---|
-| 売上高 | 646.0 億ドル（前年同期 512.4 億ドル、+26%） | <span class="badge badge-2">二次</span> |
-| 営業利益 | 129.9 億ドル（前年同期比 -37%） | <span class="badge badge-2">二次</span> |
-| GAAP 希薄化後 EPS | 3.83 ドル（州司法長官 52 件との和解に伴う約 98.9 億ドルの費用を除くと 7.40 ドルと会社が説明） | <span class="badge badge-2">二次</span> |
+| 売上高 | 646.0 億ドル（前年同期 512.4 億ドル、+26%） | <span class="badge badge-1">一次</span> |
+| 営業利益 | 129.9 億ドル（前年同期比 -37%） | <span class="badge badge-1">一次</span> |
+| GAAP 希薄化後 EPS | 3.83 ドル（州司法長官 52 件との和解に伴う約 98.9 億ドルの費用を除くと 7.40 ドルと会社が説明） | <span class="badge badge-1">一次</span> |
 | 設備投資（ファイナンスリース元本含む） | 349.1 億ドル | <span class="badge badge-2">二次</span> |
-| フリーキャッシュフロー | -21.2 億ドル | <span class="badge badge-2">二次</span> |
-| 2026年 設備投資見通し | 1,350〜1,450 億ドル（従来 1,300〜1,450 億ドル） | <span class="badge badge-2">二次</span> |
-| 2026年 総費用見通し | 1,750〜1,790 億ドル | <span class="badge badge-2">二次</span> |
-| 10〜12月期 売上高見通し | 730〜760 億ドル | <span class="badge badge-2">二次</span> |
+| フリーキャッシュフロー | -21.2 億ドル | <span class="badge badge-1">一次</span> |
+| 2026年 設備投資見通し | 1,350〜1,450 億ドル（従来 1,300〜1,450 億ドル） | <span class="badge badge-1">一次</span> |
+| 2026年 総費用見通し | 1,750〜1,790 億ドル | <span class="badge badge-1">一次</span> |
+| 10〜12月期 売上高見通し | 730〜760 億ドル | <span class="badge badge-1">一次</span> |
 
 !!! warning "読み方の注意"
-    営業利益の減少は和解費用（一時的な法務費用）の影響が大きく、本業の収益力の低下とは分けて見る必要があります。上記は検索要約経由のため、原本（IR 資料）での照合が必要です。
+    営業利益の減少は和解費用（一時的な法務費用）の影響が大きく、本業の収益力の低下とは分けて見る必要があります。上記の数値は Meta IR の決算発表本文と照合済みです。
 
 ## 直近の動向
 
@@ -89,7 +90,7 @@ Facebook・Instagram・WhatsApp を運営する広告収益型の巨大プラッ
 
 ## 出典一覧
 
-- [Meta Reports Third Quarter 2026 Results（IR）](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/)（検索結果の要約のみ確認）
+- [Meta Reports Third Quarter 2026 Results（IR）](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/)（本文を確認。和解は 52 州司法長官との合意で、支払いは最大約 185.9 億ドル）
 - [Morningstar/PR Newswire: Meta Q3 2026](https://www.morningstar.com/news/pr-newswire/20261021sf75627/meta-reports-third-quarter-2026-results)
 - [AP（click2houston）: Meta Q3 と Muse](https://www.click2houston.com/business/2026/10/21/meta-q3-revenue-tops-estimates-and-zuckerberg-says-muse-accounts-have-topped-10-million/)
 - [Meta AI Blog: Muse Spark](https://ai.meta.com/blog/introducing-muse-spark-msl/)
