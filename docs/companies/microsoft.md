@@ -58,6 +58,10 @@
 
 %%EVALS:microsoft%%
 
+## 導入先（業界別の導入事例）
+
+%%ADOPTERS_OF:microsoft%%
+
 ## 業界内の位置づけ・競合
 
 クラウドでは AWS、[Google Cloud](google-deepmind.md)、[Oracle の OCI](oracle.md) と競合し、AI モデルでは [OpenAI](openai.md)（出資者）と [Anthropic](anthropic.md)（出資者）の両方と関係があります。

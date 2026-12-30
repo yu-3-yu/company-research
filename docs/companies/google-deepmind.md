@@ -79,6 +79,10 @@ AI モデル「Gemini」を開発する Alphabet 傘下の AI 部門です。Alp
 
 %%EVALS:google%%
 
+## 導入先（業界別の導入事例）
+
+%%ADOPTERS_OF:google%%
+
 ## 業界内の位置づけ・競合
 
 基盤モデルでは [OpenAI](openai.md)、[Anthropic](anthropic.md) と並ぶ主要プレーヤーですが、同時に Anthropic の出資者・供給元でもあります。SemiAnalysis は「DeepMind はもはやフロンティアのラボではない」と評価しましたが、これは一分析会社の見方で、定説ではありません <span class="badge badge-3">未確認</span>。関係図は [業界マップ](../industry/map.md)、横並びは [比較表](../industry/comparison.md) を参照。

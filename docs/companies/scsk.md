@@ -54,6 +54,10 @@
 
 %%LOCALMAP:scsk%%
 
+## 導入先（業界別の導入事例）
+
+%%ADOPTERS_OF:scsk%%
+
 ## 業界内の位置づけ・競合
 
 導入・SI では、[日立](hitachi.md)、NTTデータ、富士通、NEC などと競合します。AI 企業との提携（例: Anthropic、OpenAI の日本での導入パートナー）は今回確認できていません。

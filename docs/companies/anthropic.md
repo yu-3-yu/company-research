@@ -87,6 +87,10 @@ AI アシスタント「Claude」を開発する、安全性研究を掲げる A
 
 %%EVALS:anthropic%%
 
+## 導入先（業界別の導入事例）
+
+%%ADOPTERS_OF:anthropic%%
+
 ## 業界内の位置づけ・競合
 
 生成 AI の基盤モデルでは [OpenAI](openai.md)、Google DeepMind と並ぶ主要プレーヤー。企業向け・開発者向けに強みがあるとされます。関係図は [業界マップ](../industry/map.md)、横並びは [比較表](../industry/comparison.md) を参照。

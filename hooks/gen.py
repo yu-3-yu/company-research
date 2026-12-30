@@ -16,6 +16,7 @@ Markdown 内のトークンをビルド時に置換する:
   %%SELECTION_SUMMARY%%  選定基準ごとの社数（国別）
   %%SELECTION_LIST%%     選定企業と根拠（国別）
   %%EXCLUDED%%           選定から外した候補と理由
+  %%ADOPTERS_OF:<id>%%   その企業（と子会社）を供給元とする導入事例
   %%LOCALMAP:<id>%%  その企業の周辺関係図と関係表
   %%EVALS:<id>%%     その企業の第三者評価
 """
@@ -423,6 +424,21 @@ def _adopt_matrix(d, page):
     return "\n".join(rows)
 
 
+def _adopters_of(d, cid, page):
+    if cid not in d["by_id"]:
+        raise ValueError(f"%%ADOPTERS_OF:{cid}%%: 未登録の企業 id")
+    ids = {cid} | {r["to"] for r in d["relations"] if r["from"] == cid and r["type"] == "子会社"}
+    As = [a for a in d["adopters"] if ids & set(a.get("vendors", []))]
+    if not As:
+        return "導入事例は登録されていません（未調査を含みます）。"
+    rows = [f"登録されている導入事例は **{len(As)}件** です（子会社が供給元の事例を含む。網羅ではありません）。", "",
+            "| 業界 | 導入企業 | 取り組み | 時期 | 確度 |", "|---|---|---|---|---|"]
+    for i in d["industries"]:
+        for a in [a for a in As if a["industry"] == i["id"]]:
+            rows.append(f"| {i['name']} | [{a['name']}]({a['url']}) | {a['initiative']} | {a['when']} | {_badge(a['conf'])} |")
+    return "\n".join(rows)
+
+
 def on_page_markdown(markdown, page, config, files):
     if "%%" not in markdown:
         return markdown
@@ -437,4 +453,5 @@ def on_page_markdown(markdown, page, config, files):
     if "%%RELATIONS%%" in markdown:
         markdown = markdown.replace("%%RELATIONS%%", _rel_rows(d, d["relations"], page))
     markdown = re.sub(r"%%LOCALMAP:([a-z0-9_]+)%%", lambda m: _local(d, m.group(1), page), markdown)
+    markdown = re.sub(r"%%ADOPTERS_OF:([a-z0-9_]+)%%", lambda m: _adopters_of(d, m.group(1), page), markdown)
     return re.sub(r"%%EVALS:([a-z0-9_]+)%%", lambda m: _evals_of(d, m.group(1), page), markdown)

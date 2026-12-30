@@ -52,6 +52,10 @@ IT・エネルギー・社会インフラ・産業機器を抱える日本の総
 
 %%LOCALMAP:hitachi%%
 
+## 導入先（業界別の導入事例）
+
+%%ADOPTERS_OF:hitachi%%
+
 ## 業界内の位置づけ・競合
 
 日本の導入・SI では、[NTTデータ](../industry/map.md)、富士通、NEC、[SCSK](scsk.md) などと競合します。Google Cloud の生成 AI を使った協業に関する公式ブログ記事があります（時期は未確認）。

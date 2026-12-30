@@ -44,6 +44,10 @@
 
 `data/evaluations.yml` に登録して `%%EVALS:<id>%%` と書く（Gartner 等の位置づけが自動で表になる）。
 
+## 導入先（業界別の導入事例）
+
+`data/adopters.yml` の `vendors` にこの企業の id を書いた事例が自動で並ぶ（`%%ADOPTERS_OF:<id>%%`。子会社が供給元の事例も含む）。
+
 ## 業界内の位置づけ・競合
 
 ## リスク・論点
