@@ -12,6 +12,10 @@
     market: Conversational AI Platforms（Magic Quadrant）
     note: 対話型の顧客向けサービスに限る
     conf: 3
+  - source: Gartner
+    market: Customer Data Platforms（Magic Quadrant）
+    note: 2026年1月。顧客データ基盤
+    conf: 3
 - id: model
   name: 基盤モデル
   group: AI・プラットフォーム
@@ -28,6 +32,10 @@
     market: AI Governance Platforms（Magic Quadrant）
     note: 2026年6月
     conf: 3
+  - source: Gartner
+    market: Observability Platforms（Magic Quadrant）
+    note: 2026年7月。19社
+    conf: 3
 - id: cloud
   name: クラウド・データセンター
   group: インフラ
@@ -36,6 +44,10 @@
     market: Strategic Cloud Platform Services（Magic Quadrant）
     note: 2026年版を確認
     conf: 2
+  - source: Gartner
+    market: Cloud AI Infrastructure（Magic Quadrant）
+    note: 初版（2026年7月）。AI向けクラウド。日本企業の掲載は確認できず
+    conf: 3
 - id: server
   name: データセンター機器
   group: インフラ

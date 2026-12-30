@@ -43,3 +43,22 @@ Gartner 以外（IDC、Forrester、ITR など）も `source` を変えて同じ�
 - Gartner の HYPE CYCLE や Market Guide（位置づけの形式が異なるため、別の欄が必要）
 - 日本市場の調査（IDC Japan、ITR など）
 - サーバー機器・半導体・SI 分野のレポート
+
+## Gartner の区分（2026年・確認できた範囲）
+
+Gartner は市場ごとに別々の Magic Quadrant を出しており、全体を1つの区分にまとめた一覧はありません。本サイトでは、層に対応しうる市場だけを登録しています（対応づけは本サイトの見立て）。
+
+| Magic Quadrant | 公開時期 | 対応する層 | 登録した企業（本サイトの対象のみ） |
+|---|---|---|---|
+| Strategic Cloud Platform Services | 2026年 | クラウド・データセンター | AWS、Google Cloud、OCI、Azure |
+| Cloud AI Infrastructure（初版。Google は「AI Infrastructure」と呼称） | 2026年7月 | クラウド・データセンター | Google、Amazon、Microsoft、Oracle、CoreWeave、Cloudflare |
+| Enterprise AI Coding Agents | 2026年5月 | アプリ・サービス | Claude Code、Codex、GitHub Copilot ほか |
+| Conversational AI Platforms | 2026年7月 | アプリ・サービス | Google |
+| Customer Data Platforms | 2026年1月 | アプリ・サービス | Salesforce、Oracle、Adobe |
+| AI Agent Management Platforms（初版） | 2026年 | プラットフォーム | Microsoft、Amazon |
+| Observability Platforms | 2026年7月 | プラットフォーム | IBM、Cisco（Splunk）、Microsoft、Amazon、HPE |
+
+- 上の表の位置づけは、ベンダーの発表または報道に基づきます。Gartner のレポート本文は確認していません。
+- 日本企業は、いずれの市場でも掲載を確認できませんでした（未確認を含む）。
+- 半導体・装置・材料・SI などの層には、対応する Magic Quadrant を確認できていません。これらは第三者評価で比較できない層です。
+- Datadog・Dynatrace・Grafana Labs など、本サイトの対象外の企業の位置づけは登録していません。
