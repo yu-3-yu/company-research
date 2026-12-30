@@ -122,5 +122,17 @@ nav:
     - Preferred Networks: companies/pfn.md
     - さくらインターネット: companies/sakura.md
     - Palo Alto Networks: companies/paloalto.md
+    - Fortinet: companies/fortinet.md
+    - Zscaler: companies/zscaler.md
+    - Workday: companies/workday.md
+    - Cloudflare: companies/cloudflare.md
+    - Datadog: companies/datadog.md
+    - MongoDB: companies/mongodb.md
+    - アドバンテスト: companies/advantest.md
+    - ルネサスエレクトロニクス: companies/renesas.md
+    - キオクシア: companies/kioxia.md
+    - Rapidus: companies/rapidus.md
+    - ディスコ: companies/disco.md
+    - 村田製作所: companies/murata.md
   - 運用:
     - 新しい企業を追加する: guide.md

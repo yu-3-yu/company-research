@@ -609,6 +609,7 @@
   tier: 1
   basis: 半導体テスターの最大手級
   conf: 2
+  page: advantest.md
 - id: renesas
   name: ルネサスエレクトロニクス
   country: 日本
@@ -617,6 +618,7 @@
   tier: 1
   basis: 車載マイコンの大手
   conf: 2
+  page: renesas.md
 - id: kioxia
   name: キオクシア
   country: 日本
@@ -625,6 +627,7 @@
   tier: 1
   basis: NANDフラッシュの大手
   conf: 2
+  page: kioxia.md
 - id: socionext
   name: ソシオネクスト
   country: 日本
@@ -641,6 +644,7 @@
   tier: 1
   basis: 国産先端ロジックの量産を目指す
   conf: 2
+  page: rapidus.md
 - id: lasertec
   name: レーザーテック
   country: 日本
@@ -657,6 +661,7 @@
   tier: 1
   basis: ダイシング・研削装置の最大手級
   conf: 2
+  page: disco.md
 - id: nri
   name: 野村総合研究所（NRI）
   country: 日本
@@ -842,6 +847,7 @@
   tier: 1
   basis: 'CDN・エッジの最大手級（W3Techs: リバースプロキシ利用サイトの約84%、二次）。Workers AI も提供'
   conf: 2
+  page: cloudflare.md
 - id: westerndigital
   name: Western Digital
   country: 米国
@@ -1111,6 +1117,7 @@
   tier: 1
   basis: MLCC の世界シェア約40%（同社サイト・報道）
   conf: 2
+  page: murata.md
 - id: tdk
   name: TDK
   country: 日本
@@ -1298,6 +1305,7 @@
   tier: 1
   basis: クラウド型人事・財務ERPの代表格。FY2026売上約95.5億ドル（決算発表）
   conf: 1
+  page: workday.md
 - id: intuit
   name: Intuit
   country: 米国
@@ -1448,6 +1456,7 @@
   basis: FortiGate を軸にしたファイアウォール最大手。2026年Q3売上20.8億ドル
   conf: 2
   note: Gartner 位置・シェア55%は自社発表
+  page: fortinet.md
 - id: zscaler
   name: Zscaler
   country: 米国
@@ -1457,6 +1466,7 @@
   basis: SSE/ゼロトラストの代表格。FY2026 ARR 約37.7億ドル
   conf: 2
   note: Gartner 位置は自社発表
+  page: zscaler.md
 - id: okta
   name: Okta
   country: 米国
@@ -1506,12 +1516,12 @@
 - id: lac
   name: ラック
   country: 日本
-  listing: 東証スタンダードとされる（証券コード3857）。2025-02-25 に株式等売渡請求で上場廃止との情報あり（JPX発表の単一情報・未確定のため要確認）
+  listing: 非上場（2025-02-25 に東証スタンダードを上場廃止。KDDIが株式等売渡請求で取得、JPX発表とラックのTDnet開示で確認）
   checked: 2026-12
   tier: 1
   basis: 国内SOC/MSSの草分けでJSOCを運営し、2024年3月期売上は494.8億円（前期比12.4%増）、中計の目標は売上600億円。
   conf: 2
-  note: 2026年3月期決算は検索で取得できず（最新確認値は2024年3月期）。上場廃止の有無は一次情報で再確認が必要。
+  note: KDDI の子会社（売渡請求は2025-01-23 取締役会で承認）。basis の売上は上場時最後の確認値（2024年3月期）で、以降の決算は非上場のため公開なし。
 - id: nrisecure
   name: NRIセキュアテクノロジーズ
   country: 日本
@@ -1654,6 +1664,7 @@
   tier: 1
   basis: ドキュメント型NoSQLの事実上の標準。クラウド版 Atlas が売上の約77%
   conf: 2
+  page: mongodb.md
 - id: datadog
   name: Datadog
   country: 米国
@@ -1662,6 +1673,7 @@
   tier: 1
   basis: クラウド監視・オブザーバビリティSaaSの最大手級。2025年通期売上34.3億ドル
   conf: 1
+  page: datadog.md
 - id: dynatrace
   name: Dynatrace
   country: 米国
