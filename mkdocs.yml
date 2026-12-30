@@ -98,5 +98,17 @@ nav:
     - NEC: companies/nec.md
     - 富士通: companies/fujitsu.md
     - ソフトバンク: companies/softbank.md
+    - Meta: companies/meta.md
+    - Salesforce: companies/salesforce.md
+    - Databricks: companies/databricks.md
+    - Cisco: companies/cisco.md
+    - CrowdStrike: companies/crowdstrike.md
+    - Intel: companies/intel.md
+    - AMD: companies/amd.md
+    - KDDI: companies/kddi.md
+    - NTTドコモ: companies/docomo.md
+    - トレンドマイクロ: companies/trendmicro.md
+    - 野村総合研究所: companies/nri.md
+    - 東京エレクトロン: companies/tel.md
   - 運用:
     - 新しい企業を追加する: guide.md

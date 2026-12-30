@@ -198,6 +198,7 @@
   listing: NASDAQ上場（META）
   note: basisの『オープンウェイトモデルの代表（Llama）』は現状やや古い。Muse Spark 1.2のオープン重み公開の実施は未確認。
   checked: 2026-12
+  page: meta.md
 - id: xai
   name: xAI
   country: 米国
@@ -234,6 +235,7 @@
   listing: 'NYSE: CRM（上場）'
   note: Informaticaを買収済み。Q3でAgentforce ARRの開示を取りやめた点に留意。本社はサンフランシスコ。
   checked: 2026-12
+  page: salesforce.md
 - id: servicenow
   name: ServiceNow
   country: 米国
@@ -261,6 +263,7 @@
   listing: 非上場（2026年8月に$50億調達・評価額$1,900億）
   note: 評価額はTechCrunchが7月に$1,880億、会社発表は8月に$1,900億と表記が分かれる。本社はサンフランシスコ。
   checked: 2026-12
+  page: databricks.md
 - id: palantir
   name: Palantir
   country: 米国
@@ -315,6 +318,7 @@
   listing: 'NASDAQ: AMD（上場）'
   note: 本社はカリフォルニア州サンタクララ。数値はAMDのSEC提出リリースと報道要約による。
   checked: 2026-12
+  page: amd.md
 - id: intel
   name: Intel
   country: 米国
@@ -324,6 +328,7 @@
   listing: 'Nasdaq: INTC（米国上場）'
   note: ファウンドリ営業損失額は情報源で不一致。数値は報道経由
   checked: 2026-12
+  page: intel.md
 - id: broadcom
   name: Broadcom
   country: 米国
@@ -369,6 +374,7 @@
   listing: 'NASDAQ: CSCO（上場）'
   note: 本社はカリフォルニア州サンノゼ。Splunk買収済み。
   checked: 2026-12
+  page: cisco.md
 - id: dell
   name: Dell Technologies
   country: 米国
@@ -525,6 +531,7 @@
   tier: 1
   basis: 国内通信大手
   conf: 2
+  page: kddi.md
 - id: ntt
   name: NTT（日本電信電話）
   country: 日本
@@ -582,6 +589,7 @@
   tier: 1
   basis: 半導体製造装置の世界的大手
   conf: 2
+  page: tel.md
 - id: advantest
   name: アドバンテスト
   country: 日本
@@ -646,6 +654,7 @@
   tier: 1
   basis: 国内SI・コンサル大手
   conf: 2
+  page: nri.md
 - id: tis
   name: TIS
   country: 日本
@@ -954,6 +963,7 @@
   tier: 1
   basis: 移動系通信のシェアは33.0%で首位（総務省の情報通信白書、2025年末）
   conf: 2
+  page: docomo.md
 - id: dentsu
   name: 電通総研
   country: 日本
@@ -1407,6 +1417,7 @@
   tier: 1
   basis: クラウド型EDR/XDRの代表格。2026年10月期Q3のARR 62.6億ドル
   conf: 2
+  page: crowdstrike.md
 - id: paloalto
   name: Palo Alto Networks
   country: 米国
@@ -1479,6 +1490,7 @@
   basis: 日本発のグローバルセキュリティ大手。2025年12月期売上2,760億円
   conf: 2
   note: 市場区分と最新の製品表記は要確認
+  page: trendmicro.md
 - id: lac
   name: ラック
   country: 日本
