@@ -1,18 +1,19 @@
 # 関係マスタ。from → to の向きで書く（出資なら出資元 → 出資先）。
 # note に半角カンマ「,」を含む場合は必ず "..." で囲む（1行形式のため、囲まないと途中で切れる）。
+# amount: 規模（任意）。出資額・持分・容量など短い表記で。
 # type: 出資 / 提携 / 設立 / 計算資源 / 技術連携
 # conf: 1=一次 2=二次 3=未確認
-- {from: amazon, to: anthropic, type: 出資, note: "主要クラウド。今後10年で1,000億ドル超・最大5 GW の計算資源枠組み", when: 2025〜2026年, conf: 1}
-- {from: google, to: anthropic, type: 出資, note: 最大約15%の持分（議決権なし）と報道。2026年4月に最大400億ドルの枠組みと報道, when: 〜2026年, conf: 3}
-- {from: google, to: anthropic, type: 計算資源, note: TPU 約5 GW・最大100万個（Ironwood）の提供と報道, when: 2026年4月, conf: 3}
+- {from: amazon, to: anthropic, type: 出資, amount: "1,000億ドル超（10年）", note: "主要クラウド。今後10年で1,000億ドル超・最大5 GW の計算資源枠組み", when: 2025〜2026年, conf: 1}
+- {from: google, to: anthropic, type: 出資, amount: 最大400億ドル, note: 最大約15%の持分（議決権なし）と報道。2026年4月に最大400億ドルの枠組みと報道, when: 〜2026年, conf: 3}
+- {from: google, to: anthropic, type: 計算資源, amount: TPU 約5 GW, note: TPU 約5 GW・最大100万個（Ironwood）の提供と報道, when: 2026年4月, conf: 3}
 - {from: microsoft, to: anthropic, type: 出資, note: Series G で参加と報道, when: 2026年2月, conf: 2}
 - {from: nvidia, to: anthropic, type: 出資, note: Series G で参加と報道, when: 2026年2月, conf: 2}
-- {from: microsoft, to: openai, type: 出資, note: "約27%を保有。Azure 追加利用2,500億ドルを OpenAI が約束", when: 2025年10月, conf: 2}
-- {from: nvidia, to: openai, type: 出資, note: 約300億ドルと報道, when: 2026年3月, conf: 3}
-- {from: softbank, to: openai, type: 出資, note: 約300億ドルと報道, when: 2026年3月, conf: 3}
-- {from: amazon, to: openai, type: 出資, note: 最大500億ドル（うち350億ドルは IPO か AGI 達成が条件）と報道, when: 2026年3月, conf: 3}
-- {from: softbank, to: sboai, type: 設立, note: 出資比率 50:50, when: 2025年11月, conf: 1}
-- {from: openai, to: sboai, type: 設立, note: 出資比率 50:50。企業向け Crystal intelligence を日本で独占販売する計画, when: 2025年11月, conf: 1}
+- {from: microsoft, to: openai, type: 出資, amount: 約27%, note: "約27%を保有。Azure 追加利用2,500億ドルを OpenAI が約束", when: 2025年10月, conf: 2}
+- {from: nvidia, to: openai, type: 出資, amount: 約300億ドル, note: 約300億ドルと報道, when: 2026年3月, conf: 3}
+- {from: softbank, to: openai, type: 出資, amount: 約300億ドル, note: 約300億ドルと報道, when: 2026年3月, conf: 3}
+- {from: amazon, to: openai, type: 出資, amount: 最大500億ドル, note: 最大500億ドル（うち350億ドルは IPO か AGI 達成が条件）と報道, when: 2026年3月, conf: 3}
+- {from: softbank, to: sboai, type: 設立, amount: 50%, note: 出資比率 50:50, when: 2025年11月, conf: 1}
+- {from: openai, to: sboai, type: 設立, amount: 50%, note: 出資比率 50:50。企業向け Crystal intelligence を日本で独占販売する計画, when: 2025年11月, conf: 1}
 - {from: softbank, to: jv_jp_model, type: 設立, note: 中心企業, when: 2026年4月, conf: 2}
 - {from: nec, to: jv_jp_model, type: 設立, note: 中心企業, when: 2026年4月, conf: 2}
 - {from: pfn, to: jv_jp_model, type: 技術連携, note: 連携予定, when: 2026年, conf: 3}

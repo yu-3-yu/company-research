@@ -64,9 +64,14 @@
 .net-wrap { border: 1px solid var(--md-default-fg-color--lightest); border-radius: 8px; padding: .6rem; margin: 1rem 0; }
 .net-controls { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: .72rem; margin-bottom: .5rem; }
 .net-group label { margin-right: .7rem; cursor: pointer; }
-.net-canvas { height: 560px; background: var(--md-default-bg-color); border-radius: 6px; }
+.net-canvas { height: 640px; background: var(--md-default-bg-color); border-radius: 6px; }
 .net-stage { position: relative; }
 .net-hint { opacity: .7; }
+.net-legend { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .7rem; margin-bottom: .5rem; align-items: center; }
+.net-key { display: inline-flex; align-items: center; gap: .35rem; }
+.net-key i { display: inline-block; width: 22px; height: 0; border-top: 4px solid #888; }
+.net-key i.dash { border-top: 3px dashed #999; }
+.net-key i.ring { width: 12px; height: 12px; border: 3px solid var(--md-default-fg-color); border-radius: 50%; }
 .net-info { position: absolute; top: 8px; right: 8px; width: 46%; max-height: calc(100% - 16px); overflow: auto; font-size: .72rem; line-height: 1.6; padding: .6rem .8rem; background: var(--md-default-bg-color); border: 1px solid var(--cc-accent); border-radius: 8px; box-shadow: 0 4px 14px rgba(0,0,0,.18); }
 .net-info[hidden] { display: none; }
 .net-info ul { margin: .3rem 0 0 1.1rem; padding: 0; }

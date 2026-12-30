@@ -30,11 +30,12 @@ def _load(config):
     for key in ("companies", "relations"):
         with open(os.path.join(base, "data", f"{key}.yml"), encoding="utf-8") as f:
             out[key] = yaml.safe_load(f)
-    allowed_r = {"from", "to", "type", "note", "when", "conf"}
+    required_r = {"from", "to", "type", "note", "when", "conf"}
+    allowed_r = required_r | {"amount"}
     for r in out["relations"]:
         extra = set(r) - allowed_r
-        if extra or not allowed_r <= set(r):
-            raise ValueError(f"relations.yml: 項目が不正です（半角カンマで切れていないか確認）: {sorted(extra) or sorted(allowed_r - set(r))} / {r.get('from')}→{r.get('to')}")
+        if extra or not required_r <= set(r):
+            raise ValueError(f"relations.yml: 項目が不正です（半角カンマで切れていないか確認）: {sorted(extra) or sorted(required_r - set(r))} / {r.get('from')}→{r.get('to')}")
     allowed_c = {"id", "name", "country", "roles", "services", "page", "conf"}
     for c in out["companies"]:
         extra = set(c) - allowed_c
@@ -97,10 +98,10 @@ def _company_index(d, page):
 
 
 def _rel_rows(d, rels, page):
-    rows = ["| 出資元・主体 | → | 相手 | 種別 | 内容 | 時期 | 確度 |", "|---|---|---|---|---|---|---|"]
+    rows = ["| 出資元・主体 | → | 相手 | 種別 | 規模 | 内容 | 時期 | 確度 |", "|---|---|---|---|---|---|---|---|"]
     for r in rels:
         a, b = d["by_id"][r["from"]], d["by_id"][r["to"]]
-        rows.append(f"| {_link(a, page)}（{a['country']}） | → | {_link(b, page)}（{b['country']}） | {r['type']} | {r['note']} | {r['when']} | {_badge(r['conf'])} |")
+        rows.append(f"| {_link(a, page)}（{a['country']}） | → | {_link(b, page)}（{b['country']}） | {r['type']} | {r.get('amount') or '—'} | {r['note']} | {r['when']} | {_badge(r['conf'])} |")
     return "\n".join(rows)
 
 
@@ -131,7 +132,7 @@ def _network(d, page):
         nodes.append({"id": c["id"], "name": c["name"].split("（")[0], "country": c["country"],
                       "roles": [ROLES[r] for r in c["roles"]], "services": c["services"], "href": href})
     edges = [{"source": r["from"], "target": r["to"], "type": r["type"], "note": r["note"],
-              "when": r["when"], "conf": r["conf"]} for r in d["relations"]]
+              "when": r["when"], "conf": r["conf"], "amount": r.get("amount", "")} for r in d["relations"]]
     payload = json.dumps({"nodes": nodes, "edges": edges, "roleOrder": list(ROLES.values())}, ensure_ascii=False).replace("<", "\\u003c")
     return ('<div class="net-wrap" id="net-wrap"><div class="net-controls"></div>'
             '<div class="net-stage"><div class="net-canvas"></div><div class="net-info" hidden></div></div>'
