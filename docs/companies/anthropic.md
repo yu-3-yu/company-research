@@ -11,6 +11,9 @@ AI アシスタント「Claude」を開発する、安全性研究を掲げる A
 
 | 項目 | 内容 | 確度 |
 |---|---|---|
+| 企業名 | Anthropic, PBC（アンソロピック） | <span class="badge badge-2">二次</span> |
+| サービス名 | Claude（対話アシスタント・API）、Claude Code（開発者向け） | <span class="badge badge-2">二次</span> |
+| 国（本社） | 米国。日本には2025年10月に東京オフィスを開設 | <span class="badge badge-1">一次</span> |
 | 設立 | 2021年。元 OpenAI の研究者ら7名が創業 | <span class="badge badge-2">二次</span> |
 | 法人形態 | 米国の公益法人制度に基づく Public Benefit Corporation（PBC） | <span class="badge badge-2">二次</span> |
 | 本社 | 米国カリフォルニア州サンフランシスコ | <span class="badge badge-2">二次</span> |
@@ -49,6 +52,33 @@ AI アシスタント「Claude」を開発する、安全性研究を掲げる A
 | 2026年後半 | S-1 を提出、その後 S-1/A で9か月分の業績を開示したと報道 | <span class="badge badge-2">二次</span> |
 | 2026年11月 | Nasdaq 上場日・価格帯について情報が割れている（11/19、70〜78 ドル／83 ドル等） | <span class="badge badge-3">未確認</span> |
 
+## 今後の動向・ロードマップ（〜2030年）
+
+!!! warning "公式の2030年計画は確認できていません"
+    Anthropic が会社全体の2030年までの計画（計算資源・売上・製品）を公表した形跡は見つかっていません。以下は「公表されたもの」「報道されたもの」を時系列に置き、最後に私の**見立て**を分けて示します。
+
+### 公表・報道されている計画
+
+| 時期 | 内容 | 区分 | 確度 |
+|---|---|---|---|
+| 2026年末まで | AWS で約 1 GW の計算資源を確保。Amazon とは今後10年で 1,000 億ドル超、最大 5 GW の枠組み（[公式発表](https://www.anthropic.com/news/anthropic-amazon-compute)） | 公表 | <span class="badge badge-1">一次</span> |
+| 2026年 | 利用可能な計算資源が 3.5 GW を超え得ると説明、2027年にはその約2倍を計画と報道 | 報道 | <span class="badge badge-2">二次</span> |
+| 2030年まで | オーストラリア政府に 5 GW の新規計算資源を2030年までに、長期では 20 GW を目指すと伝えたと報道 | 報道 | <span class="badge badge-3">未確認</span> |
+| 〜2030年末 | 計算資源・インフラの契約残高は約 8,954 億ドル、うち約 4,475 億ドルが2030年末までに発生見込みと報道。別の報道では約 5,870 億ドル（〜2045年、6月時点）と食い違う（定義・時点の差とみられる） | 報道 | <span class="badge badge-3">未確認</span> |
+| 2026年〜 | 日本での現地体制の拡大（東京オフィス開設時に表明） | 公表 | <span class="badge badge-1">一次</span> |
+
+### 見立て（推測）
+
+| 時期 | 見立て | 確認する指標 |
+|---|---|---|
+| 〜2027年 | 計算資源の増強が先行し、収益の伸びが追いつくかが焦点 | 四半期ごとの売上高、営業キャッシュフロー |
+| 2028〜2029年 | 巨額の購入コミットメントの履行負担が重くなる局面。増収が続かなければ追加調達か契約の見直しが論点 | 契約残高の推移、追加の資金調達 |
+| 2030年 | 公式計画がないため、売上・利益の水準は断定できない。計算資源（5〜20 GW という報道）が実現するかが最大の変数 | 各国政府・電力会社との合意、データセンターの稼働状況 |
+| 日本 | 国産モデルの新会社（2026年4月設立）と競合・補完の両面があり得る。日本企業との提携動向を継続監視 | 日本企業との提携発表、東京拠点の規模 |
+
+!!! note "読み方"
+    「公表」は企業自身の発表、「報道」は第三者の報道、「見立て」は私の推測です。見立ては予測ではなく、確認すべき論点の整理です。
+
 ## 業界内の位置づけ・競合
 
 生成 AI の基盤モデルでは OpenAI、Google DeepMind と並ぶ主要プレーヤー。企業向け・開発者向けに強みがあるとされます。関係図は [業界マップ](../industry/map.md)、横並びは [比較表](../industry/comparison.md) を参照。
@@ -71,4 +101,6 @@ AI アシスタント「Claude」を開発する、安全性研究を掲げる A
 - [CNBC: Anthropic tops OpenAI as most valuable AI startup](https://www.cnbc.com/2026/05/28/anthropic-open-ai-startup-value.html)
 - [CNBC: Anthropic closes $30 billion funding round at $380 billion valuation](https://www.cnbc.com/2026/02/12/anthropic-closes-30-billion-funding-round-at-380-billion-valuation.html)
 - [SEC EDGAR: Anthropic, PBC Form S-1](https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm)（原本。今回は本文を直接読めておらず、数値は二次情報経由）
+- [Anthropic 公式: Amazon との計算資源拡大](https://www.anthropic.com/news/anthropic-amazon-compute)（検索結果の抜粋で確認。本文は精読していません）
+- [Anthropic 公式: 東京オフィス開設](https://www.anthropic.com/news/opening-our-tokyo-office)
 - [Anthropic 公式: Leadership](https://www.anthropic.com/company/leadership)
