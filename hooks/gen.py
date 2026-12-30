@@ -429,6 +429,9 @@ def _facts(d, page):
     return "\n".join(rows)
 
 
+STACK_ALIAS = {"google": "Alphabet（Google）"}
+
+
 def _stack(d, page):
     cnt = {}
     for a in d["adopters"]:
@@ -439,11 +442,14 @@ def _stack(d, page):
         cs = [c for c in d["companies"] if l["id"] in c["layers"] and l["id"] != "holding"]
         if not cs:
             continue
-        lead = [c["name"].split("（")[0] for c in cs if c["tier"] == 1][:4]
+        # 代表企業: その層を「主な層」とする tier 1 を先に、足りなければ兼業の tier 1 を後ろに置く
+        t1 = [c for c in cs if c["tier"] == 1]
+        t1.sort(key=lambda c: c["primary"] != l["id"])
+        lead = [STACK_ALIAS.get(c["id"], c["name"].split("（")[0]) for c in t1][:4]
         rows += (f'<div class="st-layer"><b>{l["name"]}</b><small>{len(cs)}社</small>'
                  f'<span>{"・".join(lead) if lead else "—"}</span></div>')
     return (f'<div class="stack"><div class="st-title">利用側（導入する業界）</div><div class="st-inds">{top}</div>'
-            f'<div class="st-arrow">▲ 導入・利用 ／ 供給 ▼</div><div class="st-title">供給側（層）</div>{rows}</div>')
+            f'<div class="st-arrow">▲ 導入・利用 ／ 供給 ▼</div><div class="st-title">供給側（層）<small> ／ 右は代表企業（tier 1。規模順ではありません）</small></div>{rows}</div>')
 
 
 def _adopters(d, page):
