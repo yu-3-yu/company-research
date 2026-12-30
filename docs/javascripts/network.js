@@ -31,6 +31,10 @@
     }
     group("国", countries, "country");
     group("役割", roles, "role");
+    var hint = document.createElement("div");
+    hint.className = "net-group net-hint";
+    hint.textContent = "ノードをクリック → 右上に詳細";
+    ctl.appendChild(hint);
     var u = document.createElement("div");
     u.className = "net-group";
     u.innerHTML = '<label><input type="checkbox" checked data-unconf="1"> 未確認の関係も表示</label>';
@@ -122,11 +126,14 @@
         var dir = e.source().id() === n.id() ? "→" : "←";
         h += "<li>" + dir + " " + esc(o.data("label")) + "（" + esc(e.data("label")) + "、" + esc(e.data("when")) + "、" + confLabel[e.data("conf")] + "）: " + esc(e.data("note")) + "</li>";
       });
-      info.innerHTML = h + "</ul>";
+      info.innerHTML = '<button type="button" class="net-close" aria-label="閉じる">×</button>' + h + "</ul>";
+      info.hidden = false;
+      info.querySelector(".net-close").onclick = function () { cy.emit("tap"); };
     });
     cy.on("tap", function (ev) {
-      if (ev.target === cy) { cy.elements().removeClass("faded"); info.innerHTML = "ノードをクリックすると詳細が表示されます。"; }
+      if (ev.target === cy) { cy.elements().removeClass("faded"); info.hidden = true; info.innerHTML = ""; }
     });
+    box._cy = cy; // テスト用
     arrange(cy.nodes());
   }
   // 初回表示と、Material のページ内遷移（instant navigation）の両方に対応する

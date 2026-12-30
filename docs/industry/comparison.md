@@ -4,15 +4,15 @@
 
 ## 米国の主要プレーヤー
 
-| 項目 | [Anthropic](../companies/anthropic.md) | [OpenAI](../companies/openai.md) | Google DeepMind |
+| 項目 | [Anthropic](../companies/anthropic.md) | [OpenAI](../companies/openai.md) | [Google DeepMind](../companies/google-deepmind.md) |
 |---|---|---|---|
 | 国（本社） | 米国（サンフランシスコ） | 米国（サンフランシスコ） | 米国・英国（Alphabet 傘下） |
-| 企業名 | Anthropic, PBC | OpenAI Group PBC | Google DeepMind |
+| 企業名 | Anthropic, PBC | OpenAI Group PBC | Google DeepMind（Alphabet 傘下） |
 | 主力サービス・モデル | Claude、Claude Code | ChatGPT、GPT、Codex |  Gemini |
-| 上場区分 | 非上場（IPO 手続きの報道あり） | 非上場（IPO 時期は報道で割れる） | Alphabet 傘下 |
-| 直近評価額 | 約 9,650 億ドル（2026年5月, Series H） <span class="badge badge-2">二次</span> | 約 8,520 億ドル（2026年3月） <span class="badge badge-3">未確認</span> | 対象外（Alphabet 傘下） |
-| 年換算売上 | 約 810 億ドル（2026年10月末。run-rate で会計上の売上高ではない） <span class="badge badge-3">未確認</span> | 約 500 億ドル（2026年9月頃。run-rate） <span class="badge badge-3">未確認</span> | 対象外（Alphabet 傘下） |
-| 設立 | 2021 <span class="badge badge-2">二次</span> | 2015 <span class="badge badge-2">二次</span> |  |
+| 上場区分 | 非上場（IPO 手続きの報道あり） | 非上場（IPO 時期は報道で割れる） | Alphabet が上場（Nasdaq: GOOGL / GOOG） |
+| 直近評価額 | 約 9,650 億ドル（2026年5月, Series H） <span class="badge badge-2">二次</span> | 約 8,520 億ドル（2026年3月） <span class="badge badge-3">未確認</span> | 対象外（Alphabet 連結のみ開示） |
+| 年換算売上 | 約 810 億ドル（2026年10月末。run-rate で会計上の売上高ではない） <span class="badge badge-3">未確認</span> | 約 500 億ドル（2026年9月頃。run-rate） <span class="badge badge-3">未確認</span> | Alphabet 連結の売上高 1,276 億ドル（2026年7〜9月）。Google Cloud は 307 億ドル <span class="badge badge-2">二次</span> |
+| 設立 | 2021 <span class="badge badge-2">二次</span> | 2015 <span class="badge badge-2">二次</span> | 2010（2014年に Google が買収） <span class="badge badge-2">二次</span> |
 
 ## 日本の主要プレーヤー
 

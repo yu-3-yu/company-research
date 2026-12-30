@@ -19,7 +19,7 @@ AI アシスタント「Claude」を開発する、安全性研究を掲げる A
 | 本社 | 米国カリフォルニア州サンフランシスコ | <span class="badge badge-2">二次</span> |
 | 代表者 | CEO: Dario Amodei、President: Daniela Amodei（[公式 Leadership](https://www.anthropic.com/company/leadership)） | <span class="badge badge-1">一次</span> |
 | 従業員数 | 資料によって 2,500 人〜5,000 人と食い違う | <span class="badge badge-3">未確認</span> |
-| 主な出資者 | Amazon、Google、Coatue、GIC、Microsoft、NVIDIA ほか | <span class="badge badge-2">二次</span> |
+| 主な出資者 | Amazon、[Google](google-deepmind.md)、Coatue、GIC、Microsoft、NVIDIA ほか | <span class="badge badge-2">二次</span> |
 | 上場区分 | 非上場（作成時点で上場を確認できず）。SEC への S-1 提出が報じられている | <span class="badge badge-2">二次</span> |
 
 ## 事業内容

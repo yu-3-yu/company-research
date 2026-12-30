@@ -21,6 +21,7 @@
   country: 米国
   roles: [model, cloud, chip]
   services: Gemini、Google Cloud、TPU
+  page: google-deepmind.md
   conf: 2
 - id: amazon
   name: Amazon

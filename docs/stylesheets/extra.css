@@ -65,5 +65,9 @@
 .net-controls { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: .72rem; margin-bottom: .5rem; }
 .net-group label { margin-right: .7rem; cursor: pointer; }
 .net-canvas { height: 560px; background: var(--md-default-bg-color); border-radius: 6px; }
-.net-info { font-size: .72rem; margin-top: .5rem; min-height: 3em; }
-.net-info ul { margin: .3rem 0 0 1.2rem; }
+.net-stage { position: relative; }
+.net-hint { opacity: .7; }
+.net-info { position: absolute; top: 8px; right: 8px; width: 46%; max-height: calc(100% - 16px); overflow: auto; font-size: .72rem; line-height: 1.6; padding: .6rem .8rem; background: var(--md-default-bg-color); border: 1px solid var(--cc-accent); border-radius: 8px; box-shadow: 0 4px 14px rgba(0,0,0,.18); }
+.net-info[hidden] { display: none; }
+.net-info ul { margin: .3rem 0 0 1.1rem; padding: 0; }
+.net-close { float: right; border: 0; background: none; font-size: 1.1rem; cursor: pointer; color: var(--md-default-fg-color); }

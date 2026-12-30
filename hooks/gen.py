@@ -30,6 +30,16 @@ def _load(config):
     for key in ("companies", "relations"):
         with open(os.path.join(base, "data", f"{key}.yml"), encoding="utf-8") as f:
             out[key] = yaml.safe_load(f)
+    allowed_r = {"from", "to", "type", "note", "when", "conf"}
+    for r in out["relations"]:
+        extra = set(r) - allowed_r
+        if extra or not allowed_r <= set(r):
+            raise ValueError(f"relations.yml: 項目が不正です（半角カンマで切れていないか確認）: {sorted(extra) or sorted(allowed_r - set(r))} / {r.get('from')}→{r.get('to')}")
+    allowed_c = {"id", "name", "country", "roles", "services", "page", "conf"}
+    for c in out["companies"]:
+        extra = set(c) - allowed_c
+        if extra:
+            raise ValueError(f"companies.yml: 未定義の項目 {sorted(extra)} ({c.get('id')})")
     ids = {c["id"] for c in out["companies"]}
     for r in out["relations"]:
         for k in ("from", "to"):
@@ -123,8 +133,8 @@ def _network(d, page):
     edges = [{"source": r["from"], "target": r["to"], "type": r["type"], "note": r["note"],
               "when": r["when"], "conf": r["conf"]} for r in d["relations"]]
     payload = json.dumps({"nodes": nodes, "edges": edges, "roleOrder": list(ROLES.values())}, ensure_ascii=False).replace("<", "\\u003c")
-    return ('<div class="net-wrap" id="net-wrap"><div class="net-controls"></div><div class="net-canvas"></div>'
-            '<div class="net-info">ノードをクリックすると詳細が表示されます。</div>'
+    return ('<div class="net-wrap" id="net-wrap"><div class="net-controls"></div>'
+            '<div class="net-stage"><div class="net-canvas"></div><div class="net-info" hidden></div></div>'
             f'<script type="application/json" id="net-data">{payload}</script>'
             '<noscript>JavaScript が無効のため図を表示できません。下の表をご覧ください。</noscript></div>')
 
