@@ -3,26 +3,34 @@
 # amount: 規模（任意）。出資額・持分・容量など短い表記で。
 # type: 出資 / 提携 / 設立 / 計算資源 / 技術連携
 # conf: 1=一次 2=二次 3=未確認
-- {from: amazon, to: anthropic, type: 出資, amount: "1,000億ドル超（10年）", note: "主要クラウド。今後10年で1,000億ドル超・最大5 GW の計算資源枠組み", when: 2025〜2026年, conf: 1}
-- {from: google, to: anthropic, type: 出資, amount: 最大400億ドル, note: 最大約15%の持分（議決権なし）と報道。2026年4月に最大400億ドルの枠組みと報道, when: 〜2026年, conf: 3}
-- {from: google, to: anthropic, type: 計算資源, amount: TPU 約5 GW, note: TPU 約5 GW・最大100万個（Ironwood）の提供と報道, when: 2026年4月, conf: 3}
-- {from: microsoft, to: anthropic, type: 出資, note: Series G で参加と報道, when: 2026年2月, conf: 2}
-- {from: nvidia, to: anthropic, type: 出資, note: Series G で参加と報道, when: 2026年2月, conf: 2}
-- {from: microsoft, to: openai, type: 出資, amount: 約27%, note: "約27%を保有。Azure 追加利用2,500億ドルを OpenAI が約束", when: 2025年10月, conf: 2}
-- {from: nvidia, to: openai, type: 出資, amount: 約300億ドル, note: 約300億ドルと報道, when: 2026年3月, conf: 3}
-- {from: softbank, to: openai, type: 出資, amount: 約300億ドル, note: 約300億ドルと報道, when: 2026年3月, conf: 3}
-- {from: amazon, to: openai, type: 出資, amount: 最大500億ドル, note: 最大500億ドル（うち350億ドルは IPO か AGI 達成が条件）と報道, when: 2026年3月, conf: 3}
-- {from: softbank, to: sboai, type: 設立, amount: 50%, note: 出資比率 50:50, when: 2025年11月, conf: 1}
-- {from: openai, to: sboai, type: 設立, amount: 50%, note: 出資比率 50:50。企業向け Crystal intelligence を日本で独占販売する計画, when: 2025年11月, conf: 1}
-- {from: softbank, to: jv_jp_model, type: 設立, note: 中心企業, when: 2026年4月, conf: 2}
-- {from: nec, to: jv_jp_model, type: 設立, note: 中心企業, when: 2026年4月, conf: 2}
-- {from: pfn, to: jv_jp_model, type: 技術連携, note: 連携予定, when: 2026年, conf: 3}
-- {from: ibm, to: redhat, type: 子会社, note: IBM が Red Hat を傘下に持つ, when: 2019年〜, conf: 2}
-- {from: sumitomo, to: scsk, type: 子会社, amount: 100%, note: "TOB（1株5,700円・約8,820億円）が2025年12月に成立し、株式併合を経て完全子会社化。上場廃止の日付は資料により表現が異なる", when: 2025年12月〜2026年3月, conf: 2}
-- {from: oracle, to: openai, type: 計算資源, note: Stargate の主要パートナーと報道, when: 2025〜2026年, conf: 3}
-- {from: redhat, to: nvidia, type: 提携, note: Red Hat AI Factory with NVIDIA（Red Hat Summit 2026で発表）, when: 2026年5月, conf: 1}
-- {from: hitachi, to: google, type: 提携, note: Google Cloud の生成 AI を活用した協業（Google Cloud 公式ブログに記事。時期は未確認）, when: 時期未確認, conf: 3}
-- {from: honda, to: jv_jp_model, type: 設立, note: 国産AI基盤モデルの新会社に参画（モデルを自動運転・ロボット等に組み込む役割と報道）, when: 2026年4月, conf: 2}
-- {from: sony, to: jv_jp_model, type: 設立, note: 国産AI基盤モデルの新会社に参画（ゲーム・ロボット等に組み込む役割と報道）, when: 2026年4月, conf: 2}
-- {from: kddi, to: elyza, type: 子会社, note: KDDI が ELYZA を子会社化（要確認）, when: 2024年〜, conf: 3}
-- {from: meta, to: scaleai, type: 出資, note: Meta が Scale AI に大型出資（約49%と報道。要確認）, when: 2025年, conf: 3}
+- {"from": "amazon", "to": "anthropic", "type": "出資", "amount": "1,000億ドル超（10年）", "note": "主要クラウド。今後10年で1,000億ドル超・最大5 GW の計算資源枠組み", "when": "2025〜2026年", "conf": 1}
+- {"from": "google", "to": "anthropic", "type": "出資", "amount": "最大400億ドル", "note": "最大約15%の持分（議決権なし）と報道。2026年4月に最大400億ドルの枠組みと報道", "when": "〜2026年", "conf": 3}
+- {"from": "google", "to": "anthropic", "type": "計算資源", "amount": "TPU 約5 GW", "note": "TPU 約5 GW・最大100万個（Ironwood）の提供と報道", "when": "2026年4月", "conf": 3}
+- {"from": "microsoft", "to": "anthropic", "type": "出資", "note": "Series G で参加と報道", "when": "2026年2月", "conf": 2}
+- {"from": "nvidia", "to": "anthropic", "type": "出資", "note": "Series G で参加と報道", "when": "2026年2月", "conf": 2}
+- {"from": "microsoft", "to": "openai", "type": "出資", "amount": "約27%", "note": "約27%を保有。Azure 追加利用2,500億ドルを OpenAI が約束", "when": "2025年10月", "conf": 2}
+- {"from": "nvidia", "to": "openai", "type": "出資", "amount": "約300億ドル", "note": "約300億ドルと報道", "when": "2026年3月", "conf": 3}
+- {"from": "sbg", "to": "openai", "type": "出資", "amount": "約300億ドル", "note": "約300億ドルと報道（出資主体はソフトバンクグループ）", "when": "2026年3月", "conf": 3}
+- {"from": "amazon", "to": "openai", "type": "出資", "amount": "最大500億ドル", "note": "最大500億ドル（うち350億ドルは IPO か AGI 達成が条件）と報道", "when": "2026年3月", "conf": 3}
+- {"from": "softbank", "to": "sboai", "type": "設立", "amount": "50%", "note": "出資比率 50:50。出資主体を「ソフトバンクグループ」「ソフトバンク」のどちらと表記するかは資料により分かれる（要確認）", "when": "2025年11月", "conf": 2}
+- {"from": "openai", "to": "sboai", "type": "設立", "amount": "50%", "note": "出資比率 50:50。企業向け Crystal intelligence を日本で独占販売する計画", "when": "2025年11月", "conf": 1}
+- {"from": "softbank", "to": "jv_jp_model", "type": "設立", "note": "中核出資企業。基盤モデル構築を主導と報道（社名 Noetra。出資企業は2026年7月時点で44社に拡大と報道）", "when": "2026年4月", "conf": 2}
+- {"from": "nec", "to": "jv_jp_model", "type": "設立", "note": "中核出資企業。基盤モデル構築を主導と報道（社名 Noetra。出資企業は2026年7月時点で44社に拡大と報道）", "when": "2026年4月", "conf": 2}
+- {"from": "pfn", "to": "jv_jp_model", "type": "技術連携", "note": "連携予定", "when": "2026年", "conf": 3}
+- {"from": "ibm", "to": "redhat", "type": "子会社", "note": "IBM が Red Hat を傘下に持つ", "when": "2019年〜", "conf": 2}
+- {"from": "sumitomo", "to": "scsk", "type": "子会社", "amount": "100%", "note": "TOB（1株5,700円・約8,820億円）が2025年12月に成立し、株式併合を経て完全子会社化。上場廃止の日付は資料により表現が異なる", "when": "2025年12月〜2026年3月", "conf": 2}
+- {"from": "oracle", "to": "openai", "type": "計算資源", "note": "Stargate の主要パートナーと報道", "when": "2025〜2026年", "conf": 3}
+- {"from": "redhat", "to": "nvidia", "type": "提携", "note": "Red Hat AI Factory with NVIDIA（Red Hat Summit 2026で発表）", "when": "2026年5月", "conf": 1}
+- {"from": "hitachi", "to": "google", "type": "提携", "note": "Google Cloud の生成 AI を活用した協業（Google Cloud 公式ブログに記事。時期は未確認）", "when": "時期未確認", "conf": 3}
+- {"from": "honda", "to": "jv_jp_model", "type": "設立", "note": "中核出資企業（4社の一角）。完成モデルを自社製品に組み込む立場と報道（ホンダが技術開発を主導とする報道もあり食い違う）", "when": "2026年4月", "conf": 2}
+- {"from": "sony", "to": "jv_jp_model", "type": "設立", "note": "中核出資企業（4社の一角）。完成モデルを自社製品に組み込む立場と報道（ホンダが技術開発を主導とする報道もあり食い違う）", "when": "2026年4月", "conf": 2}
+- {"from": "kddi", "to": "elyza", "type": "子会社", "amount": "43.4%+10.0%（当時）", "note": "2024年3月に資本業務提携を発表。KDDI が43.4%、KDDI Digital Divergence Holdings が10.0%を保有し連結子会社化（現在の比率は未確認）", "when": "2024年4月〜", "conf": 2}
+- {"from": "meta", "to": "scaleai", "type": "出資", "note": "Meta が Scale AI に大型出資（約49%と報道。要確認）", "when": "2025年", "conf": 3}
+- {"from": "ntt", "to": "nttdata", "type": "子会社", "amount": "100%", "note": "NTT が TOB で完全子会社化（1株4,000円）", "when": "2025年9月", "conf": 2}
+- {"from": "nttdata", "to": "microsoft", "type": "提携", "note": "tsuzumi 2 を Microsoft Foundry（Azure）で提供開始", "when": "2026年5月", "conf": 2}
+- {"from": "itochu", "to": "ctc", "type": "子会社", "amount": "100%", "note": "伊藤忠商事が TOB で完全子会社化。2023年12月に上場廃止", "when": "2023年12月", "conf": 2}
+- {"from": "ctc", "to": "anthropic", "type": "提携", "note": "AWS Bedrock 経由で Claude を国内提供。1年で200社の導入を目標と報道", "when": "2026年4月", "conf": 2}
+- {"from": "toshiba", "to": "jv_jp_model", "type": "設立", "note": "2026年7月に出資と AI 技術者の派遣を発表", "when": "2026年7月", "conf": 2}
+- {"from": "google", "to": "sakana", "type": "出資", "note": "Google と戦略提携し出資も受けた（出資額は非公表）", "when": "2026年1月", "conf": 2}
+- {"from": "softbank", "to": "sbi", "type": "子会社", "note": "Sarashina の開発主体は子会社の SB Intuitions", "when": "〜2026年", "conf": 2}
+- {"from": "iij", "to": "pfn", "type": "提携", "note": "IIJ・PFN・三菱商事の合弁 PFCI（2025年1月設立、2026年4月に AI 向けクラウドの提供開始）", "when": "2025〜2026年", "conf": 2}

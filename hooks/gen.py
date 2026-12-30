@@ -50,7 +50,7 @@ def _load(config):
     d = {k: _read(base, k) for k in ("companies", "services", "layers", "relations", "evaluations")}
 
     _check_keys(d["layers"], {"id", "name", "group"}, {"analyst"}, "layers.yml", lambda r: r.get("id"))
-    _check_keys(d["companies"], {"id", "name", "country", "conf"}, {"page"}, "companies.yml", lambda r: r.get("id"))
+    _check_keys(d["companies"], {"id", "name", "country", "conf"}, {"page", "listing", "checked", "note"}, "companies.yml", lambda r: r.get("id"))
     _check_keys(d["services"], {"id", "company", "name", "layers", "conf"}, set(), "services.yml", lambda r: r.get("id"))
     _check_keys(d["relations"], {"from", "to", "type", "note", "when", "conf"}, {"amount"}, "relations.yml",
                 lambda r: f"{r.get('from')}→{r.get('to')}")
@@ -143,10 +143,11 @@ def _company_table(d, page):
 
 
 def _company_index(d, page):
-    rows = ["| 企業 | 国 | サービス | ページ |", "|---|---|---|---|"]
+    rows = ["| 企業 | 国 | サービス | 上場区分 | 確認状況 | ページ |", "|---|---|---|---|---|---|"]
     for c in d["companies"]:
         has = "あり" if c.get("page") else "未作成"
-        rows.append(f"| {_link(c, page)} | {c['country']} | {c['services']} | {has} |")
+        chk = f"{_badge(c['conf'])} {c['checked']}" if c.get("checked") else f"{_badge(c['conf'])} 未検証"
+        rows.append(f"| {_link(c, page)} | {c['country']} | {c['services']} | {c.get('listing', '—')} | {chk} | {has} |")
     return "\n".join(rows)
 
 

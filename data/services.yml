@@ -1,121 +1,122 @@
 # サービス・製品マスタ。企業ごとの提供物を、層（layers.yml）に紐づける。
-# company: companies.yml の id / layers: 複数可（先頭が主な層）/ conf: 1=一次 2=二次 3=未確認
-- {id: claude, company: anthropic, name: Claude, layers: [model, app], conf: 2}
-- {id: claude_code, company: anthropic, name: Claude Code, layers: [app], conf: 2}
-- {id: gpt, company: openai, name: GPT, layers: [model], conf: 2}
-- {id: chatgpt, company: openai, name: ChatGPT, layers: [app], conf: 2}
-- {id: codex, company: openai, name: Codex, layers: [app], conf: 2}
-- {id: gemini, company: google, name: Gemini, layers: [model, app], conf: 2}
-- {id: gcloud, company: google, name: Google Cloud, layers: [cloud], conf: 2}
-- {id: tpu, company: google, name: TPU, layers: [chip], conf: 2}
-- {id: aws, company: amazon, name: AWS, layers: [cloud], conf: 2}
-- {id: bedrock, company: amazon, name: Amazon Bedrock, layers: [platform], conf: 2}
-- {id: trainium, company: amazon, name: Trainium, layers: [chip], conf: 2}
-- {id: azure, company: microsoft, name: Azure, layers: [cloud], conf: 2}
-- {id: copilot, company: microsoft, name: Copilot, layers: [app], conf: 2}
-- {id: ghcopilot, company: microsoft, name: GitHub Copilot, layers: [app], conf: 2}
-- {id: nvidia_gpu, company: nvidia, name: GPU, layers: [chip], conf: 2}
-- {id: oci, company: oracle, name: Oracle Cloud Infrastructure（OCI）, layers: [cloud], conf: 2}
-- {id: hpe_infra, company: hpe, name: サーバー・ストレージ・ネットワーク（AI システム含む）, layers: [server], conf: 2}
-- {id: greenlake, company: hpe, name: HPE GreenLake, layers: [cloud], conf: 3}
-- {id: lumada, company: hitachi, name: Lumada（顧客協創・IT サービス）, layers: [si], conf: 2}
-- {id: vantara, company: hitachi, name: Hitachi Vantara（ストレージ等）, layers: [server], conf: 3}
-- {id: openshift, company: redhat, name: OpenShift / OpenShift AI, layers: [platform], conf: 1}
-- {id: rhel, company: redhat, name: Red Hat Enterprise Linux（RHEL）, layers: [platform], conf: 1}
-- {id: scsk_si, company: scsk, name: IT サービス（システム開発・運用）, layers: [si], conf: 3}
-- {id: sarashina, company: softbank, name: Sarashina, layers: [model], conf: 2}
-- {id: cotomi, company: nec, name: cotomi（v3）, layers: [model], conf: 2}
-- {id: tsuzumi, company: nttdata, name: tsuzumi 2, layers: [model], conf: 2}
-- {id: takane, company: fujitsu, name: Takane（32B）, layers: [model], conf: 2}
-- {id: plamo, company: pfn, name: PLaMo（3.0 Prime）, layers: [model], conf: 2}
-- {id: jv_model, company: jv_jp_model, name: （開発中。1兆パラメーター級が目標）, layers: [model], conf: 3}
-- {id: crystal, company: sboai, name: Crystal intelligence, layers: [app, si], conf: 2}
-# ---- 候補（未検証） ----
-- {id: llama, company: meta, name: "Llama（オープンウェイトモデル）", layers: [model], conf: 3}
-- {id: metaai, company: meta, name: "Meta AI", layers: [app], conf: 3}
-- {id: grok, company: xai, name: "Grok", layers: [model, app], conf: 3}
-- {id: perplexity_s, company: perplexity, name: "Perplexity（AI 検索）", layers: [app], conf: 3}
-- {id: midjourney_s, company: midjourney, name: "Midjourney（画像生成）", layers: [app], conf: 3}
-- {id: firefly, company: adobe, name: "Firefly（生成 AI）", layers: [app], conf: 3}
-- {id: agentforce, company: salesforce, name: "Agentforce", layers: [app], conf: 3}
-- {id: nowassist, company: servicenow, name: "Now Assist", layers: [app], conf: 3}
-- {id: cortex, company: snowflake, name: "Snowflake Cortex", layers: [platform], conf: 3}
-- {id: mosaic, company: databricks, name: "Databricks Data Intelligence Platform（Mosaic AI）", layers: [platform], conf: 3}
-- {id: aip, company: palantir, name: "Palantir AIP", layers: [platform], conf: 3}
-- {id: scale_s, company: scaleai, name: "Scale AI（学習データ・評価）", layers: [platform], conf: 3}
-- {id: hfhub, company: huggingface, name: "Hugging Face Hub", layers: [platform], conf: 3}
-- {id: cursor, company: anysphere, name: "Cursor", layers: [app], conf: 3}
-- {id: devin, company: cognition, name: "Devin", layers: [app], conf: 3}
-- {id: appleintel, company: apple, name: "Apple Intelligence", layers: [app], conf: 3}
-- {id: instinct, company: amd, name: "Instinct（AI 向け GPU）", layers: [chip], conf: 3}
-- {id: gaudi, company: intel, name: "Gaudi・Xeon", layers: [chip], conf: 3}
-- {id: bcm_asic, company: broadcom, name: "カスタム AI アクセラレータ・ネットワーク半導体", layers: [chip], conf: 3}
-- {id: snapdragon, company: qualcomm, name: "Snapdragon・AI 推論向け半導体", layers: [chip], conf: 3}
-- {id: hbm, company: micron, name: "HBM（広帯域メモリ）", layers: [chip], conf: 3}
-- {id: marvell_s, company: marvell, name: "カスタムシリコン・データセンター向け半導体", layers: [chip], conf: 3}
-- {id: wse, company: cerebras, name: "Wafer-Scale Engine", layers: [chip], conf: 3}
-- {id: arista_s, company: arista, name: "データセンター向けネットワーク機器", layers: [server], conf: 3}
-- {id: cisco_s, company: cisco, name: "ネットワーク機器・AI インフラ", layers: [server], conf: 3}
-- {id: poweredge, company: dell, name: "PowerEdge（AI サーバー）", layers: [server], conf: 3}
-- {id: smc, company: supermicro, name: "AI サーバー", layers: [server], conf: 3}
-- {id: pure_s, company: purestorage, name: "ストレージ", layers: [server], conf: 3}
-- {id: netapp_s, company: netapp, name: "ストレージ", layers: [server], conf: 3}
-- {id: vertiv_s, company: vertiv, name: "データセンター向け電源・冷却", layers: [server], conf: 3}
-- {id: seagate_s, company: seagate, name: "HDD・ストレージ", layers: [server], conf: 3}
-- {id: cw, company: coreweave, name: "CoreWeave（GPU クラウド）", layers: [cloud], conf: 3}
-- {id: equinix_s, company: equinix, name: "データセンター", layers: [cloud], conf: 3}
-- {id: dlr, company: digitalrealty, name: "データセンター", layers: [cloud], conf: 3}
-- {id: lambda_s, company: lambda, name: "Lambda（GPU クラウド）", layers: [cloud], conf: 3}
-- {id: cognizant_s, company: cognizant, name: "IT サービス", layers: [si], conf: 3}
-- {id: dxc_s, company: dxc, name: "IT サービス", layers: [si], conf: 3}
-- {id: kyndryl_s, company: kyndryl, name: "IT インフラサービス", layers: [si], conf: 3}
-- {id: workday_s, company: workday, name: "Workday（AI エージェント）", layers: [app], conf: 3}
-- {id: intuit_s, company: intuit, name: "Intuit Assist", layers: [app], conf: 3}
-- {id: zoomai, company: zoom, name: "Zoom AI Companion", layers: [app], conf: 3}
-- {id: sakana_s, company: sakana, name: "Sakana AI（モデル研究）", layers: [model], conf: 3}
-- {id: elyza_s, company: elyza, name: "ELYZA（日本語 LLM）", layers: [model], conf: 3}
-- {id: stockmark_s, company: stockmark, name: "Stockmark（ビジネス特化 LLM）", layers: [model], conf: 3}
-- {id: rinna_s, company: rinna, name: "rinna（日本語 LLM）", layers: [model], conf: 3}
-- {id: karakuri_s, company: karakuri, name: "KARAKURI LM", layers: [model], conf: 3}
-- {id: ly_s, company: lycorp, name: "LINE・Yahoo! JAPAN の AI 機能", layers: [app], conf: 3}
-- {id: rakutenai, company: rakuten, name: "Rakuten AI", layers: [model, app], conf: 3}
-- {id: calm, company: cyberagent, name: "CyberAgent LM", layers: [model], conf: 3}
-- {id: kddi_s, company: kddi, name: "AI・データセンター事業", layers: [cloud], conf: 3}
-- {id: iown, company: ntt, name: "IOWN・データセンター事業", layers: [cloud], conf: 3}
-- {id: aitrios, company: sony, name: "AITRIOS（エッジ AI）", layers: [platform], conf: 3}
-- {id: panasonic_s, company: panasonic, name: "業務向け AI アシスタント", layers: [app], conf: 3}
-- {id: sakura_s, company: sakura, name: "高火力 GPU クラウド", layers: [cloud], conf: 3}
-- {id: gmo_s, company: gmo, name: "GPU クラウド", layers: [cloud], conf: 3}
-- {id: iij_s, company: iij, name: "クラウド・AI サービス", layers: [cloud], conf: 3}
-- {id: tel_s, company: tel, name: "半導体製造装置", layers: [chip], conf: 3}
-- {id: advantest_s, company: advantest, name: "半導体テスタ", layers: [chip], conf: 3}
-- {id: renesas_s, company: renesas, name: "エッジ AI 向け半導体", layers: [chip], conf: 3}
-- {id: kioxia_s, company: kioxia, name: "フラッシュメモリ", layers: [chip], conf: 3}
-- {id: socionext_s, company: socionext, name: "カスタム SoC", layers: [chip], conf: 3}
-- {id: rapidus_s, company: rapidus, name: "先端ロジック半導体の製造", layers: [chip], conf: 3}
-- {id: lasertec_s, company: lasertec, name: "半導体検査装置", layers: [chip], conf: 3}
-- {id: disco_s, company: disco, name: "半導体向け精密加工装置", layers: [chip], conf: 3}
-- {id: nri_s, company: nri, name: "IT ソリューション", layers: [si], conf: 3}
-- {id: tis_s, company: tis, name: "IT サービス", layers: [si], conf: 3}
-- {id: ctc_s, company: ctc, name: "IT サービス", layers: [si], conf: 3}
-- {id: biprogy_s, company: biprogy, name: "IT サービス", layers: [si], conf: 3}
-- {id: nssol_s, company: nssol, name: "IT サービス", layers: [si], conf: 3}
-- {id: pksha_s, company: pksha, name: "AI ソリューション", layers: [app], conf: 3}
-- {id: abeja_s, company: abeja, name: "LLM・AI プラットフォーム", layers: [platform], conf: 3}
-- {id: layerx_s, company: layerx, name: "AI SaaS", layers: [app], conf: 3}
-- {id: sansan_s, company: sansan, name: "AI 名刺・営業 DX", layers: [app], conf: 3}
-- {id: heroz_s, company: heroz, name: "AI ソリューション", layers: [app], conf: 3}
-- {id: exabase, company: exawizards, name: "exaBase（生成 AI サービス）", layers: [app], conf: 3}
-- {id: honda_s, company: honda, name: "モビリティ向け AI（モデルの利用側）", layers: [app], conf: 3}
-- {id: maisart, company: mitsubishi_electric, name: "Maisart（AI 技術）", layers: [app], conf: 3}
-- {id: fujikura_s, company: fujikura, name: "光ファイバー・ケーブル", layers: [server], conf: 3}
-- {id: furukawa_s, company: furukawa, name: "光ファイバー・ケーブル", layers: [server], conf: 3}
-- {id: sei_s, company: sei, name: "光ファイバー・ケーブル", layers: [server], conf: 3}
-- {id: toshiba_s, company: toshiba, name: "AI・量子技術", layers: [app], conf: 3}
-# ---- 既存企業への追加 ----
-- {id: watsonx, company: ibm, name: watsonx, layers: [platform], conf: 2}
-- {id: ibm_consulting, company: ibm, name: IBM Consulting, layers: [si], conf: 3}
-- {id: mncore, company: pfn, name: MN-Core（AI 向け半導体）, layers: [chip], conf: 3}
-- {id: uvance, company: fujitsu, name: Fujitsu Uvance（IT・コンサルティング）, layers: [si], conf: 3}
-- {id: monaka, company: fujitsu, name: FUJITSU-MONAKA（CPU）, layers: [chip], conf: 3}
-- {id: nttdata_si, company: nttdata, name: NTTデータの SI サービス, layers: [si], conf: 3}
+# company: companies.yml の id / layers: 複数可（先頭が主な層。図ではその層に置かれる）/ conf: 1=一次 2=二次 3=未確認
+- {"id": "claude", "company": "anthropic", "name": "Claude", "layers": ["model", "app"], "conf": 2}
+- {"id": "claude_code", "company": "anthropic", "name": "Claude Code", "layers": ["app"], "conf": 2}
+- {"id": "gpt", "company": "openai", "name": "GPT", "layers": ["model"], "conf": 2}
+- {"id": "chatgpt", "company": "openai", "name": "ChatGPT", "layers": ["app"], "conf": 2}
+- {"id": "codex", "company": "openai", "name": "Codex", "layers": ["app"], "conf": 2}
+- {"id": "gemini", "company": "google", "name": "Gemini", "layers": ["model", "app"], "conf": 2}
+- {"id": "gcloud", "company": "google", "name": "Google Cloud", "layers": ["cloud"], "conf": 2}
+- {"id": "tpu", "company": "google", "name": "TPU", "layers": ["chip"], "conf": 2}
+- {"id": "aws", "company": "amazon", "name": "AWS", "layers": ["cloud"], "conf": 2}
+- {"id": "bedrock", "company": "amazon", "name": "Amazon Bedrock", "layers": ["platform"], "conf": 2}
+- {"id": "trainium", "company": "amazon", "name": "Trainium", "layers": ["chip"], "conf": 2}
+- {"id": "azure", "company": "microsoft", "name": "Azure", "layers": ["cloud"], "conf": 2}
+- {"id": "copilot", "company": "microsoft", "name": "Copilot", "layers": ["app"], "conf": 2}
+- {"id": "ghcopilot", "company": "microsoft", "name": "GitHub Copilot", "layers": ["app"], "conf": 2}
+- {"id": "nvidia_gpu", "company": "nvidia", "name": "GPU", "layers": ["chip"], "conf": 2}
+- {"id": "oci", "company": "oracle", "name": "Oracle Cloud Infrastructure（OCI）", "layers": ["cloud"], "conf": 2}
+- {"id": "hpe_infra", "company": "hpe", "name": "サーバー・ストレージ・ネットワーク（AI システム含む）", "layers": ["server"], "conf": 2}
+- {"id": "greenlake", "company": "hpe", "name": "HPE GreenLake", "layers": ["cloud"], "conf": 3}
+- {"id": "lumada", "company": "hitachi", "name": "Lumada（顧客協創・IT サービス）", "layers": ["si"], "conf": 2}
+- {"id": "vantara", "company": "hitachi", "name": "Hitachi Vantara（ストレージ等）", "layers": ["server"], "conf": 3}
+- {"id": "openshift", "company": "redhat", "name": "OpenShift / OpenShift AI", "layers": ["platform"], "conf": 1}
+- {"id": "rhel", "company": "redhat", "name": "Red Hat Enterprise Linux（RHEL）", "layers": ["platform"], "conf": 1}
+- {"id": "scsk_si", "company": "scsk", "name": "IT サービス（システム開発・運用）", "layers": ["si"], "conf": 3}
+- {"id": "sarashina", "company": "sbi", "name": "Sarashina", "layers": ["model"], "conf": 2}
+- {"id": "cotomi", "company": "nec", "name": "cotomi（v3）", "layers": ["model"], "conf": 2}
+- {"id": "tsuzumi", "company": "ntt", "name": "tsuzumi 2", "layers": ["model"], "conf": 2}
+- {"id": "takane", "company": "fujitsu", "name": "Takane（Cohere との協業モデル。富士通の自前基盤モデルではない）", "layers": ["model"], "conf": 2}
+- {"id": "plamo", "company": "pfn", "name": "PLaMo（3.0 Prime）", "layers": ["model"], "conf": 2}
+- {"id": "jv_model", "company": "jv_jp_model", "name": "Noetra-110B・Noetra-226B-A20B（2026年12月公開。国内の非商用利用は無償）", "layers": ["model"], "conf": 2}
+- {"id": "crystal", "company": "sboai", "name": "Crystal intelligence", "layers": ["app", "si"], "conf": 2}
+- {"id": "llama", "company": "meta", "name": "Llama（オープンウェイトモデル）", "layers": ["model"], "conf": 3}
+- {"id": "metaai", "company": "meta", "name": "Meta AI", "layers": ["app"], "conf": 3}
+- {"id": "grok", "company": "xai", "name": "Grok", "layers": ["model", "app"], "conf": 3}
+- {"id": "perplexity_s", "company": "perplexity", "name": "Perplexity（AI 検索）", "layers": ["app"], "conf": 3}
+- {"id": "midjourney_s", "company": "midjourney", "name": "Midjourney（画像生成）", "layers": ["app"], "conf": 3}
+- {"id": "firefly", "company": "adobe", "name": "Firefly（生成 AI）", "layers": ["app"], "conf": 3}
+- {"id": "agentforce", "company": "salesforce", "name": "Agentforce", "layers": ["app"], "conf": 3}
+- {"id": "nowassist", "company": "servicenow", "name": "Now Assist", "layers": ["app"], "conf": 3}
+- {"id": "cortex", "company": "snowflake", "name": "Snowflake Cortex", "layers": ["platform"], "conf": 3}
+- {"id": "mosaic", "company": "databricks", "name": "Databricks Data Intelligence Platform（Mosaic AI）", "layers": ["platform"], "conf": 3}
+- {"id": "aip", "company": "palantir", "name": "Palantir AIP", "layers": ["platform"], "conf": 3}
+- {"id": "scale_s", "company": "scaleai", "name": "Scale AI（学習データ・評価）", "layers": ["platform"], "conf": 3}
+- {"id": "hfhub", "company": "huggingface", "name": "Hugging Face Hub", "layers": ["platform"], "conf": 3}
+- {"id": "cursor", "company": "anysphere", "name": "Cursor", "layers": ["app"], "conf": 3}
+- {"id": "devin", "company": "cognition", "name": "Devin", "layers": ["app"], "conf": 3}
+- {"id": "appleintel", "company": "apple", "name": "Apple Intelligence", "layers": ["app"], "conf": 3}
+- {"id": "instinct", "company": "amd", "name": "Instinct（AI 向け GPU）", "layers": ["chip"], "conf": 3}
+- {"id": "gaudi", "company": "intel", "name": "Gaudi・Xeon", "layers": ["chip"], "conf": 3}
+- {"id": "bcm_asic", "company": "broadcom", "name": "カスタム AI アクセラレータ・ネットワーク半導体", "layers": ["chip"], "conf": 3}
+- {"id": "snapdragon", "company": "qualcomm", "name": "Snapdragon・AI 推論向け半導体", "layers": ["chip"], "conf": 3}
+- {"id": "hbm", "company": "micron", "name": "HBM（広帯域メモリ）", "layers": ["chip"], "conf": 3}
+- {"id": "marvell_s", "company": "marvell", "name": "カスタムシリコン・データセンター向け半導体", "layers": ["chip"], "conf": 3}
+- {"id": "wse", "company": "cerebras", "name": "Wafer-Scale Engine", "layers": ["chip"], "conf": 3}
+- {"id": "arista_s", "company": "arista", "name": "データセンター向けネットワーク機器", "layers": ["server"], "conf": 3}
+- {"id": "cisco_s", "company": "cisco", "name": "ネットワーク機器・AI インフラ", "layers": ["server"], "conf": 3}
+- {"id": "poweredge", "company": "dell", "name": "PowerEdge（AI サーバー）", "layers": ["server"], "conf": 3}
+- {"id": "smc", "company": "supermicro", "name": "AI サーバー", "layers": ["server"], "conf": 3}
+- {"id": "pure_s", "company": "purestorage", "name": "ストレージ", "layers": ["server"], "conf": 3}
+- {"id": "netapp_s", "company": "netapp", "name": "ストレージ", "layers": ["server"], "conf": 3}
+- {"id": "vertiv_s", "company": "vertiv", "name": "データセンター向け電源・冷却", "layers": ["server"], "conf": 3}
+- {"id": "seagate_s", "company": "seagate", "name": "HDD・ストレージ", "layers": ["server"], "conf": 3}
+- {"id": "cw", "company": "coreweave", "name": "CoreWeave（GPU クラウド）", "layers": ["cloud"], "conf": 3}
+- {"id": "equinix_s", "company": "equinix", "name": "データセンター", "layers": ["cloud"], "conf": 3}
+- {"id": "dlr", "company": "digitalrealty", "name": "データセンター", "layers": ["cloud"], "conf": 3}
+- {"id": "lambda_s", "company": "lambda", "name": "Lambda（GPU クラウド）", "layers": ["cloud"], "conf": 3}
+- {"id": "cognizant_s", "company": "cognizant", "name": "IT サービス", "layers": ["si"], "conf": 3}
+- {"id": "dxc_s", "company": "dxc", "name": "IT サービス", "layers": ["si"], "conf": 3}
+- {"id": "kyndryl_s", "company": "kyndryl", "name": "IT インフラサービス", "layers": ["si"], "conf": 3}
+- {"id": "workday_s", "company": "workday", "name": "Workday（AI エージェント）", "layers": ["app"], "conf": 3}
+- {"id": "intuit_s", "company": "intuit", "name": "Intuit Assist", "layers": ["app"], "conf": 3}
+- {"id": "zoomai", "company": "zoom", "name": "Zoom AI Companion", "layers": ["app"], "conf": 3}
+- {"id": "sakana_s", "company": "sakana", "name": "Sakana AI（研究・基盤モデル。The AI Scientist など）", "layers": ["model"], "conf": 2}
+- {"id": "elyza_s", "company": "elyza", "name": "ELYZA（日本語 LLM）", "layers": ["model"], "conf": 2}
+- {"id": "stockmark_s", "company": "stockmark", "name": "Stockmark（Anews・Astrategy・Aconnect など。ビジネス特化 LLM）", "layers": ["app", "model"], "conf": 3}
+- {"id": "rinna_s", "company": "rinna", "name": "rinna（日本語モデル Nekomata・Bakeneko など）", "layers": ["model"], "conf": 2}
+- {"id": "karakuri_s", "company": "karakuri", "name": "KARAKURI VL2・KARAKURI CXM（CS 特化 AI。KARAKURI LM は実在を未確認）", "layers": ["app", "model"], "conf": 2}
+- {"id": "ly_s", "company": "lycorp", "name": "Agent i（AI エージェント。2026年4月に Yahoo! JAPAN と LINE の AI を統合）", "layers": ["app"], "conf": 2}
+- {"id": "rakutenai", "company": "rakuten", "name": "Rakuten AI（Rakuten AI 3.0 は約7,000億パラメータの MoE）", "layers": ["model", "app"], "conf": 2}
+- {"id": "calm", "company": "cyberagent", "name": "CyberAgentLM（最新は CyberAgentLM3。2026年の後継は未確認）", "layers": ["model"], "conf": 2}
+- {"id": "kddi_s", "company": "kddi", "name": "大阪堺データセンター（AI データセンター）・WAKONX", "layers": ["cloud", "platform"], "conf": 2}
+- {"id": "iown", "company": "ntt", "name": "IOWN・AIOWN（NTT のデータセンター・AI ネイティブインフラ）", "layers": ["cloud"], "conf": 2}
+- {"id": "aitrios", "company": "sony", "name": "AITRIOS（ソニーセミコンダクタソリューションズのエッジ AI 基盤）", "layers": ["platform"], "conf": 2}
+- {"id": "panasonic_s", "company": "panasonic", "name": "社内向け AI 活用（PX-GPT・パナソニック コネクトの ConnectAI）", "layers": ["app"], "conf": 3}
+- {"id": "sakura_s", "company": "sakura", "name": "さくらのクラウド・高火力（GPU クラウド）", "layers": ["cloud"], "conf": 2}
+- {"id": "gmo_s", "company": "gmo", "name": "GMO GPU クラウド（運営: GMOインターネット株式会社）", "layers": ["cloud"], "conf": 2}
+- {"id": "iij_s", "company": "iij", "name": "IIJ のクラウド・AI サービス（PFN・三菱商事との合弁 PFCI など）", "layers": ["cloud"], "conf": 2}
+- {"id": "tel_s", "company": "tel", "name": "半導体製造装置", "layers": ["equipment"], "conf": 2}
+- {"id": "advantest_s", "company": "advantest", "name": "半導体テスタ", "layers": ["equipment"], "conf": 2}
+- {"id": "renesas_s", "company": "renesas", "name": "マイコン・車載/産業向け半導体（エッジ AI を強化）", "layers": ["chip"], "conf": 2}
+- {"id": "kioxia_s", "company": "kioxia", "name": "フラッシュメモリ", "layers": ["chip"], "conf": 2}
+- {"id": "socionext_s", "company": "socionext", "name": "カスタム SoC", "layers": ["chip"], "conf": 2}
+- {"id": "rapidus_s", "company": "rapidus", "name": "先端ロジック半導体の製造", "layers": ["chip"], "conf": 2}
+- {"id": "lasertec_s", "company": "lasertec", "name": "半導体検査装置（EUV 向けマスク検査が主力）", "layers": ["equipment"], "conf": 2}
+- {"id": "disco_s", "company": "disco", "name": "半導体向け精密加工装置", "layers": ["equipment"], "conf": 2}
+- {"id": "nri_s", "company": "nri", "name": "IT ソリューション", "layers": ["si"], "conf": 2}
+- {"id": "tis_s", "company": "tis", "name": "IT サービス", "layers": ["si"], "conf": 2}
+- {"id": "ctc_s", "company": "ctc", "name": "IT サービス", "layers": ["si"], "conf": 2}
+- {"id": "biprogy_s", "company": "biprogy", "name": "IT サービス", "layers": ["si"], "conf": 2}
+- {"id": "nssol_s", "company": "nssol", "name": "IT サービス", "layers": ["si"], "conf": 2}
+- {"id": "pksha_s", "company": "pksha", "name": "PKSHA AI ソリューション（事業区分）", "layers": ["si"], "conf": 2}
+- {"id": "abeja_s", "company": "abeja", "name": "ABEJA Platform（LLM 関連）", "layers": ["platform"], "conf": 2}
+- {"id": "layerx_s", "company": "layerx", "name": "バクラク（AI SaaS）", "layers": ["app"], "conf": 2}
+- {"id": "sansan_s", "company": "sansan", "name": "Sansan・Bill One・Contract One（営業・請求・契約の DX）", "layers": ["app"], "conf": 2}
+- {"id": "heroz_s", "company": "heroz", "name": "HEROZ ASK（AI BPaaS）", "layers": ["app", "si"], "conf": 2}
+- {"id": "exabase", "company": "exawizards", "name": "エクサベース AI（旧 exaBase 生成 AI）", "layers": ["app"], "conf": 2}
+- {"id": "honda_s", "company": "honda", "name": "モビリティ向け AI（Helm.ai と自動運転 AI を共同開発。Noetra の中核出資企業）", "layers": ["app"], "conf": 2}
+- {"id": "maisart", "company": "mitsubishi_electric", "name": "Maisart（AI 技術ブランド）", "layers": ["app"], "conf": 2}
+- {"id": "fujikura_s", "company": "fujikura", "name": "光ファイバー・ケーブル", "layers": ["component"], "conf": 2}
+- {"id": "furukawa_s", "company": "furukawa", "name": "光ファイバー・ケーブル", "layers": ["component"], "conf": 2}
+- {"id": "sei_s", "company": "sei", "name": "光ファイバー・ケーブル", "layers": ["component"], "conf": 2}
+- {"id": "toshiba_s", "company": "toshiba", "name": "量子暗号通信（QKD）・各種 AI 技術", "layers": ["app"], "conf": 3}
+- {"id": "watsonx", "company": "ibm", "name": "watsonx", "layers": ["platform"], "conf": 2}
+- {"id": "ibm_consulting", "company": "ibm", "name": "IBM Consulting", "layers": ["si"], "conf": 3}
+- {"id": "mncore", "company": "pfn", "name": "MN-Core（AI 向け半導体）", "layers": ["chip"], "conf": 3}
+- {"id": "uvance", "company": "fujitsu", "name": "Fujitsu Uvance（IT・コンサルティング）", "layers": ["si"], "conf": 3}
+- {"id": "monaka", "company": "fujitsu", "name": "FUJITSU-MONAKA（CPU）", "layers": ["chip"], "conf": 3}
+- {"id": "nttdata_si", "company": "nttdata", "name": "NTTデータの SI サービス（tsuzumi 2 の提供・導入を含む）", "layers": ["si"], "conf": 2}
+- {"id": "elyza_works", "company": "elyza", "name": "ELYZA Works（業務 AI アプリの作成）", "layers": ["app"], "conf": 2}
+- {"id": "pksha_saas", "company": "pksha", "name": "PKSHA AI SaaS（事業区分）", "layers": ["app"], "conf": 2}
+- {"id": "softbank_ai", "company": "softbank", "name": "法人向け AI・クラウド（Sarashina の提供、Oracle Alloy 基盤など）", "layers": ["cloud"], "conf": 2}
