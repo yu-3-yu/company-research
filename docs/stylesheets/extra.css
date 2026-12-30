@@ -64,7 +64,7 @@
 .net-wrap { border: 1px solid var(--md-default-fg-color--lightest); border-radius: 8px; padding: .6rem; margin: 1rem 0; }
 .net-controls { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: .72rem; margin-bottom: .5rem; }
 .net-group label { margin-right: .7rem; cursor: pointer; }
-.net-canvas { height: 640px; background: var(--md-default-bg-color); border-radius: 6px; }
+.net-canvas { height: 760px; background: var(--md-default-bg-color); border-radius: 6px; }
 .net-stage { position: relative; }
 .net-hint { opacity: .7; }
 .net-legend { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .7rem; margin-bottom: .5rem; align-items: center; }

@@ -40,6 +40,10 @@
 
 `data/companies.yml` と `data/relations.yml` に登録したうえで `%%LOCALMAP:<id>%%` と書く（周辺図と関係表が自動生成される）。
 
+## 第三者評価
+
+`data/evaluations.yml` に登録して `%%EVALS:<id>%%` と書く（Gartner 等の位置づけが自動で表になる）。
+
 ## 業界内の位置づけ・競合
 
 ## リスク・論点

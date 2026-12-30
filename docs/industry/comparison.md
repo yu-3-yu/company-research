@@ -25,3 +25,18 @@
 | Preferred Networks | PLaMo（3.0 Prime） | 国産基盤モデル | <span class="badge badge-2">二次</span> |
 
 日本企業の財務・評価額は未調査です。企業ページを追加する際に埋めます。
+
+## インフラ・導入層の主要プレーヤー
+
+層が異なる企業は、売上の定義も指標も違います。**数値は同じ物差しではない**ため、優劣ではなく「何で成長しているか」を見る表です。
+
+| 企業 | 国 | 主な層 | 直近の規模 | 注目点 | 上場区分 |
+|---|---|---|---|---|---|
+| [Microsoft](../companies/microsoft.md) | 米国 | クラウド（Azure）、アプリ | 売上 923 億ドル（2026年7〜9月）、Azure +48% <span class="badge badge-2">二次</span> | 契約残高 6,770 億ドル。OpenAI・Anthropic の双方に出資 | 上場（Nasdaq） |
+| [Oracle](../companies/oracle.md) | 米国 | クラウド（OCI） | 売上 220.9 億ドル（2026年9〜11月）、OCI +146% <span class="badge badge-2">二次</span> | 契約残高 6,380 億ドル、設備投資 900〜950 億ドル（年度） | 上場（NYSE） |
+| [HPE](../companies/hpe.md) | 米国 | サーバー・ストレージ機器 | 売上 約 145.5 億ドル（2026年8〜10月・Q4）<span class="badge badge-2">二次</span> | AI 受注残が急増。通期売上は資料間で食い違い <span class="badge badge-3">未確認</span> | 上場（NYSE） |
+| [Red Hat](../companies/redhat.md) | 米国 | プラットフォーム | OpenShift の ARR 20 億ドル超 <span class="badge badge-1">一次</span> | IBM の子会社。単独売上は未確認 | 非上場 |
+| [日立製作所](../companies/hitachi.md) | 日本 | 導入・SI、機器 | 売上収益 10兆5,867億円（2025年度）<span class="badge badge-2">二次</span> | Lumada を柱に、Inspire 2027 で比率 50% をめざす | 上場（東証・名証） |
+| [SCSK](../companies/scsk.md) | 日本 | 導入・SI | 売上高 7,803 億円（2026年3月期）<span class="badge badge-2">二次</span> | 住友商事が完全子会社化（約 8,820 億円） | 非上場（上場廃止） |
+
+クラウドの比較は、[第三者評価との比較](analyst.md) に Gartner の位置づけ（報道ベース）を並べています。

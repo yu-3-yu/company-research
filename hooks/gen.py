@@ -1,20 +1,27 @@
-"""data/*.yml から業界マップ等を生成する MkDocs フック。
+"""data/*.yml から業界マップ・比較・第三者評価を生成する MkDocs フック。
+
+データ: companies.yml（企業）/ services.yml（サービス）/ layers.yml（層）/
+        relations.yml（関係）/ evaluations.yml（第三者評価）
 
 Markdown 内のトークンをビルド時に置換する:
-  %%MATRIX%%         役割 × 国のマトリクス
+  %%NETWORK%%        全体ネットワーク図（Cytoscape.js）
+  %%MATRIX%%         層 × 国のマトリクス
   %%COMPANY_TABLE%%  企業・サービス一覧（国別）
   %%COMPANY_INDEX%%  企業一覧（ページ有無つき）
+  %%SERVICES%%       サービス一覧
   %%RELATIONS%%      関係表（全体）
-  %%NETWORK%%        全体ネットワーク図（Cytoscape.js。国・役割で絞り込み可）
-  %%LOCALMAP:<id>%%  その企業の周辺関係図（Mermaid）と関係表
+  %%EVALS%%          第三者評価の一覧（レポートごと）
+  %%EVAL_MATRIX%%    企業 × レポートの位置づけ
+  %%LAYER_MAP%%      本サイトの層と第三者の市場区分の対応
+  %%LOCALMAP:<id>%%  その企業の周辺関係図と関係表
+  %%EVALS:<id>%%     その企業の第三者評価
 """
-import os
 import json
+import os
 import posixpath
 import re
 import yaml
 
-ROLES = {"model": "基盤モデル", "cloud": "クラウド", "chip": "半導体", "service": "日本向けサービス・合弁"}
 BADGE = {1: ("1", "一次"), 2: ("2", "二次"), 3: ("3", "未確認")}
 _cache = {}
 
@@ -24,34 +31,62 @@ def _badge(c):
     return f'<span class="badge badge-{n}">{label}</span>'
 
 
+def _read(base, name):
+    with open(os.path.join(base, "data", f"{name}.yml"), encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+def _check_keys(rows, required, optional, fname, label):
+    for r in rows:
+        extra = set(r) - required - optional
+        missing = required - set(r)
+        if extra or missing:
+            raise ValueError(f"{fname}: 項目が不正です（半角カンマで切れていないか確認）: "
+                             f"不明={sorted(extra)} 不足={sorted(missing)} / {label(r)}")
+
+
 def _load(config):
     base = os.path.dirname(config["config_file_path"])
-    out = {}
-    for key in ("companies", "relations"):
-        with open(os.path.join(base, "data", f"{key}.yml"), encoding="utf-8") as f:
-            out[key] = yaml.safe_load(f)
-    required_r = {"from", "to", "type", "note", "when", "conf"}
-    allowed_r = required_r | {"amount"}
-    for r in out["relations"]:
-        extra = set(r) - allowed_r
-        if extra or not required_r <= set(r):
-            raise ValueError(f"relations.yml: 項目が不正です（半角カンマで切れていないか確認）: {sorted(extra) or sorted(required_r - set(r))} / {r.get('from')}→{r.get('to')}")
-    allowed_c = {"id", "name", "country", "roles", "services", "page", "conf"}
-    for c in out["companies"]:
-        extra = set(c) - allowed_c
-        if extra:
-            raise ValueError(f"companies.yml: 未定義の項目 {sorted(extra)} ({c.get('id')})")
-    ids = {c["id"] for c in out["companies"]}
-    for r in out["relations"]:
+    d = {k: _read(base, k) for k in ("companies", "services", "layers", "relations", "evaluations")}
+
+    _check_keys(d["layers"], {"id", "name", "group"}, {"analyst"}, "layers.yml", lambda r: r.get("id"))
+    _check_keys(d["companies"], {"id", "name", "country", "conf"}, {"page"}, "companies.yml", lambda r: r.get("id"))
+    _check_keys(d["services"], {"id", "company", "name", "layers", "conf"}, set(), "services.yml", lambda r: r.get("id"))
+    _check_keys(d["relations"], {"from", "to", "type", "note", "when", "conf"}, {"amount"}, "relations.yml",
+                lambda r: f"{r.get('from')}→{r.get('to')}")
+    _check_keys(d["evaluations"], {"source", "report", "year", "target", "position", "url", "conf"}, {"note"},
+                "evaluations.yml", lambda r: f"{r.get('report')}/{r.get('target')}")
+
+    d["layer_by_id"] = {l["id"]: l for l in d["layers"]}
+    d["layer_order"] = [l["id"] for l in d["layers"]]
+    d["by_id"] = {c["id"]: c for c in d["companies"]}
+    d["svc_by_id"] = {s["id"]: s for s in d["services"]}
+    if len(d["by_id"]) != len(d["companies"]) or len(d["svc_by_id"]) != len(d["services"]):
+        raise ValueError("companies.yml / services.yml に重複した id があります")
+
+    for s in d["services"]:
+        if s["company"] not in d["by_id"]:
+            raise ValueError(f"services.yml: 未登録の企業 id '{s['company']}' ({s['id']})")
+        for l in s["layers"]:
+            if l not in d["layer_by_id"]:
+                raise ValueError(f"services.yml: 未定義の層 '{l}' ({s['id']})")
+    for r in d["relations"]:
         for k in ("from", "to"):
-            if r[k] not in ids:
+            if r[k] not in d["by_id"]:
                 raise ValueError(f"relations.yml: 未登録の企業 id '{r[k]}'")
-    for c in out["companies"]:
-        for role in c["roles"]:
-            if role not in ROLES:
-                raise ValueError(f"companies.yml: 未定義の役割 '{role}' ({c['id']})")
-    out["by_id"] = {c["id"]: c for c in out["companies"]}
-    return out
+    for e in d["evaluations"]:
+        if e["target"] not in d["by_id"] and e["target"] not in d["svc_by_id"]:
+            raise ValueError(f"evaluations.yml: 未登録の対象 id '{e['target']}'")
+
+    # 企業ごとに、サービス・層を導出する
+    for c in d["companies"]:
+        c["svcs"] = [s for s in d["services"] if s["company"] == c["id"]]
+        layers = {l for s in c["svcs"] for l in s["layers"]} or {"holding"}
+        c["layers"] = [l for l in d["layer_order"] if l in layers]
+        # 主な層: services.yml で最初に書いたサービスの先頭の層（図での配置に使う）
+        c["primary"] = c["svcs"][0]["layers"][0] if c["svcs"] else "holding"
+        c["services"] = "、".join(s["name"] for s in c["svcs"]) or "（資本関係のみ）"
+    return d
 
 
 def on_pre_build(config):
@@ -65,27 +100,45 @@ def _link(c, page):
     return f"[{c['name']}]({posixpath.relpath('companies/' + c['page'], here)})"
 
 
-def _matrix(d, page):
-    countries = []
+def _lname(d, lid):
+    return d["layer_by_id"][lid]["name"]
+
+
+def _countries(d):
+    out = []
     for c in d["companies"]:
-        if c["country"] not in countries:
-            countries.append(c["country"])
-    lines = ["| 役割 | " + " | ".join(countries) + " |", "|---|" + "---|" * len(countries)]
-    for role, label in ROLES.items():
-        cells = []
+        if c["country"] not in out:
+            out.append(c["country"])
+    return out
+
+
+def _matrix(d, page):
+    countries = _countries(d)
+    lines = ["| 層 | " + " | ".join(countries) + " |", "|---|" + "---|" * len(countries)]
+    for l in d["layers"]:
+        cells, any_ = [], False
         for country in countries:
-            items = [f"{_link(c, page)}<br>{c['services']}" for c in d["companies"]
-                     if c["country"] == country and role in c["roles"]]
+            items = []
+            for c in d["companies"]:
+                if c["country"] != country:
+                    continue
+                names = [s["name"] for s in c["svcs"] if l["id"] in s["layers"]]
+                if l["id"] == "holding" and not c["svcs"]:
+                    names = ["（資本関係）"]
+                if names:
+                    items.append(f"{_link(c, page)}<br>{'、'.join(names)}")
+            any_ = any_ or bool(items)
             cells.append("<br><br>".join(items) if items else "—")
-        lines.append(f"| **{label}** | " + " | ".join(cells) + " |")
+        if any_:
+            lines.append(f"| **{l['name']}**<br><small>{l['group']}</small> | " + " | ".join(cells) + " |")
     return "\n".join(lines)
 
 
 def _company_table(d, page):
-    rows = ["| 国 | 企業名 | サービス・モデル名 | 役割 | 確度 |", "|---|---|---|---|---|"]
+    rows = ["| 国 | 企業名 | サービス・モデル名 | 層 | 確度 |", "|---|---|---|---|---|"]
     for c in sorted(d["companies"], key=lambda c: (c["country"] != "米国", c["country"])):
-        roles = "、".join(ROLES[r] for r in c["roles"])
-        rows.append(f"| {c['country']} | {_link(c, page)} | {c['services']} | {roles} | {_badge(c['conf'])} |")
+        layers = "、".join(_lname(d, l) for l in c["layers"])
+        rows.append(f"| {c['country']} | {_link(c, page)} | {c['services']} | {layers} | {_badge(c['conf'])} |")
     return "\n".join(rows)
 
 
@@ -97,11 +150,21 @@ def _company_index(d, page):
     return "\n".join(rows)
 
 
+def _services(d, page):
+    rows = ["| サービス | 企業 | 国 | 層 | 確度 |", "|---|---|---|---|---|"]
+    for s in d["services"]:
+        c = d["by_id"][s["company"]]
+        rows.append(f"| {s['name']} | {_link(c, page)} | {c['country']} | "
+                    f"{'、'.join(_lname(d, l) for l in s['layers'])} | {_badge(s['conf'])} |")
+    return "\n".join(rows)
+
+
 def _rel_rows(d, rels, page):
     rows = ["| 出資元・主体 | → | 相手 | 種別 | 規模 | 内容 | 時期 | 確度 |", "|---|---|---|---|---|---|---|---|"]
     for r in rels:
         a, b = d["by_id"][r["from"]], d["by_id"][r["to"]]
-        rows.append(f"| {_link(a, page)}（{a['country']}） | → | {_link(b, page)}（{b['country']}） | {r['type']} | {r.get('amount') or '—'} | {r['note']} | {r['when']} | {_badge(r['conf'])} |")
+        rows.append(f"| {_link(a, page)}（{a['country']}） | → | {_link(b, page)}（{b['country']}） | {r['type']} | "
+                    f"{r.get('amount') or '—'} | {r['note']} | {r['when']} | {_badge(r['conf'])} |")
     return "\n".join(rows)
 
 
@@ -115,8 +178,7 @@ def _local(d, cid, page):
     out = ["```mermaid", "flowchart LR"]
     for n in sorted(nodes):
         c = d["by_id"][n]
-        short = c["name"].split("（")[0]
-        out.append(f'    {n}["{short}<br/>{c["country"]}"]')
+        out.append(f'    {n}["{c["name"].split("（")[0]}<br/>{c["country"]}"]')
     for r in rels:
         out.append(f'    {r["from"]} -- {r["type"]} --> {r["to"]}')
     out.append(f"    style {cid} stroke-width:3px")
@@ -124,16 +186,93 @@ def _local(d, cid, page):
     return "\n".join(out) + "\n\n" + _rel_rows(d, rels, page)
 
 
+# ---- 第三者評価 ----
+def _eval_company(d, e):
+    t = e["target"]
+    return d["by_id"][t] if t in d["by_id"] else d["by_id"][d["svc_by_id"][t]["company"]]
+
+
+def _eval_target_name(d, e):
+    t = e["target"]
+    if t in d["svc_by_id"]:
+        s = d["svc_by_id"][t]
+        return f"{s['name']}（{d['by_id'][s['company']]['name'].split('（')[0]}）"
+    return d["by_id"][t]["name"].split("（")[0]
+
+
+def _evals(d, page):
+    reports = []
+    for e in d["evaluations"]:
+        key = (e["source"], e["report"], e["year"])
+        if key not in reports:
+            reports.append(key)
+    out = []
+    for src, rep, yr in reports:
+        out.append(f"### {src}: {rep}（{yr}）\n")
+        out.append("| 対象 | 位置づけ | 補足 | 出典 | 確度 |\n|---|---|---|---|---|")
+        for e in d["evaluations"]:
+            if (e["source"], e["report"], e["year"]) == (src, rep, yr):
+                out.append(f"| {_eval_target_name(d, e)} | {e['position']} | {e.get('note', '')} | [リンク]({e['url']}) | {_badge(e['conf'])} |")
+        out.append("")
+    return "\n".join(out)
+
+
+def _eval_matrix(d, page):
+    reports = []
+    for e in d["evaluations"]:
+        key = (e["source"], e["report"], e["year"])
+        if key not in reports:
+            reports.append(key)
+    cids = []
+    for e in d["evaluations"]:
+        c = _eval_company(d, e)
+        if c["id"] not in cids:
+            cids.append(c["id"])
+    head = "| 企業 | " + " | ".join(f"{src}<br>{rep.replace('Magic Quadrant for ', 'MQ: ')}<br>{yr}" for src, rep, yr in reports) + " |"
+    rows = [head, "|---|" + "---|" * len(reports)]
+    for cid in cids:
+        c = d["by_id"][cid]
+        cells = []
+        for key in reports:
+            hit = [e for e in d["evaluations"] if (e["source"], e["report"], e["year"]) == key and _eval_company(d, e)["id"] == cid]
+            cells.append("<br>".join(f"{e['position']} {_badge(e['conf'])}" + (f"<br><small>{d['svc_by_id'][e['target']]['name']}</small>" if e["target"] in d["svc_by_id"] else "") for e in hit) or "—")
+        rows.append(f"| {_link(c, page)} | " + " | ".join(cells) + " |")
+    return "\n".join(rows)
+
+
+def _layer_map(d, page):
+    rows = ["| 本サイトの層 | 大分類 | 対応しうる第三者の市場区分 | 確度 |", "|---|---|---|---|"]
+    for l in d["layers"]:
+        a = l.get("analyst") or []
+        cell = "<br>".join(f"{x['source']}: {x['market']}（{x['note']}）" for x in a) or "対応する区分を確認できていません"
+        conf = _badge(max(x["conf"] for x in a)) if a else "—"
+        rows.append(f"| {l['name']} | {l['group']} | {cell} | {conf} |")
+    return "\n".join(rows)
+
+
+def _evals_of(d, cid, page):
+    rows = [e for e in d["evaluations"] if _eval_company(d, e)["id"] == cid]
+    if not rows:
+        return "（第三者評価のデータは未登録です）"
+    out = ["| 評価元 | レポート | 年 | 対象 | 位置づけ | 出典 | 確度 |", "|---|---|---|---|---|---|---|"]
+    for e in rows:
+        out.append(f"| {e['source']} | {e['report']} | {e['year']} | {_eval_target_name(d, e)} | {e['position']} | [リンク]({e['url']}) | {_badge(e['conf'])} |")
+    return "\n".join(out)
+
+
 def _network(d, page):
     here = page.url.rstrip("/") or "."
     nodes = []
     for c in d["companies"]:
         href = posixpath.relpath("companies/" + c["page"][:-3], here) + "/" if c.get("page") else None
+        evs = [f"{e['source']} {e['report'].replace('Magic Quadrant for ', 'MQ: ')}（{e['year']}）: {e['position']}"
+               for e in d["evaluations"] if _eval_company(d, e)["id"] == c["id"]]
         nodes.append({"id": c["id"], "name": c["name"].split("（")[0], "country": c["country"],
-                      "roles": [ROLES[r] for r in c["roles"]], "services": c["services"], "href": href})
+                      "roles": [_lname(d, l) for l in c["layers"]], "primary": _lname(d, c["primary"]), "services": c["services"], "href": href, "evals": evs})
     edges = [{"source": r["from"], "target": r["to"], "type": r["type"], "note": r["note"],
               "when": r["when"], "conf": r["conf"], "amount": r.get("amount", "")} for r in d["relations"]]
-    payload = json.dumps({"nodes": nodes, "edges": edges, "roleOrder": list(ROLES.values())}, ensure_ascii=False).replace("<", "\\u003c")
+    payload = json.dumps({"nodes": nodes, "edges": edges, "roleOrder": [l["name"] for l in d["layers"]]},
+                         ensure_ascii=False).replace("<", "\\u003c")
     return ('<div class="net-wrap" id="net-wrap"><div class="net-controls"></div>'
             '<div class="net-stage"><div class="net-canvas"></div><div class="net-info" hidden></div></div>'
             f'<script type="application/json" id="net-data">{payload}</script>'
@@ -144,9 +283,12 @@ def on_page_markdown(markdown, page, config, files):
     if "%%" not in markdown:
         return markdown
     d = _cache["data"]
-    markdown = markdown.replace("%%MATRIX%%", _matrix(d, page))
-    markdown = markdown.replace("%%COMPANY_TABLE%%", _company_table(d, page))
-    markdown = markdown.replace("%%COMPANY_INDEX%%", _company_index(d, page))
-    markdown = markdown.replace("%%NETWORK%%", _network(d, page))
-    markdown = markdown.replace("%%RELATIONS%%", _rel_rows(d, d["relations"], page))
-    return re.sub(r"%%LOCALMAP:([a-z0-9_]+)%%", lambda m: _local(d, m.group(1), page), markdown)
+    for token, fn in (("%%NETWORK%%", _network), ("%%MATRIX%%", _matrix), ("%%COMPANY_TABLE%%", _company_table),
+                      ("%%COMPANY_INDEX%%", _company_index), ("%%SERVICES%%", _services),
+                      ("%%EVAL_MATRIX%%", _eval_matrix), ("%%EVALS%%", _evals), ("%%LAYER_MAP%%", _layer_map)):
+        if token in markdown:
+            markdown = markdown.replace(token, fn(d, page))
+    if "%%RELATIONS%%" in markdown:
+        markdown = markdown.replace("%%RELATIONS%%", _rel_rows(d, d["relations"], page))
+    markdown = re.sub(r"%%LOCALMAP:([a-z0-9_]+)%%", lambda m: _local(d, m.group(1), page), markdown)
+    return re.sub(r"%%EVALS:([a-z0-9_]+)%%", lambda m: _evals_of(d, m.group(1), page), markdown)

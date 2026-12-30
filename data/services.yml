@@ -1,0 +1,32 @@
+# サービス・製品マスタ。企業ごとの提供物を、層（layers.yml）に紐づける。
+# company: companies.yml の id / layers: 複数可（先頭が主な層）/ conf: 1=一次 2=二次 3=未確認
+- {id: claude, company: anthropic, name: Claude, layers: [model, app], conf: 2}
+- {id: claude_code, company: anthropic, name: Claude Code, layers: [app], conf: 2}
+- {id: gpt, company: openai, name: GPT, layers: [model], conf: 2}
+- {id: chatgpt, company: openai, name: ChatGPT, layers: [app], conf: 2}
+- {id: codex, company: openai, name: Codex, layers: [app], conf: 2}
+- {id: gemini, company: google, name: Gemini, layers: [model, app], conf: 2}
+- {id: gcloud, company: google, name: Google Cloud, layers: [cloud], conf: 2}
+- {id: tpu, company: google, name: TPU, layers: [chip], conf: 2}
+- {id: aws, company: amazon, name: AWS, layers: [cloud], conf: 2}
+- {id: bedrock, company: amazon, name: Amazon Bedrock, layers: [platform], conf: 2}
+- {id: trainium, company: amazon, name: Trainium, layers: [chip], conf: 2}
+- {id: azure, company: microsoft, name: Azure, layers: [cloud], conf: 2}
+- {id: copilot, company: microsoft, name: Copilot, layers: [app], conf: 2}
+- {id: ghcopilot, company: microsoft, name: GitHub Copilot, layers: [app], conf: 2}
+- {id: nvidia_gpu, company: nvidia, name: GPU, layers: [chip], conf: 2}
+- {id: oci, company: oracle, name: Oracle Cloud Infrastructure（OCI）, layers: [cloud], conf: 2}
+- {id: hpe_infra, company: hpe, name: サーバー・ストレージ・ネットワーク（AI システム含む）, layers: [server], conf: 2}
+- {id: greenlake, company: hpe, name: HPE GreenLake, layers: [cloud], conf: 3}
+- {id: lumada, company: hitachi, name: Lumada（顧客協創・IT サービス）, layers: [si], conf: 2}
+- {id: vantara, company: hitachi, name: Hitachi Vantara（ストレージ等）, layers: [server], conf: 3}
+- {id: openshift, company: redhat, name: OpenShift / OpenShift AI, layers: [platform], conf: 1}
+- {id: rhel, company: redhat, name: Red Hat Enterprise Linux（RHEL）, layers: [platform], conf: 1}
+- {id: scsk_si, company: scsk, name: IT サービス（システム開発・運用）, layers: [si], conf: 3}
+- {id: sarashina, company: softbank, name: Sarashina, layers: [model], conf: 2}
+- {id: cotomi, company: nec, name: cotomi（v3）, layers: [model], conf: 2}
+- {id: tsuzumi, company: nttdata, name: tsuzumi 2, layers: [model], conf: 2}
+- {id: takane, company: fujitsu, name: Takane（32B）, layers: [model], conf: 2}
+- {id: plamo, company: pfn, name: PLaMo（3.0 Prime）, layers: [model], conf: 2}
+- {id: jv_model, company: jv_jp_model, name: （開発中。1兆パラメーター級が目標）, layers: [model], conf: 3}
+- {id: crystal, company: sboai, name: Crystal intelligence, layers: [app, si], conf: 2}

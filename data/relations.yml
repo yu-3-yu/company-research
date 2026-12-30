@@ -17,3 +17,8 @@
 - {from: softbank, to: jv_jp_model, type: 設立, note: 中心企業, when: 2026年4月, conf: 2}
 - {from: nec, to: jv_jp_model, type: 設立, note: 中心企業, when: 2026年4月, conf: 2}
 - {from: pfn, to: jv_jp_model, type: 技術連携, note: 連携予定, when: 2026年, conf: 3}
+- {from: ibm, to: redhat, type: 子会社, note: IBM が Red Hat を傘下に持つ, when: 2019年〜, conf: 2}
+- {from: sumitomo, to: scsk, type: 子会社, amount: 100%, note: "TOB（1株5,700円・約8,820億円）が2025年12月に成立し、株式併合を経て完全子会社化。上場廃止の日付は資料により表現が異なる", when: 2025年12月〜2026年3月, conf: 2}
+- {from: oracle, to: openai, type: 計算資源, note: Stargate の主要パートナーと報道, when: 2025〜2026年, conf: 3}
+- {from: redhat, to: nvidia, type: 提携, note: Red Hat AI Factory with NVIDIA（Red Hat Summit 2026で発表）, when: 2026年5月, conf: 1}
+- {from: hitachi, to: google, type: 提携, note: Google Cloud の生成 AI を活用した協業（Google Cloud 公式ブログに記事。時期は未確認）, when: 時期未確認, conf: 3}

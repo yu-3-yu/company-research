@@ -1,85 +1,93 @@
 # 企業マスタ。ここに1件足すと、業界マップ・企業一覧・関係図に自動で反映されます。
-# roles: model=基盤モデル / cloud=クラウド / chip=半導体 / service=日本向けサービス・合弁
+# 役割（層）とサービス名は services.yml から導出される。サービスが無い企業は「親会社・投資家」に入る。
 # page: docs/companies/ 以下のファイル名（ページ未作成なら省略）
 # conf: 1=一次 2=二次 3=未確認（企業情報全体の確度）
 - id: anthropic
   name: Anthropic
   country: 米国
-  roles: [model]
-  services: Claude、Claude Code
   page: anthropic.md
   conf: 2
 - id: openai
   name: OpenAI
   country: 米国
-  roles: [model]
-  services: ChatGPT、GPT、Codex
   page: openai.md
   conf: 2
 - id: google
   name: Google DeepMind（Alphabet）
   country: 米国
-  roles: [model, cloud, chip]
-  services: Gemini、Google Cloud、TPU
   page: google-deepmind.md
   conf: 2
 - id: amazon
   name: Amazon
   country: 米国
-  roles: [cloud, chip]
-  services: AWS、Bedrock、Trainium
   conf: 2
 - id: microsoft
   name: Microsoft
   country: 米国
-  roles: [cloud]
-  services: Azure、Copilot
+  page: microsoft.md
   conf: 2
 - id: nvidia
   name: NVIDIA
   country: 米国
-  roles: [chip]
-  services: GPU
   conf: 2
 - id: softbank
   name: ソフトバンク
   country: 日本
-  roles: [model, service]
-  services: Sarashina
   conf: 2
 - id: nec
   name: NEC
   country: 日本
-  roles: [model]
-  services: cotomi（v3）
   conf: 2
 - id: nttdata
   name: NTTデータ
   country: 日本
-  roles: [model]
-  services: tsuzumi 2
   conf: 2
 - id: fujitsu
   name: 富士通
   country: 日本
-  roles: [model]
-  services: Takane（32B）
   conf: 2
 - id: pfn
   name: Preferred Networks
   country: 日本
-  roles: [model]
-  services: PLaMo（3.0 Prime）
   conf: 2
 - id: jv_jp_model
   name: 日本AI基盤モデル開発（新会社）
   country: 日本
-  roles: [model]
-  services: （開発中。1兆パラメーター級が目標）
   conf: 3
 - id: sboai
   name: SB OAI Japan（ソフトバンクと OpenAI の合弁）
   country: 日本
-  roles: [service]
-  services: Crystal intelligence
+  conf: 2
+- id: oracle
+  name: Oracle
+  country: 米国
+  page: oracle.md
+  conf: 2
+- id: hpe
+  name: HPE（Hewlett Packard Enterprise）
+  country: 米国
+  page: hpe.md
+  conf: 2
+- id: redhat
+  name: Red Hat
+  country: 米国
+  page: redhat.md
+  conf: 2
+- id: ibm
+  name: IBM（Red Hat の親会社）
+  country: 米国
+  conf: 2
+- id: hitachi
+  name: 日立製作所
+  country: 日本
+  page: hitachi.md
+  conf: 2
+- id: scsk
+  name: SCSK
+  country: 日本
+  page: scsk.md
+  conf: 2
+- id: sumitomo
+  name: 住友商事（SCSK の親会社）
+  country: 日本
   conf: 2

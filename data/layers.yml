@@ -1,0 +1,39 @@
+# 層（バリューチェーン）。上から下の順に表示される。
+# group: 大分類 / analyst: 対応しうる第三者（Gartner 等）の市場区分。対応づけは本サイトの見立て。
+- id: app
+  name: アプリ・サービス
+  group: AI・プラットフォーム
+  analyst:
+    - {source: Gartner, market: Enterprise AI Coding Agents（Magic Quadrant）, note: コーディング支援に限る, conf: 3}
+    - {source: Gartner, market: Conversational AI Platforms（Magic Quadrant）, note: 対話型の顧客向けサービスに限る, conf: 3}
+- id: model
+  name: 基盤モデル
+  group: AI・プラットフォーム
+  analyst: []
+- id: platform
+  name: プラットフォーム
+  group: AI・プラットフォーム
+  analyst:
+    - {source: Gartner, market: AI Agent Management Platforms（Magic Quadrant）, note: 初版（2026年）, conf: 3}
+    - {source: Gartner, market: AI Governance Platforms（Magic Quadrant）, note: 2026年6月, conf: 3}
+- id: cloud
+  name: クラウド・データセンター
+  group: インフラ
+  analyst:
+    - {source: Gartner, market: Strategic Cloud Platform Services（Magic Quadrant）, note: 2026年版を確認, conf: 2}
+- id: server
+  name: サーバー・ストレージ機器
+  group: インフラ
+  analyst: []
+- id: chip
+  name: 半導体
+  group: インフラ
+  analyst: []
+- id: si
+  name: 導入・SI
+  group: 導入
+  analyst: []
+- id: holding
+  name: 親会社・投資家
+  group: その他
+  analyst: []

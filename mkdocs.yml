@@ -72,10 +72,17 @@ nav:
   - 業界: 
     - 業界マップ: industry/map.md
     - 比較表: industry/comparison.md
+    - 第三者評価との比較: industry/analyst.md
   - 企業:
     - 企業一覧: companies/index.md
     - Anthropic: companies/anthropic.md
     - OpenAI: companies/openai.md
     - Google DeepMind: companies/google-deepmind.md
+    - Microsoft: companies/microsoft.md
+    - Oracle: companies/oracle.md
+    - HPE: companies/hpe.md
+    - Red Hat: companies/redhat.md
+    - 日立製作所: companies/hitachi.md
+    - SCSK: companies/scsk.md
   - 運用:
     - 新しい企業を追加する: guide.md

@@ -1,6 +1,6 @@
 # 新しい企業を追加する
 
-1. `data/companies.yml` に企業（id・企業名・国・役割・サービス名）を追加し、関係があれば `data/relations.yml` に追記します。業界マップ・企業一覧・関係表は自動で更新されます。
+1. `data/companies.yml` に企業（id・企業名・国）を追加し、提供するサービスを `data/services.yml` に（層を指定して）追加します。関係があれば `data/relations.yml`、第三者評価があれば `data/evaluations.yml` にも追記します。層は `data/layers.yml` で管理します。業界マップ・企業一覧・関係表・第三者評価の表は自動で更新されます。サービスが無い企業は「親会社・投資家」の層に入ります。
 2. `templates/company-template.md` を `docs/companies/<企業名>.md` に複製します。
 3. 各見出しを埋めます。数値には必ず出典と確度バッジ（一次 = `badge-1`、二次 = `badge-2`、未確認 = `badge-3`。例: `<span class="badge badge-2">二次</span>`）を付けます。
 4. `docs/companies/` の企業ページを `companies.yml` の `page:` に登録し、`mkdocs.yml` の `nav` に1行足します。企業一覧・業界マップへの追記は不要です。比較表の項目だけ手で更新します。

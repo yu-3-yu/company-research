@@ -1,6 +1,6 @@
 /* 業界ネットワーク図: hooks/gen.py が埋め込む JSON を Cytoscape.js で描画する */
 (function () {
-  var TYPE_COLOR = { "出資": "#2f55a4", "計算資源": "#2e8b57", "設立": "#8a5fbf", "技術連携": "#b8860b" };
+  var TYPE_COLOR = { "出資": "#2f55a4", "計算資源": "#2e8b57", "設立": "#8a5fbf", "技術連携": "#b8860b", "子会社": "#7a5230", "提携": "#13a3b5" };
   var PALETTE = ["#2f55a4", "#c2603f", "#2e8b57", "#8a5fbf", "#b8860b"];
   var CONF = { 1: "一次", 2: "二次", 3: "未確認" };
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -63,7 +63,7 @@
     });
     data.nodes.forEach(function (n) {
       var d = deg[n.id] || 0;
-      els.push({ data: { id: n.id, label: n.name, kind: "company", parent: "zone:" + n.country, country: n.country, roles: n.roles, services: n.services, href: n.href, color: colorOf(n.country), size: Math.min(26 + d * 6, 58) } });
+      els.push({ data: { id: n.id, label: n.name, kind: "company", parent: "zone:" + n.country, country: n.country, roles: n.roles, primary: n.primary, services: n.services, href: n.href, evals: n.evals, color: colorOf(n.country), size: Math.min(26 + d * 6, 58) } });
     });
     roles.forEach(function (r) {
       els.push({ data: { id: "row:" + r, label: r, kind: "rowlabel" }, selectable: false, grabbable: false });
@@ -80,7 +80,7 @@
         { selector: 'node[kind="company"]', style: { "background-color": "data(color)", label: "data(label)", color: fg, "font-size": 15, "font-weight": 700, "text-valign": "bottom", "text-margin-y": 5, "text-wrap": "wrap", "text-max-width": 130, width: "data(size)", height: "data(size)", "text-background-color": bg, "text-background-opacity": 0.8, "text-background-padding": 2 } },
         { selector: 'node[kind="company"][?href]', style: { "border-width": 4, "border-color": fg } },
         { selector: 'node[kind="zone"]', style: { "background-color": "data(color)", "background-opacity": 0.07, "border-width": 2, "border-style": "dashed", "border-color": "data(color)", "border-opacity": 0.55, shape: "round-rectangle", label: "data(label)", "text-valign": "top", "text-halign": "center", "font-size": 24, "font-weight": 700, color: "data(color)", "text-margin-y": -8, padding: 34, events: "no" } },
-        { selector: 'node[kind="rowlabel"]', style: { width: 1, height: 1, "background-opacity": 0, label: "data(label)", "font-size": 16, color: fg, opacity: 0.8, "text-halign": "left", "text-valign": "center", "text-wrap": "wrap", "text-max-width": 90, events: "no" } },
+        { selector: 'node[kind="rowlabel"]', style: { width: 1, height: 1, "background-opacity": 0, label: "data(label)", "font-size": 15, color: fg, opacity: 0.8, "text-halign": "left", "text-valign": "center", "text-wrap": "wrap", "text-max-width": 90, events: "no" } },
         { selector: "edge", style: { width: 2.5, "line-color": "data(color)", "target-arrow-color": "data(color)", "target-arrow-shape": "triangle", "curve-style": "bezier", label: "data(label)", "font-size": 13, "font-weight": 600, color: fg, "text-rotation": "autorotate", "text-background-color": bg, "text-background-opacity": 0.9, "text-background-padding": 2, "arrow-scale": 1.1 } },
         { selector: "edge[conf = 3]", style: { "line-style": "dashed", opacity: 0.85 } },
         { selector: ".faded", style: { opacity: 0.1 } },
@@ -92,7 +92,7 @@
     function arrange(visible) {
       var cells = {};
       visible.forEach(function (n) {
-        var role = n.data("roles").slice().sort(function (a, b) { return data.roleOrder.indexOf(a) - data.roleOrder.indexOf(b); })[0];
+        var role = n.data("primary");
         (cells[n.data("country") + "|" + role] = cells[n.data("country") + "|" + role] || []).push(n);
       });
       var cs = countries.filter(function (c) { return visible.some(function (n) { return n.data("country") === c; }); });
@@ -158,6 +158,7 @@
       n.ancestors().removeClass("faded");
       var h = "<b>" + esc(d.label) + "</b>（" + esc(d.country) + "）<br>サービス: " + esc(d.services) + "<br>役割: " + esc(d.roles.join("、"));
       if (d.href) h += '<br><a href="' + esc(d.href) + '">企業ページを開く →</a>';
+      if (d.evals && d.evals.length) h += "<br>第三者評価: " + d.evals.map(esc).join(" / ");
       h += "<ul>";
       n.connectedEdges().forEach(function (e) {
         var out = e.source().id() === n.id();
