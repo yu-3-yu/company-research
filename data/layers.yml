@@ -56,12 +56,16 @@
   name: 部材（光ファイバー・電子部品など）
   group: インフラ
   analyst: []
+- id: design
+  name: 半導体の設計ツール（EDA）
+  group: インフラ
+  analyst: []
 - id: chip
   name: 半導体
   group: インフラ
   analyst: []
 - id: equipment
-  name: 半導体の製造装置・材料・設計ツール
+  name: 半導体の製造装置・材料
   group: インフラ
   analyst: []
 - id: si

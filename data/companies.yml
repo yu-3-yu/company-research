@@ -668,406 +668,463 @@
 - id: github
   name: GitHub（Microsoft 傘下）
   country: 米国
-  listing: 非上場（Microsoft の子会社）
+  listing: 非上場（Microsoft の完全子会社。2018年に買収）
+  checked: 2026-12
   tier: 1
-  basis: 開発者向けプラットフォームの代表格。Copilot を提供
-  conf: 3
+  basis: 開発者向けプラットフォームの代表格。Copilot を提供（利用者数などの順位は未確認）
+  conf: 2
 - id: vmware
-  name: VMware（Broadcom 傘下）
+  name: VMware by Broadcom
   country: 米国
-  listing: 非上場（Broadcom の子会社）
+  listing: 非上場（Broadcom の完全子会社。2023年11月に買収完了、NYSE 上場廃止）
+  checked: 2026-12
   tier: 1
-  basis: 仮想化基盤の代表格
-  conf: 3
+  basis: 仮想化基盤の代表格（シェアの数値は未確認）
+  conf: 2
 - id: cloudflare
   name: Cloudflare
   country: 米国
-  listing: NYSE（要確認）
+  listing: 'NYSE: NET'
+  checked: 2026-12
   tier: 1
-  basis: エッジ・CDN の主要事業者
-  conf: 3
+  basis: 'CDN・エッジの最大手級（W3Techs: リバースプロキシ利用サイトの約84%、二次）。Workers AI も提供'
+  conf: 2
 - id: westerndigital
   name: Western Digital
   country: 米国
-  listing: NASDAQ（要確認）
+  listing: 'NASDAQ: WDC'
+  checked: 2026-12
   tier: 2
-  basis: HDD・フラッシュストレージの主要事業者
-  conf: 3
+  basis: HDD 専業（2025年2月にフラッシュ事業を SanDisk として分離）。HDD 主要3社の一角
+  conf: 2
 - id: hitachivantara
   name: Hitachi Vantara（日立の米国子会社）
   country: 米国
-  listing: 非上場（日立の子会社）
+  listing: 非上場（日立の完全子会社。本社は米カリフォルニア州）
+  checked: 2026-12
   tier: 2
   basis: データ基盤・ストレージ。日立の米国法人
-  conf: 3
+  conf: 2
 - id: corning
   name: Corning
   country: 米国
-  listing: NYSE（要確認）
+  listing: 'NYSE: GLW'
+  checked: 2026-12
   tier: 1
-  basis: 光ファイバー・ケーブルの世界的な大手
-  conf: 3
+  basis: 光通信の売上が拡大（2025年 Q4 約17億ドル、前年比+24%）。Meta と最大60億ドルの契約（二次）。世界シェアは未確認
+  conf: 2
 - id: appliedmaterials
   name: Applied Materials
   country: 米国
-  listing: NASDAQ（要確認）
+  listing: 'NASDAQ: AMAT'
+  checked: 2026-12
   tier: 1
-  basis: 半導体製造装置の世界最大級
-  conf: 3
+  basis: 2025年の製造装置売上で世界2位（TechInsights、二次）
+  conf: 2
 - id: lam
   name: Lam Research
   country: 米国
-  listing: NASDAQ（要確認）
+  listing: 'NASDAQ: LRCX'
+  checked: 2026-12
   tier: 1
-  basis: エッチング・成膜装置の大手
-  conf: 3
+  basis: 2025年の製造装置売上で世界3位（TechInsights、二次）
+  conf: 2
 - id: kla
   name: KLA
   country: 米国
-  listing: NASDAQ（要確認）
+  listing: 'NASDAQ: KLAC'
+  checked: 2026-12
   tier: 1
-  basis: 検査・計測装置の大手
-  conf: 3
+  basis: 2025年の製造装置売上で世界5位。検査・計測の最大手（TechInsights、二次）
+  conf: 2
 - id: synopsys
   name: Synopsys
   country: 米国
-  listing: NASDAQ（要確認）
+  listing: 'NASDAQ: SNPS'
+  checked: 2026-12
   tier: 1
-  basis: 半導体設計ツール（EDA）の大手
-  conf: 3
+  basis: EDA は Synopsys・Cadence・Siemens EDA の3社で85%超（二次）
+  conf: 2
 - id: cadence
   name: Cadence Design Systems
   country: 米国
-  listing: NASDAQ（要確認）
+  listing: 'NASDAQ: CDNS'
+  checked: 2026-12
   tier: 1
-  basis: 半導体設計ツール（EDA）の大手
-  conf: 3
+  basis: EDA は Synopsys・Cadence・Siemens EDA の3社で85%超（二次）
+  conf: 2
 - id: sss
   name: ソニーセミコンダクタソリューションズ
   country: 日本
   listing: 非上場（ソニーグループの子会社）
+  checked: 2026-12
   tier: 1
-  basis: イメージセンサーの世界的大手（要検証）
-  conf: 3
+  basis: CMOS イメージセンサーで世界首位（約5割。Yole・日経の二次報道）
+  conf: 2
 - id: nvidiajp
   name: NVIDIA Japan（エヌビディア合同会社）
   country: 日本
-  listing: 非上場（NVIDIA の日本法人）
+  listing: 非上場（NVIDIA の日本法人。法人形態は合同会社）
+  checked: 2026-12
   tier: 2
   basis: 日本でのGPU・AI基盤の提供窓口
   conf: 3
 - id: jasm
   name: JASM（Japan Advanced Semiconductor Manufacturing）
   country: 日本
-  listing: 非上場（TSMC の子会社。親会社は対象外）
-  tier: 1
-  basis: 国内で稼働する先端ロジックの受託製造工場
-  conf: 3
+  listing: 非上場（TSMC 約86.5%・ソニーSSS 約6.0%・デンソー 約5.5%・トヨタ 約2.0%。2024年2月発表）
+  checked: 2026-12
+  tier: 2
+  basis: 国内の半導体受託製造工場（第1工場は 12〜28nm 級。第2工場は2027年末頃の稼働予定）
+  conf: 2
 - id: hitachihightech
   name: 日立ハイテク
   country: 日本
   listing: 非上場（日立の完全子会社）
+  checked: 2026-12
   tier: 2
-  basis: 半導体製造・検査装置（要検証）
+  basis: 検査・計測（CD-SEM など）で首位級と自社資料にあるが未確認
   conf: 3
 - id: hitachisol
   name: 日立ソリューションズ
   country: 日本
   listing: 非上場（日立の子会社）
+  checked: 2026-12
   tier: 2
   basis: 日立グループのSI
-  conf: 3
-- id: necsi
-  name: NECソリューションイノベータ
-  country: 日本
-  listing: 東証プライム（要確認）
-  tier: 2
-  basis: NECグループのSI
   conf: 3
 - id: nihonibm
   name: 日本IBM
   country: 日本
   listing: 非上場（IBM の日本法人）
+  checked: 2026-12
   tier: 2
-  basis: 国内SI・コンサル大手（要検証）
+  basis: IDC Japan の2024年国内ITサービス売上で5位（二次、原典は未確認）
   conf: 3
 - id: docomobiz
   name: NTTドコモビジネス
   country: 日本
-  listing: 非上場（NTT 系）
+  listing: 非上場（NTTドコモの100%子会社）。2025年7月に NTTコミュニケーションズから社名変更
+  checked: 2026-12
   tier: 2
   basis: 法人向けネットワーク・クラウド（要検証）
-  conf: 3
+  conf: 2
 - id: docomo
   name: NTTドコモ
   country: 日本
   listing: 非上場（NTT の完全子会社）
+  checked: 2026-12
   tier: 1
-  basis: 国内最大級の移動体通信事業者（要検証）
-  conf: 3
+  basis: 移動系通信のシェアは33.0%で首位（総務省の情報通信白書、2025年末）
+  conf: 2
 - id: dentsu
   name: 電通総研
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 東証プライム 4812
+  checked: 2026-12
   tier: 2
-  basis: 国内SI・コンサル
-  conf: 3
+  basis: 2025年12月期の連結売上高は約1,649億円（決算短信）
+  conf: 2
 - id: fsoft
   name: 富士ソフト
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 非上場（KKR 傘下。2025年5月に上場廃止）
+  checked: 2026-12
   tier: 2
   basis: 国内SI
-  conf: 3
+  conf: 2
 - id: otsuka
   name: 大塚商会
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 東証プライム 4768
+  checked: 2026-12
   tier: 2
-  basis: 中堅・中小向けIT導入の大手
-  conf: 3
+  basis: 2025年12月期の連結売上高は約1.3兆円（決算短信）
+  conf: 2
 - id: screen
   name: SCREENホールディングス
   country: 日本
   listing: 東証プライム（要確認）
+  checked: 2026-12
   tier: 1
-  basis: 洗浄装置などの大手（要検証）
-  conf: 3
+  basis: 枚葉洗浄装置で世界シェア1位と同社の統合報告書に記載（二次）
+  conf: 2
 - id: ebara
   name: 荏原製作所
   country: 日本
   listing: 東証プライム（要確認）
+  checked: 2026-12
   tier: 2
-  basis: CMP装置などの半導体装置
-  conf: 3
+  basis: CMP 装置で世界2位と同社が公式サイトで説明
+  conf: 2
 - id: canon
   name: キヤノン
   country: 日本
   listing: 東証プライム（要確認）
-  tier: 1
-  basis: 露光装置の主要事業者（要検証）
-  conf: 3
+  checked: 2026-12
+  tier: 2
+  basis: 露光装置は ASML・キヤノン・ニコンの3社が主要。半導体装置は同社の一部の事業（数値シェアは未確認）
+  conf: 2
 - id: nikon
   name: ニコン
   country: 日本
   listing: 東証プライム（要確認）
+  checked: 2026-12
   tier: 2
-  basis: 露光装置の主要事業者
-  conf: 3
+  basis: 露光装置の主要3社の一角（数値シェアは未確認）
+  conf: 2
 - id: kokusai
   name: KOKUSAI ELECTRIC
   country: 日本
   listing: 東証プライム（要確認）
-  tier: 1
-  basis: 成膜装置の大手（要検証）
-  conf: 3
+  checked: 2026-12
+  tier: 2
+  basis: バッチ式の成膜装置の大手（バッチ ALD で約70%との二次情報）
+  conf: 2
 - id: tseimitsu
   name: 東京精密
   country: 日本
   listing: 東証プライム（要確認）
+  checked: 2026-12
   tier: 2
-  basis: ウェーハ検査・ダイシング装置
-  conf: 3
+  basis: ダイシング・グラインダで DISCO と並ぶ主要事業者（数値は未確認）
+  conf: 2
 - id: shinetsu
   name: 信越化学工業
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 東証プライム 4063
+  checked: 2026-12
   tier: 1
-  basis: シリコンウェーハ・フォトレジストの世界的大手（要検証）
-  conf: 3
+  basis: シリコンウェーハで世界首位（約26%）、フォトレジストで世界3位級（日経調査の二次報道）
+  conf: 2
 - id: sumco
   name: SUMCO
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 東証プライム 3436
+  checked: 2026-12
   tier: 1
-  basis: シリコンウェーハの大手（要検証）
-  conf: 3
+  basis: シリコンウェーハで世界2位（約18%、日経調査の二次報道）
+  conf: 2
 - id: jsr
   name: JSR
   country: 日本
-  listing: 非上場（要確認）
+  listing: 非上場（JIC 傘下。2024年に上場廃止）
+  checked: 2026-12
   tier: 2
-  basis: フォトレジスト材料
-  conf: 3
+  basis: フォトレジストで世界2位級（日経調査の二次報道）
+  conf: 2
 - id: tok
   name: 東京応化工業
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 東証プライム 4186
+  checked: 2026-12
   tier: 1
-  basis: フォトレジストの大手（要検証）
-  conf: 3
+  basis: フォトレジストで世界首位（約26%。同社IR資料に基づく二次報道）
+  conf: 2
 - id: resonac
   name: レゾナック
   country: 日本
-  listing: 東証プライム（要確認）
-  tier: 1
-  basis: 半導体後工程材料の大手（要検証）
-  conf: 3
+  listing: 東証プライム 4004
+  checked: 2026-12
+  tier: 2
+  basis: ダイボンディングフィルム等で世界首位級と同社が説明（定量的な根拠は未確認）
+  conf: 2
 - id: ajinomoto
   name: 味の素
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 東証プライム 2802
+  checked: 2026-12
   tier: 1
-  basis: ABF（層間絶縁材）の主要供給元（要検証）
-  conf: 3
+  basis: ABF（層間絶縁フィルム）のシェアは約95%（二次）
+  conf: 2
 - id: ibiden
   name: イビデン
   country: 日本
-  listing: 東証プライム（要確認）
-  tier: 1
-  basis: ICパッケージ基板の大手（要検証）
-  conf: 3
+  listing: 東証プライム 4062
+  checked: 2026-12
+  tier: 2
+  basis: IC パッケージ基板の大手（会社別の順位の根拠は未確認）
+  conf: 2
 - id: murata
   name: 村田製作所
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 東証プライム 6981
+  checked: 2026-12
   tier: 1
-  basis: 積層セラミックコンデンサの世界的大手（要検証）
-  conf: 3
+  basis: MLCC の世界シェア約40%（同社サイト・報道）
+  conf: 2
 - id: tdk
   name: TDK
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 東証プライム 6762
+  checked: 2026-12
   tier: 2
   basis: 電子部品の大手
-  conf: 3
+  conf: 2
 - id: kyocera
   name: 京セラ
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 東証プライム 6971
+  checked: 2026-12
   tier: 2
   basis: 電子部品・半導体関連部材
-  conf: 3
+  conf: 2
 - id: rohm
   name: ローム
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 東証プライム 6963
+  checked: 2026-12
   tier: 2
-  basis: パワー半導体など
-  conf: 3
+  basis: パワー半導体は世界12位・シェア約2.5%（2024年、二次）。SiC に強み
+  conf: 2
 - id: bbtower
   name: ブロードバンドタワー
   country: 日本
-  listing: 東証（要確認）
+  listing: 東証スタンダード 3776
+  checked: 2026-12
   tier: 2
-  basis: 国内のデータセンター事業者
-  conf: 3
+  basis: 国内の独立系データセンター事業者（規模は大手より小さい）
+  conf: 2
 - id: highreso
   name: ハイレゾ
   country: 日本
-  listing: 東証グロース（要確認）
+  listing: 非上場の可能性あり（要確認。2025年に豊田通商への第三者割当増資の記載）
+  checked: 2026-12
   tier: 2
   basis: 国産GPUクラウド
   conf: 3
 - id: freee
   name: freee
   country: 日本
-  listing: 東証グロース（要確認）
+  listing: 東証グロース 4478
+  checked: 2026-12
   tier: 2
   basis: 会計SaaSでAI機能を提供
-  conf: 3
+  conf: 2
 - id: moneyforward
   name: マネーフォワード
   country: 日本
-  listing: 東証グロース（要確認）
+  listing: 東証（プライム/グロースの区分は要確認）3994
+  checked: 2026-12
   tier: 2
-  basis: 会計・経費SaaSでAI機能を提供
-  conf: 3
+  basis: AI Cowork など AI エージェントを提供（2026年）
+  conf: 2
 - id: mercari
   name: メルカリ
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 東証プライム 4385
+  checked: 2026-12
   tier: 2
-  basis: AIアシスタント等を自社サービスに搭載
-  conf: 3
+  basis: 2026年12月に mercari0 を開始（旧「AIアシスト」は2024年に終了）
+  conf: 2
 - id: recruit
   name: リクルートホールディングス
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 東証プライム 6098
+  checked: 2026-12
   tier: 2
-  basis: AI研究所を持ち自社サービスに搭載
-  conf: 3
+  basis: Indeed で AI エージェントを提供し成長要因と説明（2025年12月報道）
+  conf: 2
 - id: brainpad
   name: ブレインパッド
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 東証プライム 3655
+  checked: 2026-12
   tier: 2
   basis: データ活用・AI導入支援
-  conf: 3
+  conf: 2
 - id: headwaters
   name: ヘッドウォータース
   country: 日本
-  listing: 東証グロース（要確認）
+  listing: 東証グロース 4011
+  checked: 2026-12
   tier: 2
   basis: 生成AI導入・開発支援
-  conf: 3
+  conf: 2
 - id: fronteo
   name: FRONTEO
   country: 日本
-  listing: 東証グロース（要確認）
+  listing: 東証グロース 2158
+  checked: 2026-12
   tier: 2
   basis: 自然言語処理AI（独自エンジン）
-  conf: 3
+  conf: 2
 - id: cinnamon
   name: シナモンAI
   country: 日本
-  listing: 非上場（要確認）
+  listing: 非上場
+  checked: 2026-12
   tier: 2
   basis: 文書処理AIを企業向けに提供
-  conf: 3
+  conf: 2
 - id: cybozu
   name: サイボウズ
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 東証プライム 4776
+  checked: 2026-12
   tier: 2
-  basis: 業務アプリでAI機能を提供
-  conf: 3
+  basis: kintone AI を2026年6月に正式提供
+  conf: 2
 - id: nms
   name: 日本マイクロソフト
   country: 日本
   listing: 非上場（Microsoft の日本法人）
+  checked: 2026-12
   tier: 2
   basis: Azure・Copilot の国内提供
-  conf: 3
+  conf: 2
 - id: nora
   name: 日本オラクル
   country: 日本
-  listing: 東証プライム（要確認）
+  listing: 東証スタンダード
+  checked: 2026-12
   tier: 2
   basis: OCI の国内提供
-  conf: 3
+  conf: 2
 - id: awsj
   name: アマゾン ウェブ サービス ジャパン
   country: 日本
   listing: 非上場（AWS の日本法人）
+  checked: 2026-12
   tier: 2
-  basis: AWS の国内提供
-  conf: 3
+  basis: AWS は2023〜2027年に日本へ2兆円を投資と発表
+  conf: 2
 - id: gcj
   name: グーグル・クラウド・ジャパン
   country: 日本
   listing: 非上場（Google の日本法人）
+  checked: 2026-12
   tier: 2
   basis: Google Cloud の国内提供
-  conf: 3
+  conf: 2
 - id: pconnect
   name: パナソニック コネクト
   country: 日本
   listing: 非上場（パナソニック HD の子会社）
+  checked: 2026-12
   tier: 2
   basis: 現場ソリューションにAIを活用
   conf: 3
 - id: fixstars
   name: フィックスターズ
   country: 日本
-  listing: 東証（要確認）
+  listing: 東証プライム 3687
+  checked: 2026-12
   tier: 2
   basis: GPU・AI向けの高速化ソフト
-  conf: 3
+  conf: 2
 - id: denso
-  name: デンソー（JASM への出資者）
+  name: デンソー
+  country: 日本
+  listing: 東証プライム 6902
+  checked: 2026-12
+  tier: 3
+  basis: JASM への出資者（約5.5%）。親会社・投資家の枠
+  conf: 2
+- id: obic
+  name: オービック
   country: 日本
   listing: 東証プライム（要確認）
-  tier: 3
-  basis: JASM への出資者（親会社・投資家の枠）
+  tier: 2
+  basis: 国内の ERP・SI の大手（要検証。NECソリューションイノベータの合併を受けた追加）
   conf: 3

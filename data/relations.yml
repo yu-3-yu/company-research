@@ -35,20 +35,19 @@
 - {"from": "softbank", "to": "sbi", "type": "子会社", "note": "Sarashina の開発主体は子会社の SB Intuitions", "when": "〜2026年", "conf": 2}
 - {"from": "iij", "to": "pfn", "type": "提携", "note": "IIJ・PFN・三菱商事の合弁 PFCI（2025年1月設立、2026年4月に AI 向けクラウドの提供開始）", "when": "2025〜2026年", "conf": 2}
 - {"from": "sony", "to": "sss", "type": "子会社", "note": "親会社と子会社（持分比率は未確認）", "when": "未確認", "conf": 3}
-- {"from": "ntt", "to": "docomo", "type": "子会社", "note": "親会社と子会社（持分比率は未確認）", "when": "未確認", "conf": 3}
-- {"from": "docomo", "to": "docomobiz", "type": "子会社", "note": "NTTドコモビジネスの帰属（ドコモ傘下）は要確認", "when": "未確認", "conf": 3}
+- {"from": "ntt", "to": "docomo", "type": "子会社", "note": "完全子会社（100%）。2020年に完全子会社化", "when": "2020年", "conf": 2, "amount": "100%"}
+- {"from": "docomo", "to": "docomobiz", "type": "子会社", "note": "NTTドコモの100%子会社", "when": "未確認", "conf": 2, "amount": "100%"}
 - {"from": "hitachi", "to": "hitachihightech", "type": "子会社", "note": "親会社と子会社（持分比率は未確認）", "when": "未確認", "conf": 3}
 - {"from": "hitachi", "to": "hitachisol", "type": "子会社", "note": "親会社と子会社（持分比率は未確認）", "when": "未確認", "conf": 3}
-- {"from": "hitachi", "to": "hitachivantara", "type": "子会社", "note": "親会社と子会社（持分比率は未確認）", "when": "未確認", "conf": 3}
-- {"from": "nec", "to": "necsi", "type": "子会社", "note": "親会社と子会社（持分比率は未確認）", "when": "未確認", "conf": 3}
+- {"from": "hitachi", "to": "hitachivantara", "type": "子会社", "note": "完全子会社（100%）", "when": "未確認", "conf": 2, "amount": "100%"}
 - {"from": "ibm", "to": "nihonibm", "type": "子会社", "note": "親会社と子会社（持分比率は未確認）", "when": "未確認", "conf": 3}
-- {"from": "microsoft", "to": "github", "type": "子会社", "note": "親会社と子会社（持分比率は未確認）", "when": "未確認", "conf": 3}
+- {"from": "microsoft", "to": "github", "type": "子会社", "note": "完全子会社（100%）。2018年に買収", "when": "未確認", "conf": 2, "amount": "100%"}
 - {"from": "microsoft", "to": "nms", "type": "子会社", "note": "日本法人", "when": "未確認", "conf": 3}
-- {"from": "broadcom", "to": "vmware", "type": "子会社", "note": "親会社と子会社（持分比率は未確認）", "when": "未確認", "conf": 3}
-- {"from": "oracle", "to": "nora", "type": "子会社", "note": "日本法人（東証上場。オラクル本社が過半を保有と見られるが要確認）", "when": "未確認", "conf": 3}
+- {"from": "broadcom", "to": "vmware", "type": "子会社", "note": "完全子会社（100%）。2023年11月に買収完了", "when": "2023年11月", "conf": 2, "amount": "100%"}
+- {"from": "oracle", "to": "nora", "type": "子会社", "note": "米 Oracle 側が約74%を保有（2026年5月末、二次）", "when": "未確認", "conf": 2, "amount": "約74%"}
 - {"from": "amazon", "to": "awsj", "type": "子会社", "note": "日本法人", "when": "未確認", "conf": 3}
 - {"from": "google", "to": "gcj", "type": "子会社", "note": "日本法人", "when": "未確認", "conf": 3}
 - {"from": "nvidia", "to": "nvidiajp", "type": "子会社", "note": "日本法人", "when": "未確認", "conf": 3}
 - {"from": "panasonic", "to": "pconnect", "type": "子会社", "note": "親会社と子会社（持分比率は未確認）", "when": "未確認", "conf": 3}
-- {"from": "sss", "to": "jasm", "type": "出資", "note": "JASM への出資者として報じられている（持分は未確認）", "when": "未確認", "conf": 3}
-- {"from": "denso", "to": "jasm", "type": "出資", "note": "JASM への出資者として報じられている（持分は未確認）", "when": "未確認", "conf": 3}
+- {"from": "sss", "to": "jasm", "type": "出資", "note": "JASM への出資（2024年2月発表）", "when": "2024年2月", "conf": 2, "amount": "約6.0%"}
+- {"from": "denso", "to": "jasm", "type": "出資", "note": "JASM への出資（2024年2月発表。当初の10%超から希薄化）", "when": "2024年2月", "conf": 2, "amount": "約5.5%"}
