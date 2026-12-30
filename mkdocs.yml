@@ -37,6 +37,10 @@ hooks:
 watch:
   - data
 
+extra_javascript:
+  - javascripts/cytoscape.min.js
+  - javascripts/network.js
+
 extra_css:
   - stylesheets/extra.css
 

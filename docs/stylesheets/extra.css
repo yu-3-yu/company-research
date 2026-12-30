@@ -59,3 +59,11 @@
 @media screen and (max-width: 44.9375em) {
   .md-typeset__table { display: block; }
 }
+
+/* 業界ネットワーク図 */
+.net-wrap { border: 1px solid var(--md-default-fg-color--lightest); border-radius: 8px; padding: .6rem; margin: 1rem 0; }
+.net-controls { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: .72rem; margin-bottom: .5rem; }
+.net-group label { margin-right: .7rem; cursor: pointer; }
+.net-canvas { height: 560px; background: var(--md-default-bg-color); border-radius: 6px; }
+.net-info { font-size: .72rem; margin-top: .5rem; min-height: 3em; }
+.net-info ul { margin: .3rem 0 0 1.2rem; }

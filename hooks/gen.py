@@ -5,10 +5,13 @@ Markdown 内のトークンをビルド時に置換する:
   %%COMPANY_TABLE%%  企業・サービス一覧（国別）
   %%COMPANY_INDEX%%  企業一覧（ページ有無つき）
   %%RELATIONS%%      関係表（全体）
+  %%NETWORK%%        全体ネットワーク図（Cytoscape.js。国・役割で絞り込み可）
   %%LOCALMAP:<id>%%  その企業の周辺関係図（Mermaid）と関係表
 """
 import os
+import json
 import posixpath
+import re
 import yaml
 
 ROLES = {"model": "基盤モデル", "cloud": "クラウド", "chip": "半導体", "service": "日本向けサービス・合弁"}
@@ -110,6 +113,22 @@ def _local(d, cid, page):
     return "\n".join(out) + "\n\n" + _rel_rows(d, rels, page)
 
 
+def _network(d, page):
+    here = page.url.rstrip("/") or "."
+    nodes = []
+    for c in d["companies"]:
+        href = posixpath.relpath("companies/" + c["page"][:-3], here) + "/" if c.get("page") else None
+        nodes.append({"id": c["id"], "name": c["name"].split("（")[0], "country": c["country"],
+                      "roles": [ROLES[r] for r in c["roles"]], "services": c["services"], "href": href})
+    edges = [{"source": r["from"], "target": r["to"], "type": r["type"], "note": r["note"],
+              "when": r["when"], "conf": r["conf"]} for r in d["relations"]]
+    payload = json.dumps({"nodes": nodes, "edges": edges, "roleOrder": list(ROLES.values())}, ensure_ascii=False).replace("<", "\\u003c")
+    return ('<div class="net-wrap" id="net-wrap"><div class="net-controls"></div><div class="net-canvas"></div>'
+            '<div class="net-info">ノードをクリックすると詳細が表示されます。</div>'
+            f'<script type="application/json" id="net-data">{payload}</script>'
+            '<noscript>JavaScript が無効のため図を表示できません。下の表をご覧ください。</noscript></div>')
+
+
 def on_page_markdown(markdown, page, config, files):
     if "%%" not in markdown:
         return markdown
@@ -117,6 +136,6 @@ def on_page_markdown(markdown, page, config, files):
     markdown = markdown.replace("%%MATRIX%%", _matrix(d, page))
     markdown = markdown.replace("%%COMPANY_TABLE%%", _company_table(d, page))
     markdown = markdown.replace("%%COMPANY_INDEX%%", _company_index(d, page))
+    markdown = markdown.replace("%%NETWORK%%", _network(d, page))
     markdown = markdown.replace("%%RELATIONS%%", _rel_rows(d, d["relations"], page))
-    import re
     return re.sub(r"%%LOCALMAP:([a-z0-9_]+)%%", lambda m: _local(d, m.group(1), page), markdown)
