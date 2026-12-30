@@ -422,6 +422,12 @@ def _industry_net(d, page):
             '<noscript>JavaScript が無効のため図を表示できません。下の表をご覧ください。</noscript></div>')
 
 
+def _counts(d, page):
+    us = sum(1 for c in d["companies"] if c["country"] == "米国")
+    jp = sum(1 for c in d["companies"] if c["country"] == "日本")
+    return f"米国 **{us}社**・日本 **{jp}社**（計 {us + jp} 社）"
+
+
 def _facts(d, page):
     rows = ["| テーマ | 内容 | 出典 | 確度 | 時点 |", "|---|---|---|---|---|"]
     for f in d["facts"]:
@@ -508,7 +514,7 @@ def on_page_markdown(markdown, page, config, files):
     for token, fn in (("%%NETWORK%%", _network), ("%%MATRIX%%", _matrix), ("%%COMPANY_TABLE%%", _company_table),
                       ("%%COMPANY_INDEX%%", _company_index), ("%%SERVICES%%", _services),
                       ("%%EVAL_MATRIX%%", _eval_matrix), ("%%EVALS%%", _evals), ("%%LAYER_MAP%%", _layer_map),
-                      ("%%KPI%%", _kpi), ("%%FACTS%%", _facts), ("%%STACK%%", _stack), ("%%ADOPTERS%%", _adopters),
+                      ("%%KPI%%", _kpi), ("%%COUNTS%%", _counts), ("%%FACTS%%", _facts), ("%%STACK%%", _stack), ("%%ADOPTERS%%", _adopters),
                       ("%%ADOPT_MATRIX%%", _adopt_matrix), ("%%FACT_CARDS%%", _fact_cards), ("%%ADOPT_SUMMARY%%", _adopt_summary), ("%%INDUSTRY_NET%%", _industry_net), ("%%SELECTION_SUMMARY%%", _selection_summary), ("%%SELECTION_LIST%%", _selection_list), ("%%EXCLUDED%%", _excluded)):
         if token in markdown:
             markdown = markdown.replace(token, fn(d, page))

@@ -49,8 +49,8 @@
 - {"id": "bcm_asic", "company": "broadcom", "name": "カスタム AI アクセラレータ・ネットワーク半導体", "layers": ["chip"], "conf": 3}
 - {"id": "snapdragon", "company": "qualcomm", "name": "Snapdragon・AI 推論向け半導体", "layers": ["chip"], "conf": 3}
 - {"id": "hbm", "company": "micron", "name": "HBM（広帯域メモリ）", "layers": ["chip"], "conf": 3}
-- {"id": "arista_s", "company": "arista", "name": "データセンター向けネットワーク機器", "layers": ["server"], "conf": 3}
-- {"id": "cisco_s", "company": "cisco", "name": "ネットワーク機器・AI インフラ", "layers": ["server"], "conf": 3}
+- {"id": "arista_s", "company": "arista", "name": "データセンター向けネットワーク機器", "layers": ["network", "server"], "conf": 3}
+- {"id": "cisco_s", "company": "cisco", "name": "ネットワーク機器・AI インフラ", "layers": ["network", "server"], "conf": 3}
 - {"id": "poweredge", "company": "dell", "name": "PowerEdge（AI サーバー）", "layers": ["server"], "conf": 3}
 - {"id": "smc", "company": "supermicro", "name": "AI サーバー", "layers": ["server"], "conf": 3}
 - {"id": "netapp_s", "company": "netapp", "name": "ストレージ", "layers": ["server"], "conf": 3}
@@ -123,8 +123,8 @@
 - {"id": "hht_s", "company": "hitachihightech", "name": "半導体製造・検査装置", "layers": ["equipment"], "conf": 3}
 - {"id": "hsol_s", "company": "hitachisol", "name": "SI・クラウド導入", "layers": ["si"], "conf": 3}
 - {"id": "nibm_s", "company": "nihonibm", "name": "コンサル・SI・watsonx導入", "layers": ["si"], "conf": 3}
-- {"id": "docomobiz_s", "company": "docomobiz", "name": "法人向けネットワーク・クラウド", "layers": ["cloud"], "conf": 3}
-- {"id": "docomo_s", "company": "docomo", "name": "モバイル通信・AIサービス", "layers": ["app"], "conf": 3}
+- {"id": "docomobiz_s", "company": "docomobiz", "name": "法人向けネットワーク・クラウド", "layers": ["carrier", "cloud"], "conf": 3}
+- {"id": "docomo_s", "company": "docomo", "name": "モバイル通信・AIサービス", "layers": ["carrier", "app"], "conf": 3}
 - {"id": "dentsu_s", "company": "dentsu", "name": "SI・コンサル", "layers": ["si"], "conf": 3}
 - {"id": "fsoft_s", "company": "fsoft", "name": "SI・組込みソフト", "layers": ["si"], "conf": 3}
 - {"id": "otsuka_s", "company": "otsuka", "name": "IT機器販売・導入支援", "layers": ["si"], "conf": 3}
@@ -164,3 +164,73 @@
 - {"id": "fixstars_s", "company": "fixstars", "name": "GPU高速化・AI基盤ソフト", "layers": ["platform"], "conf": 3}
 - {"id": "github_s", "company": "github", "name": "GitHub", "layers": ["platform"], "conf": 3}
 - {"id": "obic_s", "company": "obic", "name": "ERP・SI", "layers": ["si"], "conf": 3}
+
+# --- 追加層（業務ソフト・DB/OS・セキュリティ・通信キャリア・ネットワーク機器）---
+- {"id": "oracle_db", "company": "oracle", "name": "Oracle Database", "layers": ["datasw"], "conf": 2}
+- {"id": "sqlserver", "company": "microsoft", "name": "SQL Server・Windows Server", "layers": ["datasw"], "conf": 2}
+- {"id": "defender", "company": "microsoft", "name": "Microsoft Defender・Sentinel", "layers": ["security"], "conf": 2}
+- {"id": "db2", "company": "ibm", "name": "Db2・IBM MQ・Confluent・HashiCorp（IBM傘下）", "layers": ["datasw"], "conf": 2}
+- {"id": "splunk", "company": "cisco", "name": "Splunk（Cisco傘下。ログ分析・SIEM・オブザーバビリティ）", "layers": ["datasw"], "conf": 2}
+- {"id": "talos", "company": "cisco", "name": "Cisco セキュリティ（Talos・Secure Access）", "layers": ["security"], "conf": 3}
+- {"id": "cf_sec", "company": "cloudflare", "name": "Cloudflare セキュリティ（WAF・Zero Trust）", "layers": ["security"], "conf": 3}
+- {"id": "hpe_net", "company": "hpe", "name": "HPE Networking（Aruba＋Juniper。2025年7月に Juniper 買収完了）", "layers": ["network"], "conf": 2}
+- {"id": "nec_net", "company": "nec", "name": "IP8800 シリーズ（ルーター・スイッチ）", "layers": ["network"], "conf": 2}
+- {"id": "fujitsu_1f", "company": "fujitsu", "name": "1Finity（光伝送・O-RAN。2025年7月に分社）", "layers": ["network"], "conf": 2}
+- {"id": "ntt_carrier", "company": "ntt", "name": "NTT 東西・ドコモなどの固定・移動通信", "layers": ["carrier"], "conf": 2}
+- {"id": "kddi_au", "company": "kddi", "name": "au・UQ mobile・povo", "layers": ["carrier"], "conf": 2}
+- {"id": "sb_mobile", "company": "softbank", "name": "ソフトバンク・Y!mobile・LINEMO", "layers": ["carrier"], "conf": 2}
+- {"id": "rakuten_mobile", "company": "rakuten", "name": "楽天モバイル", "layers": ["carrier"], "conf": 2}
+- {"id": "vmware_db", "company": "vmware", "name": "VMware（Broadcom 傘下）の仮想化基盤", "layers": ["datasw"], "conf": 3}
+- {"id": "workday_hcm", "company": "workday", "name": "Workday HCM・Financial Management", "layers": ["bizsw"], "conf": 1}
+- {"id": "quickbooks", "company": "intuit", "name": "QuickBooks・TurboTax・Mailchimp", "layers": ["bizsw"], "conf": 2}
+- {"id": "hubspot_crm", "company": "hubspot", "name": "HubSpot Customer Platform", "layers": ["bizsw"], "conf": 2}
+- {"id": "autocad", "company": "autodesk", "name": "AutoCAD・Revit・Fusion", "layers": ["bizsw"], "conf": 1}
+- {"id": "veeva_vault", "company": "veeva", "name": "Veeva Vault・Veeva CRM", "layers": ["bizsw"], "conf": 1}
+- {"id": "adp_workforce", "company": "adp", "name": "ADP Workforce Now・Payroll", "layers": ["bizsw"], "conf": 2}
+- {"id": "yayoi_kaikei", "company": "yayoi", "name": "弥生会計 Next・弥生シリーズ", "layers": ["bizsw"], "conf": 1}
+- {"id": "whi_company", "company": "whi", "name": "COMPANY（統合人事システム）", "layers": ["bizsw"], "conf": 2}
+- {"id": "mjs_erp", "company": "mjs", "name": "MJSLINK DX・ACELINK NX-Pro（ERP）", "layers": ["bizsw"], "conf": 1}
+- {"id": "tkc_fx", "company": "tkc", "name": "TKC FXシリーズ・TKC PCX", "layers": ["bizsw"], "conf": 2}
+- {"id": "rakuraku", "company": "rakus", "name": "楽楽精算・楽楽明細・メールディーラー", "layers": ["bizsw"], "conf": 1}
+- {"id": "bugyo", "company": "obc", "name": "奉行クラウド・奉行V ERPクラウド", "layers": ["bizsw"], "conf": 2}
+- {"id": "smarthr_main", "company": "smarthr", "name": "SmartHR", "layers": ["bizsw"], "conf": 2}
+- {"id": "pca_kaikei", "company": "pca", "name": "PCA会計・PCA販売管理", "layers": ["bizsw"], "conf": 1}
+- {"id": "jobcan", "company": "donuts", "name": "ジョブカン勤怠管理・経費精算・労務HR", "layers": ["bizsw"], "conf": 2}
+- {"id": "falcon", "company": "crowdstrike", "name": "Falcon Platform（EDR/XDR）", "layers": ["security"], "conf": 2}
+- {"id": "strata", "company": "paloalto", "name": "Strata・Prisma・Cortex・CyberArk", "layers": ["security"], "conf": 2}
+- {"id": "fortigate", "company": "fortinet", "name": "FortiGate・FortiSASE・FortiSIEM", "layers": ["security"], "conf": 2}
+- {"id": "zte", "company": "zscaler", "name": "Zero Trust Exchange（SSE/ZTNA）", "layers": ["security"], "conf": 2}
+- {"id": "oktaidp", "company": "okta", "name": "Okta Workforce Identity・Auth0", "layers": ["security"], "conf": 2}
+- {"id": "singularity", "company": "sentinelone", "name": "Singularity Platform（EDR/XDR）", "layers": ["security"], "conf": 2}
+- {"id": "ppemail", "company": "proofpoint", "name": "Proofpoint Email Protection・Hornetsecurity", "layers": ["security"], "conf": 2}
+- {"id": "tenableone", "company": "tenable", "name": "Tenable One・Nessus", "layers": ["security"], "conf": 2}
+- {"id": "visionone", "company": "trendmicro", "name": "Trend Vision One・個人向け製品", "layers": ["security"], "conf": 2}
+- {"id": "jsoc", "company": "lac", "name": "JSOC（マネージドセキュリティ）", "layers": ["security"], "conf": 3}
+- {"id": "nrisec", "company": "nrisecure", "name": "セキュリティコンサルティング・診断・MSS", "layers": ["security"], "conf": 2}
+- {"id": "ifilter", "company": "digitalarts", "name": "i-FILTER・Z-FILTER", "layers": ["security"], "conf": 2}
+- {"id": "shadowd", "company": "cscloud", "name": "攻撃遮断くん・WafCharm", "layers": ["security"], "conf": 2}
+- {"id": "yarai", "company": "ffri", "name": "FFR yarai", "layers": ["security"], "conf": 2}
+- {"id": "netdeshindan", "company": "gmoierae", "name": "ネットde診断（ASM）・脆弱性診断", "layers": ["security"], "conf": 2}
+- {"id": "nttmdr", "company": "nttsecurity", "name": "MDR・マネージドセキュリティサービス", "layers": ["security"], "conf": 2}
+- {"id": "wavelogic", "company": "ciena", "name": "WaveLogic・6500 光伝送", "layers": ["network"], "conf": 2}
+- {"id": "extremeone", "company": "extreme", "name": "Extreme Platform ONE", "layers": ["network"], "conf": 2}
+- {"id": "unifi", "company": "ubiquiti", "name": "UniFi・airMAX", "layers": ["network"], "conf": 2}
+- {"id": "rtx", "company": "yamaha", "name": "RTX ルーター・SWX・WLX", "layers": ["network"], "conf": 2}
+- {"id": "amf", "company": "alliedtelesis", "name": "CentreCOM スイッチ・AMF", "layers": ["network"], "conf": 2}
+- {"id": "vz_wireless", "company": "verizon", "name": "Verizon Wireless・Fios・Frontier", "layers": ["carrier"], "conf": 2}
+- {"id": "att_fiber", "company": "att", "name": "AT&T Fiber・Wireless", "layers": ["carrier"], "conf": 2}
+- {"id": "tmo_5g", "company": "tmobile", "name": "T-Mobile 5G・Home Internet", "layers": ["carrier"], "conf": 2}
+- {"id": "xfinity", "company": "comcast", "name": "Xfinity ブロードバンド・Mobile", "layers": ["carrier"], "conf": 2}
+- {"id": "lumen_pcf", "company": "lumen", "name": "Private Connectivity Fabric・NaaS", "layers": ["carrier"], "conf": 2}
+- {"id": "mongodb_atlas", "company": "mongodb", "name": "MongoDB Atlas・Enterprise Advanced", "layers": ["datasw"], "conf": 2}
+- {"id": "datadog_platform", "company": "datadog", "name": "Datadog Observability Platform", "layers": ["datasw"], "conf": 1}
+- {"id": "dynatrace_platform", "company": "dynatrace", "name": "Dynatrace Platform", "layers": ["datasw"], "conf": 1}
+- {"id": "elasticsearch", "company": "elastic", "name": "Elasticsearch・Elastic Cloud・Observability", "layers": ["datasw"], "conf": 1}
+- {"id": "teradata_vantage", "company": "teradata", "name": "Teradata VantageCloud", "layers": ["datasw"], "conf": 1}
+- {"id": "grafana_cloud", "company": "grafanalabs", "name": "Grafana Cloud", "layers": ["datasw"], "conf": 2}
+- {"id": "miracle_linux", "company": "cybertrust", "name": "MIRACLE LINUX・EMLinux", "layers": ["datasw"], "conf": 2}
+- {"id": "asteria_warp", "company": "asteria", "name": "ASTERIA Warp", "layers": ["datasw"], "conf": 2}
+- {"id": "lifekeeper", "company": "sios", "name": "LifeKeeper・DataKeeper", "layers": ["datasw"], "conf": 2}
+- {"id": "unirita_mw", "company": "uniritta", "name": "ユニリタ ミドルウェア製品群", "layers": ["datasw"], "conf": 3}
+- {"id": "ashisuto_resale", "company": "ashisuto", "name": "DB・運用管理パッケージの販売・サポート", "layers": ["datasw"], "conf": 2}
+- {"id": "nttdata_linux_support", "company": "nttdata_intellilink", "name": "Oracle Linux/RHEL 一次保守・Prossione Virtualization 支援", "layers": ["datasw"], "conf": 2}

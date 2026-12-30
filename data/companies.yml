@@ -1128,3 +1128,457 @@
   tier: 2
   basis: 国内の ERP・SI の大手（要検証。NECソリューションイノベータの合併を受けた追加）
   conf: 3
+- id: workday
+  name: Workday
+  country: 米国
+  listing: 'NASDAQ: WDAY'
+  checked: 2026-12
+  tier: 1
+  basis: クラウド型人事・財務ERPの代表格。FY2026売上約95.5億ドル（決算発表）
+  conf: 1
+- id: intuit
+  name: Intuit
+  country: 米国
+  listing: 'NASDAQ: INTU'
+  checked: 2026-12
+  tier: 1
+  basis: 中小企業向け会計（QuickBooks）と税務（TurboTax）の最大手
+  conf: 2
+  note: 本社所在地・売上総額は未確認
+- id: hubspot
+  name: HubSpot
+  country: 米国
+  listing: 'NYSE: HUBS'
+  checked: 2026-12
+  tier: 1
+  basis: 中小企業向けCRM・マーケティングSaaSの代表格。顧客30.6万社（2026年6月末）
+  conf: 2
+  note: CRM寄りで Salesforce と競合
+- id: autodesk
+  name: Autodesk
+  country: 米国
+  listing: 'NASDAQ: ADSK'
+  checked: 2026-12
+  tier: 1
+  basis: 建築・製造向け設計ソフト（CAD/BIM）の世界大手。FY2026売上72.1億ドル
+  conf: 1
+  note: 設計ソフトのため、業務ソフト層への配置は暫定
+- id: veeva
+  name: Veeva Systems
+  country: 米国
+  listing: 'NYSE: VEEV'
+  checked: 2026-12
+  tier: 1
+  basis: ライフサイエンス特化クラウド（業種別SaaS）の最大手。FY2026売上31.95億ドル
+  conf: 1
+- id: adp
+  name: ADP（Automatic Data Processing）
+  country: 米国
+  listing: 'NASDAQ: ADP'
+  checked: 2026-12
+  tier: 1
+  basis: 給与・人事アウトソーシングと人事ソフトの世界最大手
+  conf: 2
+  note: FY2026通期売上は未確認
+- id: yayoi
+  name: 弥生
+  country: 日本
+  listing: 非上場（KKRグループ傘下。上場有無は未確認）
+  checked: 2026-12
+  tier: 1
+  basis: 個人事業主向けクラウド会計の事業者別シェア54.0%で11年連続首位（MM総研、2026年3月末）
+  conf: 1
+- id: whi
+  name: Works Human Intelligence（WHI）
+  country: 日本
+  listing: 非上場（ベインキャピタル・GIC出資。上場有無は未確認）
+  checked: 2026-12
+  tier: 1
+  basis: 人事・給与ERP市場で6年連続シェア1位（ITR、2019〜2024年度）
+  conf: 2
+- id: mjs
+  name: ミロク情報サービス（MJS）
+  country: 日本
+  listing: 東証プライム 9928
+  checked: 2026-12
+  tier: 2
+  basis: 会計事務所・中堅中小企業向けERPの大手。2026年3月期売上489億円
+  conf: 1
+  note: 製品名は一般知識で未確認
+- id: tkc
+  name: TKC
+  country: 日本
+  listing: 東証プライム 9746
+  checked: 2026-12
+  tier: 1
+  basis: 税理士・会計事務所向け会計システムと自治体向け情報サービスの大手
+  conf: 2
+  note: 売上は決算短信で未確認。製品名は一般知識で未確認
+- id: rakus
+  name: ラクス
+  country: 日本
+  listing: 東証プライム 3923
+  checked: 2026-12
+  tier: 1
+  basis: 経費精算「楽楽精算」など中小・中堅向けバックオフィスSaaSの大手。2026年3月期売上603億円
+  conf: 1
+  note: IT人材事業の譲渡を決定。サービス名は一般知識で未確認
+- id: obc
+  name: オービックビジネスコンサルタント（OBC）
+  country: 日本
+  listing: 東証プライム 4733
+  checked: 2026-12
+  tier: 1
+  basis: 「奉行シリーズ」で中堅中小の基幹・会計・人事ソフトを展開。累計導入86万（2026年8月末）
+  conf: 2
+  note: 既存の「オービック」（obic）とは別会社。導入数は出典間で年次が異なり要確認
+- id: smarthr
+  name: SmartHR
+  country: 日本
+  listing: 非上場（未確認）
+  checked: 2026-12
+  tier: 1
+  basis: 労務管理クラウドで7年連続シェア1位（デロイトトーマツミック経済研究所）。月次ARR 300億円（2026年7月）
+  conf: 2
+- id: pca
+  name: ピー・シー・エー（PCA）
+  country: 日本
+  listing: 東証プライム 9629
+  checked: 2026-12
+  tier: 2
+  basis: 会計・販売管理など中小企業向けパッケージソフトの老舗。2026年3月期売上173億円
+  conf: 1
+  note: 製品名は一般知識で未確認
+- id: donuts
+  name: DONUTS（ジョブカン）
+  country: 日本
+  listing: 非上場（未確認）
+  checked: 2026-12
+  tier: 2
+  basis: ジョブカンシリーズの累計導入30万社超（2025年12月末）
+  conf: 2
+  note: ITトレンドのランキングは資料請求数ベースでシェアではない
+- id: crowdstrike
+  name: CrowdStrike
+  country: 米国
+  listing: 'NASDAQ: CRWD'
+  checked: 2026-12
+  tier: 1
+  basis: クラウド型EDR/XDRの代表格。2026年10月期Q3のARR 62.6億ドル
+  conf: 2
+- id: paloalto
+  name: Palo Alto Networks
+  country: 米国
+  listing: 'NASDAQ: PANW'
+  checked: 2026-12
+  tier: 1
+  basis: ネットワークセキュリティ・SASE・SOC の総合最大手。CyberArk 買収を完了
+  conf: 2
+  note: CyberArk 買収完了は決算説明の要約で確認
+- id: fortinet
+  name: Fortinet
+  country: 米国
+  listing: 'NASDAQ: FTNT'
+  checked: 2026-12
+  tier: 1
+  basis: FortiGate を軸にしたファイアウォール最大手。2026年Q3売上20.8億ドル
+  conf: 2
+  note: Gartner 位置・シェア55%は自社発表
+- id: zscaler
+  name: Zscaler
+  country: 米国
+  listing: 'NASDAQ: ZS'
+  checked: 2026-12
+  tier: 1
+  basis: SSE/ゼロトラストの代表格。FY2026 ARR 約37.7億ドル
+  conf: 2
+  note: Gartner 位置は自社発表
+- id: okta
+  name: Okta
+  country: 米国
+  listing: 'NASDAQ: OKTA'
+  checked: 2026-12
+  tier: 1
+  basis: クラウド型ID管理（IDaaS）の最大手
+  conf: 2
+  note: Gartner 位置は自社発表
+- id: sentinelone
+  name: SentinelOne
+  country: 米国
+  listing: 'NYSE: S'
+  checked: 2026-12
+  tier: 2
+  basis: EDR/XDR の有力。FY2026売上+20%
+  conf: 2
+  note: 上場先は既知情報
+- id: proofpoint
+  name: Proofpoint
+  country: 米国
+  listing: 非上場（Thoma Bravo 傘下）
+  checked: 2026-12
+  tier: 1
+  basis: メール・ヒューマンリスク対策の大手。2021年に約123億ドルで買収
+  conf: 2
+  note: 分野内の位置づけは編集判断
+- id: tenable
+  name: Tenable
+  country: 米国
+  listing: 'NASDAQ: TENB'
+  checked: 2026-12
+  tier: 2
+  basis: 脆弱性管理・エクスポージャー管理の大手
+  conf: 2
+  note: シェア8年連続1位は自社発表（IDC）
+- id: trendmicro
+  name: トレンドマイクロ
+  country: 日本
+  listing: 東証 4704
+  checked: 2026-12
+  tier: 1
+  basis: 日本発のグローバルセキュリティ大手。2025年12月期売上2,760億円
+  conf: 2
+  note: 市場区分と最新の製品表記は要確認
+- id: lac
+  name: ラック
+  country: 日本
+  listing: 東証（未確認）
+  checked: 2026-12
+  tier: 1
+  basis: 国内SOC/MSS の草分けで JSOC を運営
+  conf: 3
+  note: 上場情報は未確認（記載が割れている）。公開前に JPX で要確認
+- id: nrisecure
+  name: NRIセキュアテクノロジーズ
+  country: 日本
+  listing: 非上場（NRIの子会社）
+  checked: 2026-12
+  tier: 1
+  basis: NRIグループのセキュリティ専門会社（診断・コンサル・マネージドSOC）
+  conf: 2
+  note: 分野内の位置づけは規模と知名度による編集判断
+- id: digitalarts
+  name: デジタルアーツ
+  country: 日本
+  listing: 東証プライム 2326
+  checked: 2026-12
+  tier: 2
+  basis: Webフィルタリング「i-FILTER」の国内大手
+  conf: 2
+- id: cscloud
+  name: サイバーセキュリティクラウド
+  country: 日本
+  listing: 東証グロース 4493
+  checked: 2026-12
+  tier: 2
+  basis: 国内WAF運用監視サービスで2年連続売上金額シェア1位（ITR、自社発表）
+  conf: 2
+  note: サービス名は一般知識
+- id: ffri
+  name: FFRIセキュリティ
+  country: 日本
+  listing: 東証グロース 3692
+  checked: 2026-12
+  tier: 2
+  basis: 国産エンドポイント対策（FFR yarai）。2026年3月期売上43.5億円
+  conf: 2
+  note: 製品名は一般知識
+- id: gmoierae
+  name: GMOサイバーセキュリティ byイエラエ
+  country: 日本
+  listing: 非上場（GMOインターネットグループ傘下）
+  checked: 2026-12
+  tier: 2
+  basis: 脆弱性診断・ペネトレーションテスト・ASM の有力
+  conf: 2
+- id: nttsecurity
+  name: NTTセキュリティ・ジャパン
+  country: 日本
+  listing: 非上場（NTTグループ）
+  checked: 2026-12
+  tier: 2
+  basis: NTTグループのSOC/MDR事業
+  conf: 2
+  note: 社名と体制は再編の可能性あり
+- id: ciena
+  name: Ciena
+  country: 米国
+  listing: 'NYSE: CIEN'
+  checked: 2026-12
+  tier: 1
+  basis: 光伝送（WDM・コヒーレント）の世界的リーダー。FY2026売上64.7億ドル（+36%）
+  conf: 2
+- id: extreme
+  name: Extreme Networks
+  country: 米国
+  listing: 'NASDAQ: EXTR'
+  checked: 2026-12
+  tier: 2
+  basis: 企業向けキャンパス・無線LAN・スイッチとクラウド管理。FY2026売上12.84億ドル
+  conf: 2
+- id: ubiquiti
+  name: Ubiquiti
+  country: 米国
+  listing: 'NYSE: UI'
+  checked: 2026-12
+  tier: 2
+  basis: 中小企業・ISP向けの低価格ネットワーク機器。FY2026売上約33億ドル
+  conf: 2
+- id: yamaha
+  name: ヤマハ（ネットワーク機器）
+  country: 日本
+  listing: 東証プライム 7951
+  checked: 2026-12
+  tier: 1
+  basis: 法人・拠点向けルーター（RTXシリーズ）で国内首位級。SOHOルーター国内シェア21年連続1位（同社発表）
+  conf: 2
+  note: 全社は楽器が中心。ネットワーク機器の事業部単位の記載
+- id: alliedtelesis
+  name: アライドテレシスホールディングス
+  country: 日本
+  listing: 東証スタンダード 6835
+  checked: 2026-12
+  tier: 2
+  basis: 国内の企業・自治体向けスイッチ・無線LAN・ネットワーク管理（AMF）
+  conf: 2
+- id: verizon
+  name: Verizon Communications
+  country: 米国
+  listing: 'NYSE: VZ'
+  checked: 2026-12
+  tier: 1
+  basis: 米国最大級の移動体通信。2026年1月に Frontier 買収を完了
+  conf: 2
+  note: 2026通期決算は未発表
+- id: att
+  name: AT&T
+  country: 米国
+  listing: 'NYSE: T'
+  checked: 2026-12
+  tier: 1
+  basis: 米大手の移動体通信＋光ファイバー
+  conf: 2
+- id: tmobile
+  name: T-Mobile US
+  country: 米国
+  listing: 'NASDAQ: TMUS'
+  checked: 2026-12
+  tier: 1
+  basis: 5Gで先行する米大手キャリア。UScellular 買収（2025年）
+  conf: 2
+- id: comcast
+  name: Comcast
+  country: 米国
+  listing: 'NASDAQ: CMCSA'
+  checked: 2026-12
+  tier: 2
+  basis: 米最大のケーブル事業者（Xfinity）。モバイル回線1,060万（2026年Q3）
+  conf: 2
+- id: lumen
+  name: Lumen Technologies
+  country: 米国
+  listing: 'NYSE: LUMN'
+  checked: 2026-12
+  tier: 2
+  basis: 法人向けファイバー・バックボーン。AIデータセンター向け Private Connectivity Fabric
+  conf: 2
+- id: mongodb
+  name: MongoDB
+  country: 米国
+  listing: 'NASDAQ: MDB'
+  checked: 2026-12
+  tier: 1
+  basis: ドキュメント型NoSQLの事実上の標準。クラウド版 Atlas が売上の約77%
+  conf: 2
+- id: datadog
+  name: Datadog
+  country: 米国
+  listing: 'NASDAQ: DDOG'
+  checked: 2026-12
+  tier: 1
+  basis: クラウド監視・オブザーバビリティSaaSの最大手級。2025年通期売上34.3億ドル
+  conf: 1
+- id: dynatrace
+  name: Dynatrace
+  country: 米国
+  listing: 'NYSE: DT'
+  checked: 2026-12
+  tier: 1
+  basis: エンタープライズ向けオブザーバビリティの大手。FY2026 ARR 20.54億ドル
+  conf: 1
+- id: elastic
+  name: Elastic
+  country: 米国
+  listing: 'NYSE: ESTC'
+  checked: 2026-12
+  tier: 2
+  basis: Elasticsearch・ログ分析・セキュリティ基盤の大手。FY2026売上17.39億ドル
+  conf: 1
+  note: 登記はオランダ（Elastic N.V.）、実務は米国拠点
+- id: teradata
+  name: Teradata
+  country: 米国
+  listing: 'NYSE: TDC'
+  checked: 2026-12
+  tier: 2
+  basis: 大規模分析DWHの老舗。2025年Q4 ARR 15.22億ドル（クラウドへ移行中）
+  conf: 1
+- id: grafanalabs
+  name: Grafana Labs
+  country: 米国
+  listing: 非上場
+  checked: 2026-12
+  tier: 2
+  basis: OSS可視化・監視（Grafana系）の中心企業。ARR 4億ドル超（自社発表、2025年9月）
+  conf: 2
+- id: cybertrust
+  name: サイバートラスト
+  country: 日本
+  listing: 東証グロース 4498
+  checked: 2026-12
+  tier: 2
+  basis: 国産Linux「MIRACLE LINUX」と組込み向け EMLinux の提供元
+  conf: 2
+  note: 親会社の記載は未確認のため省略
+- id: asteria
+  name: アステリア
+  country: 日本
+  listing: 東証プライム 3853
+  checked: 2026-12
+  tier: 2
+  basis: ノーコードのデータ連携ミドルウェア「ASTERIA Warp」の提供元
+  conf: 2
+- id: sios
+  name: サイオス
+  country: 日本
+  listing: 東証スタンダード 3744
+  checked: 2026-12
+  tier: 2
+  basis: HAクラスタ「LifeKeeper」を持つ国産基盤ソフトとOSSサポートの会社
+  conf: 2
+  note: LifeKeeper 単独の売上は未確認
+- id: uniritta
+  name: ユニリタ
+  country: 日本
+  listing: 東証スタンダード 3800
+  checked: 2026-12
+  tier: 2
+  basis: ジョブ管理・データ連携の国産ミドルウェア
+  conf: 3
+  note: 主要製品名は未確認（仮置き）。採用前に公式で確認
+- id: ashisuto
+  name: アシスト
+  country: 日本
+  listing: 非上場（未確認）
+  checked: 2026-12
+  tier: 2
+  basis: Oracle Database や JP1 などを扱う独立系パッケージソフトの販売・サポート会社
+  conf: 2
+  note: 資本金・売上は検索要約で確認。公式は未読
+- id: nttdata_intellilink
+  name: NTTデータ先端技術
+  country: 日本
+  listing: 非上場（NTTデータグループ100%出資）
+  checked: 2026-12
+  tier: 2
+  basis: Linux/OSS の一次保守とOSS仮想化基盤の導入・運用支援を担うシステム基盤会社
+  conf: 2

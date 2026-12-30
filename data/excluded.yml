@@ -6,8 +6,6 @@
 - {"name": "Marvell", "country": "米国", "reason": "カスタム半導体。同層の Broadcom・Qualcomm を優先"}
 - {"name": "Cerebras", "country": "米国", "reason": "AI専用チップ。L 非該当（シェア小）、未上場のため基準を満たさず"}
 - {"name": "Zoom", "country": "米国", "reason": "会議サービスのAI機能のみ。基準の優先度が低い"}
-- {"name": "Workday", "country": "米国", "reason": "業務SaaS。Salesforce・ServiceNow を優先"}
-- {"name": "Intuit", "country": "米国", "reason": "会計SaaS。Salesforce・ServiceNow を優先"}
 - {"name": "DXC Technology", "country": "米国", "reason": "SI。同層の Cognizant・Kyndryl・IBM を優先"}
 - {"name": "Digital Realty", "country": "米国", "reason": "データセンター。同層の Equinix を優先"}
 - {"name": "Preferred Elements（PFN 系）", "country": "日本", "reason": "PFN（登録済み）と同一グループで、独立した層のリーダーとは言えない"}

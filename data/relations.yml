@@ -51,3 +51,8 @@
 - {"from": "panasonic", "to": "pconnect", "type": "子会社", "note": "親会社と子会社（持分比率は未確認）", "when": "未確認", "conf": 3}
 - {"from": "sss", "to": "jasm", "type": "出資", "note": "JASM への出資（2024年2月発表）", "when": "2024年2月", "conf": 2, "amount": "約6.0%"}
 - {"from": "denso", "to": "jasm", "type": "出資", "note": "JASM への出資（2024年2月発表。当初の10%超から希薄化）", "when": "2024年2月", "conf": 2, "amount": "約5.5%"}
+
+- {"from": "nri", "to": "nrisecure", "type": "子会社", "note": "NRIのセキュリティ専門子会社", "when": "2026年12月時点", "conf": 2}
+- {"from": "gmo", "to": "gmoierae", "type": "子会社", "note": "GMOインターネットグループ傘下", "when": "2026年12月時点", "conf": 2}
+- {"from": "ntt", "to": "nttsecurity", "type": "子会社", "note": "NTTグループのSOC/MDR事業", "when": "2026年12月時点", "conf": 2}
+- {"from": "nttdata", "to": "nttdata_intellilink", "type": "子会社", "note": "NTTデータグループ100%出資", "when": "2026年12月時点", "conf": 2}

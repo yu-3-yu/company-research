@@ -1,5 +1,4 @@
-# 層（バリューチェーン）。上から下の順に表示される。
-# group: 大分類 / analyst: 対応しうる第三者（Gartner 等）の市場区分。対応づけは本サイトの見立て。
+
 - id: app
   name: アプリ・サービス
   group: AI・プラットフォーム
@@ -36,6 +35,26 @@
     market: Observability Platforms（Magic Quadrant）
     note: 2026年7月。19社
     conf: 3
+- id: bizsw
+  name: 業務ソフト（ERP・会計・人事・業種別SaaS）
+  group: ソフトウェア・セキュリティ
+  analyst: []
+- id: datasw
+  name: データベース・OS・ミドルウェア・運用監視
+  group: ソフトウェア・セキュリティ
+  analyst:
+  - source: Gartner
+    market: Observability Platforms（Magic Quadrant）
+    note: 2026年7月。監視・オブザーバビリティ部分
+    conf: 3
+- id: security
+  name: セキュリティ
+  group: ソフトウェア・セキュリティ
+  analyst:
+  - source: Gartner
+    market: Endpoint Protection Platforms / SSE / Hybrid Mesh Firewall / CIAM（Magic Quadrant）
+    note: 各社の自社発表で確認した範囲。レポートごとに対象が異なる
+    conf: 3
 - id: cloud
   name: クラウド・データセンター
   group: インフラ
@@ -48,6 +67,14 @@
     market: Cloud AI Infrastructure（Magic Quadrant）
     note: 初版（2026年7月）。AI向けクラウド。日本企業の掲載は確認できず
     conf: 3
+- id: carrier
+  name: 通信キャリア
+  group: インフラ
+  analyst: []
+- id: network
+  name: ネットワーク機器
+  group: インフラ
+  analyst: []
 - id: server
   name: データセンター機器
   group: インフラ
