@@ -39,10 +39,11 @@
       ctl.appendChild(g);
     }
     group("国", countries, "country", function (l, it) { l.style.borderBottom = "3px solid " + colorOf(it); });
-    group("役割", roles, "role");
+    group("層", roles, "role");
     var u = document.createElement("div");
     u.className = "net-group";
-    u.innerHTML = '<label><input type="checkbox" checked data-unconf="1"> 未確認の関係も表示</label>';
+    u.innerHTML = '<label><input type="checkbox" checked data-unconf="1"> 未確認の関係も表示</label>' +
+      '<label><input type="checkbox" data-iso="1"> 関係が未登録の企業も表示（' + data.nodes.filter(function (n) { return !deg[n.id]; }).length + '社）</label>';
     ctl.appendChild(u);
 
     var legend = document.createElement("div");
@@ -88,7 +89,7 @@
       ]
     });
 
-    /* 国＝列、役割＝行の格子に並べる（重なりを避け、位置を安定させる） */
+    /* 国＝列、層＝行の格子に並べる（重なりを避け、位置を安定させる） */
     function arrange(visible) {
       var cells = {};
       visible.forEach(function (n) {
@@ -97,7 +98,9 @@
       });
       var cs = countries.filter(function (c) { return visible.some(function (n) { return n.data("country") === c; }); });
       var rs = data.roleOrder.filter(function (r) { return Object.keys(cells).some(function (k) { return k.split("|")[1] === r; }); });
-      var PER = 2, DX = 150, DY = 74, SH = 75, GAP = 36;
+      var maxCell = Math.max.apply(null, Object.keys(cells).map(function (k) { return cells[k].length; }).concat([1]));
+      var PER = maxCell <= 4 ? 2 : (maxCell <= 9 ? 3 : 4);
+      var DX = 150, DY = 74, SH = 75, GAP = 36;
       var colW = cs.map(function (c) {
         return Math.max.apply(null, rs.map(function (r) { return Math.min(PER, (cells[c + "|" + r] || []).length); }).concat([1])) * DX + SH + GAP;
       });
@@ -135,9 +138,10 @@
       var cs = [].map.call(box.querySelectorAll("[data-country]:checked"), function (x) { return x.dataset.country; });
       var rs = [].map.call(box.querySelectorAll("[data-role]:checked"), function (x) { return x.dataset.role; });
       var unconf = box.querySelector("[data-unconf]").checked;
+      var iso = box.querySelector("[data-iso]").checked;
       cy.batch(function () {
         companies().forEach(function (n) {
-          var ok = cs.indexOf(n.data("country")) >= 0 && n.data("roles").some(function (r) { return rs.indexOf(r) >= 0; });
+          var ok = cs.indexOf(n.data("country")) >= 0 && n.data("roles").some(function (r) { return rs.indexOf(r) >= 0; }) && (iso || (deg[n.id()] || 0) > 0);
           n.style("display", ok ? "element" : "none");
         });
         cy.edges().forEach(function (e) {
@@ -156,7 +160,7 @@
       cy.elements().addClass("faded");
       n.closedNeighborhood().removeClass("faded");
       n.ancestors().removeClass("faded");
-      var h = "<b>" + esc(d.label) + "</b>（" + esc(d.country) + "）<br>サービス: " + esc(d.services) + "<br>役割: " + esc(d.roles.join("、"));
+      var h = "<b>" + esc(d.label) + "</b>（" + esc(d.country) + "）<br>サービス: " + esc(d.services) + "<br>層: " + esc(d.roles.join("、"));
       if (d.href) h += '<br><a href="' + esc(d.href) + '">企業ページを開く →</a>';
       if (d.evals && d.evals.length) h += "<br>第三者評価: " + d.evals.map(esc).join(" / ");
       h += "<ul>";
@@ -173,7 +177,7 @@
       if (ev.target === cy) { cy.elements().removeClass("faded"); info.hidden = true; info.innerHTML = ""; }
     });
     box._cy = cy; // テスト用
-    arrange(companies());
+    apply();
   }
   // 初回表示と、Material のページ内遷移（instant navigation）の両方に対応する
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);

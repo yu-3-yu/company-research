@@ -22,3 +22,7 @@
 - {from: oracle, to: openai, type: 計算資源, note: Stargate の主要パートナーと報道, when: 2025〜2026年, conf: 3}
 - {from: redhat, to: nvidia, type: 提携, note: Red Hat AI Factory with NVIDIA（Red Hat Summit 2026で発表）, when: 2026年5月, conf: 1}
 - {from: hitachi, to: google, type: 提携, note: Google Cloud の生成 AI を活用した協業（Google Cloud 公式ブログに記事。時期は未確認）, when: 時期未確認, conf: 3}
+- {from: honda, to: jv_jp_model, type: 設立, note: 国産AI基盤モデルの新会社に参画（モデルを自動運転・ロボット等に組み込む役割と報道）, when: 2026年4月, conf: 2}
+- {from: sony, to: jv_jp_model, type: 設立, note: 国産AI基盤モデルの新会社に参画（ゲーム・ロボット等に組み込む役割と報道）, when: 2026年4月, conf: 2}
+- {from: kddi, to: elyza, type: 子会社, note: KDDI が ELYZA を子会社化（要確認）, when: 2024年〜, conf: 3}
+- {from: meta, to: scaleai, type: 出資, note: Meta が Scale AI に大型出資（約49%と報道。要確認）, when: 2025年, conf: 3}

@@ -91,3 +91,84 @@
   name: 住友商事（SCSK の親会社）
   country: 日本
   conf: 2
+# ---- 以下は候補（既存知識からの一覧。個別の公開情報は未検証のため確度は「未確認」） ----
+- {id: meta, name: "Meta", country: 米国, conf: 3}
+- {id: xai, name: "xAI", country: 米国, conf: 3}
+- {id: perplexity, name: "Perplexity", country: 米国, conf: 3}
+- {id: midjourney, name: "Midjourney", country: 米国, conf: 3}
+- {id: adobe, name: "Adobe", country: 米国, conf: 3}
+- {id: salesforce, name: "Salesforce", country: 米国, conf: 3}
+- {id: servicenow, name: "ServiceNow", country: 米国, conf: 3}
+- {id: snowflake, name: "Snowflake", country: 米国, conf: 3}
+- {id: databricks, name: "Databricks", country: 米国, conf: 3}
+- {id: palantir, name: "Palantir", country: 米国, conf: 3}
+- {id: scaleai, name: "Scale AI", country: 米国, conf: 3}
+- {id: huggingface, name: "Hugging Face", country: 米国, conf: 3}
+- {id: anysphere, name: "Anysphere", country: 米国, conf: 3}
+- {id: cognition, name: "Cognition", country: 米国, conf: 3}
+- {id: apple, name: "Apple", country: 米国, conf: 3}
+- {id: amd, name: "AMD", country: 米国, conf: 3}
+- {id: intel, name: "Intel", country: 米国, conf: 3}
+- {id: broadcom, name: "Broadcom", country: 米国, conf: 3}
+- {id: qualcomm, name: "Qualcomm", country: 米国, conf: 3}
+- {id: micron, name: "Micron", country: 米国, conf: 3}
+- {id: marvell, name: "Marvell", country: 米国, conf: 3}
+- {id: cerebras, name: "Cerebras", country: 米国, conf: 3}
+- {id: arista, name: "Arista Networks", country: 米国, conf: 3}
+- {id: cisco, name: "Cisco", country: 米国, conf: 3}
+- {id: dell, name: "Dell Technologies", country: 米国, conf: 3}
+- {id: supermicro, name: "Super Micro Computer", country: 米国, conf: 3}
+- {id: purestorage, name: "Pure Storage", country: 米国, conf: 3}
+- {id: netapp, name: "NetApp", country: 米国, conf: 3}
+- {id: vertiv, name: "Vertiv", country: 米国, conf: 3}
+- {id: seagate, name: "Seagate", country: 米国, conf: 3}
+- {id: coreweave, name: "CoreWeave", country: 米国, conf: 3}
+- {id: equinix, name: "Equinix", country: 米国, conf: 3}
+- {id: digitalrealty, name: "Digital Realty", country: 米国, conf: 3}
+- {id: lambda, name: "Lambda", country: 米国, conf: 3}
+- {id: cognizant, name: "Cognizant", country: 米国, conf: 3}
+- {id: dxc, name: "DXC Technology", country: 米国, conf: 3}
+- {id: kyndryl, name: "Kyndryl", country: 米国, conf: 3}
+- {id: workday, name: "Workday", country: 米国, conf: 3}
+- {id: intuit, name: "Intuit", country: 米国, conf: 3}
+- {id: zoom, name: "Zoom", country: 米国, conf: 3}
+- {id: sakana, name: "Sakana AI", country: 日本, conf: 3}
+- {id: elyza, name: "ELYZA", country: 日本, conf: 3}
+- {id: stockmark, name: "Stockmark", country: 日本, conf: 3}
+- {id: rinna, name: "rinna", country: 日本, conf: 3}
+- {id: karakuri, name: "カラクリ（KARAKURI）", country: 日本, conf: 3}
+- {id: lycorp, name: "LINEヤフー", country: 日本, conf: 3}
+- {id: rakuten, name: "楽天グループ", country: 日本, conf: 3}
+- {id: cyberagent, name: "サイバーエージェント", country: 日本, conf: 3}
+- {id: kddi, name: "KDDI", country: 日本, conf: 3}
+- {id: ntt, name: "NTT", country: 日本, conf: 3}
+- {id: sony, name: "ソニーグループ", country: 日本, conf: 3}
+- {id: panasonic, name: "パナソニック ホールディングス", country: 日本, conf: 3}
+- {id: sakura, name: "さくらインターネット", country: 日本, conf: 3}
+- {id: gmo, name: "GMOインターネットグループ", country: 日本, conf: 3}
+- {id: iij, name: "インターネットイニシアティブ（IIJ）", country: 日本, conf: 3}
+- {id: tel, name: "東京エレクトロン", country: 日本, conf: 3}
+- {id: advantest, name: "アドバンテスト", country: 日本, conf: 3}
+- {id: renesas, name: "ルネサスエレクトロニクス", country: 日本, conf: 3}
+- {id: kioxia, name: "キオクシア", country: 日本, conf: 3}
+- {id: socionext, name: "ソシオネクスト", country: 日本, conf: 3}
+- {id: rapidus, name: "Rapidus", country: 日本, conf: 3}
+- {id: lasertec, name: "レーザーテック", country: 日本, conf: 3}
+- {id: disco, name: "ディスコ", country: 日本, conf: 3}
+- {id: nri, name: "野村総合研究所（NRI）", country: 日本, conf: 3}
+- {id: tis, name: "TIS", country: 日本, conf: 3}
+- {id: ctc, name: "伊藤忠テクノソリューションズ", country: 日本, conf: 3}
+- {id: biprogy, name: "BIPROGY", country: 日本, conf: 3}
+- {id: nssol, name: "日鉄ソリューションズ", country: 日本, conf: 3}
+- {id: pksha, name: "PKSHA Technology", country: 日本, conf: 3}
+- {id: abeja, name: "ABEJA", country: 日本, conf: 3}
+- {id: layerx, name: "LayerX", country: 日本, conf: 3}
+- {id: sansan, name: "Sansan", country: 日本, conf: 3}
+- {id: heroz, name: "HEROZ", country: 日本, conf: 3}
+- {id: exawizards, name: "エクサウィザーズ", country: 日本, conf: 3}
+- {id: honda, name: "ホンダ", country: 日本, conf: 3}
+- {id: mitsubishi_electric, name: "三菱電機", country: 日本, conf: 3}
+- {id: fujikura, name: "フジクラ", country: 日本, conf: 3}
+- {id: furukawa, name: "古河電気工業", country: 日本, conf: 3}
+- {id: sei, name: "住友電気工業", country: 日本, conf: 3}
+- {id: toshiba, name: "東芝", country: 日本, conf: 3}

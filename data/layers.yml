@@ -22,7 +22,7 @@
   analyst:
     - {source: Gartner, market: Strategic Cloud Platform Services（Magic Quadrant）, note: 2026年版を確認, conf: 2}
 - id: server
-  name: サーバー・ストレージ機器
+  name: データセンター機器
   group: インフラ
   analyst: []
 - id: chip
