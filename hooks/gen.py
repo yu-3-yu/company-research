@@ -366,6 +366,62 @@ def _kpi(d, page):
     return f'<div class="kpi-row">{cells}</div>'
 
 
+FEATURED = ["世界のIT支出", "AI支出", "データセンター投資", "半導体市場", "クラウド市場", "日本のAI市場"]
+
+
+def _fact_cards(d, page):
+    out = ['<div class="fact-row">']
+    for t in FEATURED:
+        f = next((x for x in d["facts"] if x["topic"] == t), None)
+        if f is None:
+            raise ValueError(f"FEATURED の話題が facts.yml にありません: {t}")
+        out.append(f'<div class="fact"><span>{f["topic"]}</span><p>{f["fact"]}</p>'
+                   f'<small><a href="{f["url"]}">{f["source"]}</a> ・ {_badge(f["conf"])} ・ {f["as_of"]}</small></div>')
+    out.append("</div>")
+    return "".join(out)
+
+
+def _adopt_summary(d, page):
+    rows = ["| 業界 | 件数 | 日本 | 米国 | 二次 | 未確認 | 主な供給元 |", "|---|---|---|---|---|---|---|"]
+    for i in d["industries"]:
+        As = [a for a in d["adopters"] if a["industry"] == i["id"]]
+        if not As:
+            continue
+        cnt = {}
+        for a in As:
+            for v in a.get("vendors", []):
+                cnt[v] = cnt.get(v, 0) + 1
+        top = "、".join(d["by_id"][v]["name"].split("（")[0] for v, _ in sorted(cnt.items(), key=lambda kv: -kv[1])[:4]) or "—"
+        rows.append(f"| [{i['name']}](#ind-{i['id']}) | **{len(As)}** | {sum(a['country']=='日本' for a in As)} | {sum(a['country']=='米国' for a in As)} | "
+                    f"{sum(a['conf']<3 for a in As)} | {sum(a['conf']==3 for a in As)} | {top} |")
+    return "\n".join(rows)
+
+
+def _industry_net(d, page):
+    inames = {i["id"]: i["name"] for i in d["industries"]}
+    sup, edge = {}, {}
+    for a in d["adopters"]:
+        for v in a.get("vendors", []):
+            sup[v] = sup.get(v, 0) + 1
+            edge[(a["industry"], v)] = edge.get((a["industry"], v), 0) + 1
+    here = page.url.rstrip("/") or "."
+    suppliers = []
+    for v, n in sorted(sup.items(), key=lambda kv: -kv[1]):
+        c = d["by_id"][v]
+        href = posixpath.relpath("companies/" + c["page"][:-3], here) + "/" if c.get("page") else ""
+        suppliers.append({"id": v, "name": c["name"].split("（")[0], "country": c["country"], "total": n, "href": href})
+    inds = [{"id": i, "name": inames[i], "total": sum(1 for a in d["adopters"] if a["industry"] == i)}
+            for i in inames if any(a["industry"] == i for a in d["adopters"])]
+    ads = [{"name": a["name"], "ind": a["industry"], "v": a.get("vendors", []), "init": a["initiative"], "url": a["url"], "conf": a["conf"]} for a in d["adopters"]]
+    payload = json.dumps({"industries": inds, "suppliers": suppliers, "indName": inames, "adopters": ads,
+                          "edges": [{"i": i, "s": s, "n": n} for (i, s), n in edge.items()]}, ensure_ascii=False).replace("<", "\\u003c")
+    return ('<div class="net-wrap" id="inet-wrap"><div class="net-controls"><label><input type="checkbox"> 事例が1件だけの供給元も表示</label>'
+            '<span>線の太さ＝事例数 / 青＝米国・橙＝日本 / 黒枠＝企業ページあり</span></div>'
+            '<div class="net-stage"><div class="net-canvas"></div><div class="net-info" hidden></div></div>'
+            f'<script type="application/json" id="inet-data">{payload}</script>'
+            '<noscript>JavaScript が無効のため図を表示できません。下の表をご覧ください。</noscript></div>')
+
+
 def _facts(d, page):
     rows = ["| テーマ | 内容 | 出典 | 確度 | 時点 |", "|---|---|---|---|---|"]
     for f in d["facts"]:
@@ -396,7 +452,7 @@ def _adopters(d, page):
         As = [a for a in d["adopters"] if a["industry"] == i["id"]]
         if not As:
             continue
-        out.append(f"### {i['name']}（{len(As)}件）\n")
+        out.append(f"### {i['name']}（{len(As)}件） {{ #ind-{i['id']} }}\n")
         out.append("| 企業 | 国 | 取り組み | 供給元 | 時期 | 確度 |")
         out.append("|---|---|---|---|---|---|")
         for a in As:
@@ -447,7 +503,7 @@ def on_page_markdown(markdown, page, config, files):
                       ("%%COMPANY_INDEX%%", _company_index), ("%%SERVICES%%", _services),
                       ("%%EVAL_MATRIX%%", _eval_matrix), ("%%EVALS%%", _evals), ("%%LAYER_MAP%%", _layer_map),
                       ("%%KPI%%", _kpi), ("%%FACTS%%", _facts), ("%%STACK%%", _stack), ("%%ADOPTERS%%", _adopters),
-                      ("%%ADOPT_MATRIX%%", _adopt_matrix), ("%%SELECTION_SUMMARY%%", _selection_summary), ("%%SELECTION_LIST%%", _selection_list), ("%%EXCLUDED%%", _excluded)):
+                      ("%%ADOPT_MATRIX%%", _adopt_matrix), ("%%FACT_CARDS%%", _fact_cards), ("%%ADOPT_SUMMARY%%", _adopt_summary), ("%%INDUSTRY_NET%%", _industry_net), ("%%SELECTION_SUMMARY%%", _selection_summary), ("%%SELECTION_LIST%%", _selection_list), ("%%EXCLUDED%%", _excluded)):
         if token in markdown:
             markdown = markdown.replace(token, fn(d, page))
     if "%%RELATIONS%%" in markdown:

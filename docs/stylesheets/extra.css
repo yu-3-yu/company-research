@@ -94,3 +94,11 @@
 .st-layer small { opacity: .7; }
 .st-layer span { opacity: .85; }
 @media screen and (max-width: 44.9375em) { .st-layer { grid-template-columns: 1fr; } }
+
+/* ダッシュボード: 数字カード */
+.fact-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: .6rem; margin: 1rem 0; }
+.fact { border: 1px solid var(--md-default-fg-color--lightest); border-left: 4px solid var(--cc-accent); border-radius: 6px; padding: .5rem .7rem; }
+.fact span { font-size: .7rem; font-weight: 700; opacity: .7; }
+.fact p { margin: .15rem 0 .3rem; font-size: .78rem; line-height: 1.5; }
+.fact small { font-size: .62rem; opacity: .85; }
+.net-x { float: right; border: 0; background: none; font-size: 1rem; cursor: pointer; color: inherit; }

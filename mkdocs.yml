@@ -40,6 +40,7 @@ watch:
 extra_javascript:
   - javascripts/cytoscape.min.js
   - javascripts/network.js
+  - javascripts/industry_net.js
 
 extra_css:
   - stylesheets/extra.css
@@ -69,15 +70,16 @@ markdown_extensions:
 
 nav:
   - ダッシュボード: index.md
-  - IT業界:
+  - 1. 全体像:
     - IT業界の全体像: industry/overview.md
+  - 2. 導入側（業界別）:
     - 業界別の導入企業: industry/adopters.md
-    - 第三者評価との比較: industry/analyst.md
-    - 選定基準: industry/selection.md
-  - 生成AIバリューチェーン:
+  - 3. 供給側（生成AIバリューチェーン）:
     - 業界マップ: industry/map.md
     - 比較表: industry/comparison.md
-  - 企業:
+    - 選定基準: industry/selection.md
+    - 第三者評価との比較: industry/analyst.md
+  - 4. 企業:
     - 企業一覧: companies/index.md
     - Anthropic: companies/anthropic.md
     - OpenAI: companies/openai.md
