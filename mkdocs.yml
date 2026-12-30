@@ -65,5 +65,6 @@ nav:
   - 企業:
     - 企業一覧: companies/index.md
     - Anthropic: companies/anthropic.md
+    - OpenAI: companies/openai.md
   - 運用:
     - 新しい企業を追加する: guide.md
